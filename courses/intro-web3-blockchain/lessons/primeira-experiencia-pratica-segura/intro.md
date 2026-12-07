@@ -12,7 +12,7 @@ O professor propõe um ensaio: antes de pagar a farinha de verdade, a Lia treina
 
 A Devnet é a rede pública de testes da Solana, como uma área de treinamento do armazém: as operações seguem um processo parecido com o real, mas com SOL de teste.
 
-1. Crie uma carteira separada, compatível com a Solana, com uma frase de recuperação nova. O vídeo usa a Phantom.
+1. Crie uma carteira separada, compatível com a Solana, com uma frase de recuperação nova. O vídeo usa a Phantom. Instale a carteira só pelo site oficial dela ou pela loja oficial de aplicativos do celular, porque existem cópias falsas.
 2. Prepare duas contas de teste, que podem ficar no mesmo aplicativo: uma para a padaria e outra para o armazém. Cada uma tem um endereço público diferente.
 3. Nas configurações da carteira, selecione a Solana Devnet.
 
