@@ -1,0 +1,150 @@
+id: lesson-iwb-primeira-pratica
+slug: primeira-experiencia-pratica-segura
+title: Primeira experiência prática e segura
+skills:
+- keypairs-wallets
+- transactions
+blocks:
+- key: header
+  type: prose
+  src: header.md
+- key: video
+  type: video
+  url: https://www.youtube.com/watch?v=PENDING-AULA-18
+- key: content
+  type: prose
+  src: intro.md
+- key: quiz
+  type: quiz
+  questions:
+  - id: q1
+    prompt: No ensaio da Lia, qual conta precisa receber SOL de teste do faucet?
+    multiSelect: false
+    options:
+    - id: c
+      label: A conta padaria, porque é ela que paga
+      correct: true
+      feedback: Isso. A padaria envia, então ela precisa do saldo e da taxa.
+    - id: b
+      label: As duas, usando o mesmo endereço
+      correct: false
+      feedback: Cada conta tem um endereço público diferente.
+    - id: e
+      label: Uma conta da Solana Foundation
+      correct: false
+      feedback: A fundação opera o faucet. O saldo vai para a conta da padaria.
+    - id: a
+      label: A conta armazém, porque é ela que recebe
+      correct: false
+      feedback: Quem recebe não precisa de saldo para isso. Quem paga precisa.
+    - id: d
+      label: Nenhuma, porque na Devnet não há taxa
+      correct: false
+      feedback: Na Devnet também há taxa, paga com SOL de teste.
+    explanation: Quem paga é a padaria, então é o endereço dela que recebe SOL de
+      teste do faucet.
+  - id: q2
+    prompt: Quem é a Solana Foundation?
+    multiSelect: false
+    options:
+    - id: a
+      label: A empresa que é dona da rede Solana
+      correct: false
+      feedback: A Solana Labs é uma empresa que desenvolve produtos. A fundação é
+        sem fins lucrativos.
+    - id: b
+      label: Uma organização sem fins lucrativos
+      correct: true
+      feedback: Isso. Ela também opera o faucet usado na aula.
+    - id: d
+      label: A rede pública de testes da Solana
+      correct: false
+      feedback: Essa é a Devnet.
+    - id: e
+      label: Uma carteira compatível com a Solana
+      correct: false
+      feedback: A Phantom, usada no vídeo, é um exemplo de carteira.
+    - id: c
+      label: O token usado para pagar as taxas da rede
+      correct: false
+      feedback: Esse é o SOL.
+    explanation: Solana é a rede, Solana Labs é uma empresa e a Solana Foundation
+      é uma organização sem fins lucrativos.
+  - id: q3
+    prompt: A padaria vai enviar 0,01 SOL de teste ao armazém. Quanto ela precisa
+      ter?
+    multiSelect: false
+    options:
+    - id: c
+      label: 0,01 SOL menos a taxa
+      correct: false
+      feedback: A taxa soma, não desconta.
+    - id: a
+      label: Exatamente 0,01 SOL
+      correct: false
+      feedback: Falta a taxa da rede.
+    - id: b
+      label: Só a taxa da rede
+      correct: false
+      feedback: Falta o valor do envio.
+    - id: d
+      label: 0,01 SOL mais a taxa
+      correct: true
+      feedback: Isso. O valor do envio mais a taxa da rede.
+    - id: e
+      label: Nada, na Devnet é grátis
+      correct: false
+      feedback: Na Devnet a taxa também existe, paga com SOL de teste.
+    explanation: A padaria precisa do valor do envio mais a taxa da rede.
+  - id: q4
+    prompt: No explorador, o que a Lia confere sobre o pagamento de treino?
+    multiSelect: true
+    options:
+    - id: d
+      label: A frase de recuperação da padaria
+      correct: false
+      feedback: O explorador mostra registros públicos. A frase de recuperação nunca
+        aparece ali.
+    - id: e
+      label: O saldo em reais do armazém
+      correct: false
+      feedback: O explorador mostra o registro na blockchain, não contas em reais.
+    - id: a
+      label: O resultado da transação
+      correct: true
+      feedback: Isso. Primeiro ela vê se a transação foi executada com sucesso.
+    - id: b
+      label: 'A transferência: origem, destino e valor'
+      correct: true
+      feedback: Isso. Da padaria para o armazém, 0,01 SOL.
+    - id: c
+      label: A taxa cobrada pela rede
+      correct: true
+      feedback: Isso. Quanto a rede cobrou para processar a operação.
+    explanation: No explorador, a Lia confere o resultado, a transferência e a taxa.
+  - id: q5
+    prompt: Por que a Lia confere que a carteira está na Devnet antes de enviar?
+    multiSelect: false
+    options:
+    - id: c
+      label: Porque o explorador só funciona na Mainnet
+      correct: false
+      feedback: O explorador também mostra a Devnet. Basta escolher a rede.
+    - id: d
+      label: Porque o SOL de teste vale mais na Devnet
+      correct: false
+      feedback: SOL de teste não tem valor econômico.
+    - id: a
+      label: Porque a Devnet cobra taxas mais altas
+      correct: false
+      feedback: O motivo não é a taxa. É que cada rede tem os seus próprios saldos.
+    - id: e
+      label: Porque cada rede tem saldos e registros próprios
+      correct: true
+      feedback: Isso. O pagamento de treino precisa sair e chegar na Devnet.
+    - id: b
+      label: Porque a Mainnet não aceita envios entre contas
+      correct: false
+      feedback: A Mainnet aceita envios. Lá o SOL tem valor econômico.
+    explanation: Mainnet e Devnet têm saldos e registros próprios, então o envio de
+      treino precisa sair da Devnet.

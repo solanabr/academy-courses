@@ -1,0 +1,153 @@
+id: lesson-iwb-tokenizacao
+slug: tokenizacao-de-ativos-do-mundo-real
+title: Tokenização de ativos do mundo real
+skills:
+- spl-tokens
+- brazil-compliance
+blocks:
+- key: header
+  type: prose
+  src: header.md
+- key: video
+  type: video
+  url: https://www.youtube.com/watch?v=PENDING-AULA-16
+- key: content
+  type: prose
+  src: intro.md
+- key: quiz
+  type: quiz
+  questions:
+  - id: q1
+    prompt: No exemplo do armazém, o que o token da Lia representa?
+    multiSelect: false
+    options:
+    - id: e
+      label: O recibo do frete do caminhão de café
+      correct: false
+      feedback: O frete não entra no token. O token representa o direito sobre a saca.
+    - id: d
+      label: O direito de retirar uma saca, pelo contrato
+      correct: true
+      feedback: Isso. Dentro do prazo e das condições combinadas.
+    - id: c
+      label: Um desconto na padaria do edifício
+      correct: false
+      feedback: A padaria é da Lia. O token trata da saca de café.
+    - id: a
+      label: A própria saca, que passa a ficar na rede
+      correct: false
+      feedback: A saca continua no armazém. O token é um registro digital.
+    - id: b
+      label: Uma ação da empresa dona do armazém
+      correct: false
+      feedback: O token não é participação na empresa. Ele representa o direito previsto
+        no contrato.
+    explanation: O token representa o direito de retirar uma saca, nas condições do
+      contrato. A saca fica no armazém.
+  - id: q2
+    prompt: O registro mostra 100 tokens, mas o galpão tem 90 sacas. Quem examina
+      documentos e compara os registros com o estoque?
+    multiSelect: false
+    options:
+    - id: d
+      label: O comprador
+      correct: false
+      feedback: O comprador tem o direito, mas não faz a auditoria.
+    - id: c
+      label: O auditor
+      correct: true
+      feedback: Isso. Ele compara os registros com o estoque físico.
+    - id: e
+      label: O oráculo
+      correct: false
+      feedback: O oráculo leva dados para a blockchain. Não conta sacas.
+    - id: b
+      label: O custodiante
+      correct: false
+      feedback: O custodiante guarda as sacas. Quem compara é outro papel.
+    - id: a
+      label: O validador
+      correct: false
+      feedback: Validadores conferem transações na rede, não sacas no galpão.
+    explanation: O emissor cria os tokens, o custodiante guarda as sacas e o auditor
+      compara registros e estoque.
+  - id: q3
+    prompt: O que é o risco de contraparte?
+    multiSelect: false
+    options:
+    - id: d
+      label: Uma das partes não cumprir o combinado
+      correct: true
+      feedback: Isso. Por exemplo, quem devia entregar a saca e não entrega.
+    - id: c
+      label: As regras aplicáveis mudarem
+      correct: false
+      feedback: Isso é o risco regulatório.
+    - id: a
+      label: O preço da saca de café subir de repente
+      correct: false
+      feedback: Isso é variação de preço. O risco de contraparte é sobre quem deve
+        cumprir o contrato.
+    - id: e
+      label: A taxa cobrada pela rede subir
+      correct: false
+      feedback: A taxa da rede é um custo da operação, não um risco de descumprimento.
+    - id: b
+      label: Demorar a achar um comprador
+      correct: false
+      feedback: Isso é falta de liquidez.
+    explanation: Risco de contraparte é a chance de uma parte deixar de cumprir o
+      combinado.
+  - id: q4
+    prompt: A Bia quer vender o token, mas há poucos interessados. Que conceito explica
+      a dificuldade?
+    multiSelect: false
+    options:
+    - id: a
+      label: Custódia
+      correct: false
+      feedback: Custódia é quem guarda o ativo. O problema da Bia é achar comprador.
+    - id: b
+      label: Conformidade
+      correct: false
+      feedback: Conformidade é seguir as regras aplicáveis.
+    - id: c
+      label: Commodity
+      correct: false
+      feedback: Commodity é o tipo de produto, como o café.
+    - id: d
+      label: Recebível
+      correct: false
+      feedback: Recebível é um valor a cobrar, como uma fatura.
+    - id: e
+      label: Liquidez
+      correct: true
+      feedback: Isso. É a facilidade de vender rápido sem baixar muito o preço.
+    explanation: Liquidez é a facilidade de vender em pouco tempo sem reduzir muito
+      o preço.
+  - id: q5
+    prompt: A saca que a Lia veio buscar está faltando. Que documento ela deve consultar?
+    multiSelect: false
+    options:
+    - id: b
+      label: O registro do token na rede
+      correct: false
+      feedback: O registro mostra o token, não quem deve entregar a saca.
+    - id: d
+      label: O relatório da tesouraria
+      correct: false
+      feedback: A tesouraria controla entradas e saídas, não as obrigações do contrato.
+    - id: a
+      label: O contrato da operação
+      correct: true
+      feedback: Isso. Ali estão as condições de retirada e a responsabilidade de cada
+        parte.
+    - id: e
+      label: A fatura do fornecedor
+      correct: false
+      feedback: A fatura é do fornecedor da padaria. O direito da Lia está no contrato.
+    - id: c
+      label: A licença da obra do mural
+      correct: false
+      feedback: Licença trata do uso de uma obra, não da entrega de café.
+    explanation: O contrato define o que a Lia pode exigir e de quem.

@@ -1,0 +1,158 @@
+id: lesson-iwb-defi
+slug: defi-servicos-financeiros-digitais
+title: 'DeFi: serviços financeiros digitais'
+skills:
+- spl-tokens
+- solana-fundamentals
+blocks:
+- key: header
+  type: prose
+  src: header.md
+- key: video
+  type: video
+  url: https://www.youtube.com/watch?v=PENDING-AULA-14
+- key: content
+  type: prose
+  src: intro.md
+- key: quiz
+  type: quiz
+  questions:
+  - id: q1
+    prompt: O que diferencia uma DEX da banca de troca operada por uma empresa?
+    multiSelect: false
+    options:
+    - id: b
+      label: Na DEX, a pessoa troca pela própria carteira
+      correct: true
+      feedback: Isso. A pessoa usa a carteira dela para interagir com o programa que
+        executa as regras.
+    - id: d
+      label: Na DEX, um validador escolhe cada cotação
+      correct: false
+      feedback: Num modelo comum, o programa calcula a cotação a partir das reservas.
+    - id: c
+      label: A DEX só troca reais por dólares em agências
+      correct: false
+      feedback: A DEX não tem agência. Ela é um programa na blockchain.
+    - id: e
+      label: A DEX não cobra taxa de serviço nem de rede
+      correct: false
+      feedback: Taxa de serviço e taxa de rede podem existir mesmo numa DEX.
+    - id: a
+      label: Na DEX, a empresa guarda o saldo e cobra menos
+      correct: false
+      feedback: Quem pode guardar o saldo é a banca operada por uma empresa, não a
+        DEX.
+    explanation: Numa DEX, as pessoas usam as próprias carteiras para interagir com
+      o programa que faz a troca.
+  - id: q2
+    prompt: A tela estimou 98 fichas para a Lia, e ela recebeu 97. Como se chama essa
+      diferença?
+    multiSelect: false
+    options:
+    - id: e
+      label: Slippage
+      correct: true
+      feedback: Isso. As condições mudaram antes da execução, e o resultado ficou
+        abaixo do estimado.
+    - id: d
+      label: Comissão
+      correct: false
+      feedback: Comissão é a parte que alguém retém de uma recompensa, como o validador
+        no staking.
+    - id: c
+      label: Liquidação
+      correct: false
+      feedback: Liquidação é usar a garantia para pagar uma dívida.
+    - id: b
+      label: Spread
+      correct: false
+      feedback: O spread é a diferença embutida numa cotação de câmbio.
+    - id: a
+      label: Oráculo
+      correct: false
+      feedback: O oráculo leva preços para a blockchain. A diferença entre o estimado
+        e o recebido tem outro nome.
+    explanation: Slippage é a diferença entre o que a tela estimou e o que a pessoa
+      recebeu.
+  - id: q3
+    prompt: Alguém toma 100 emprestado e deixa 150 de garantia. Se a garantia cai
+      para 120, o limite do serviço, o que pode acontecer?
+    multiSelect: false
+    options:
+    - id: a
+      label: A dívida é perdoada pelo protocolo
+      correct: false
+      feedback: O protocolo não perdoa a dívida. Ele usa a garantia.
+    - id: c
+      label: Parte da garantia paga a dívida
+      correct: true
+      feedback: 'Isso. É a liquidação: parte da garantia é usada para pagar o que
+        se deve.'
+    - id: e
+      label: Nada, a garantia nunca é tocada
+      correct: false
+      feedback: Ao chegar no limite previsto, a garantia pode ser usada.
+    - id: b
+      label: O oráculo devolve a garantia inteira
+      correct: false
+      feedback: O oráculo só informa preços. Ele não guarda nem devolve garantias.
+    - id: d
+      label: O empréstimo dobra de valor sozinho
+      correct: false
+      feedback: A dívida não muda por causa da garantia. O que pode mudar é a garantia
+        ser usada.
+    explanation: 'No limite previsto pelo serviço, parte da garantia pode ser usada
+      para pagar a dívida: é a liquidação.'
+  - id: q4
+    prompt: Qual é o papel de um oráculo num serviço DeFi?
+    multiSelect: false
+    options:
+    - id: b
+      label: Validar as assinaturas das transações
+      correct: false
+      feedback: Quem confere assinaturas são os validadores da rede.
+    - id: e
+      label: Definir a taxa de juros do protocolo
+      correct: false
+      feedback: As regras do protocolo definem os juros. O oráculo traz dados de fora.
+    - id: a
+      label: Guardar a garantia de quem toma empréstimo
+      correct: false
+      feedback: A garantia fica com o programa do serviço, não com o oráculo.
+    - id: c
+      label: Converter tokens em reais na conta
+      correct: false
+      feedback: Isso é o off-ramp, feito por um prestador.
+    - id: d
+      label: Levar dados externos, como preços, à blockchain
+      correct: true
+      feedback: Isso. E ele pode errar, enviando um preço incorreto.
+    explanation: O oráculo leva dados externos, como preços, até a blockchain, e pode
+      enviar um preço incorreto.
+  - id: q5
+    prompt: Segundo a aula, de onde pode vir o rendimento de um serviço DeFi?
+    multiSelect: true
+    options:
+    - id: a
+      label: Das taxas pagas por quem troca
+      correct: true
+      feedback: Isso. Quem troca paga taxas, e parte delas pode virar rendimento.
+    - id: d
+      label: De uma garantia do validador contra perdas
+      correct: false
+      feedback: Validadores não garantem perdas de quem usa um serviço DeFi.
+    - id: b
+      label: Dos juros pagos por quem toma empréstimo
+      correct: true
+      feedback: Isso. Os juros dos empréstimos são uma fonte de rendimento.
+    - id: c
+      label: De incentivos distribuídos em tokens
+      correct: true
+      feedback: Isso. E vale perguntar o que acontece quando o incentivo acabar.
+    - id: e
+      label: Da emissão de reais pelo Banco Central
+      correct: false
+      feedback: O Banco Central não financia rendimentos de serviços DeFi.
+    explanation: O rendimento pode vir de taxas, de juros ou de incentivos em tokens.
+      Pergunte o que o sustenta.
