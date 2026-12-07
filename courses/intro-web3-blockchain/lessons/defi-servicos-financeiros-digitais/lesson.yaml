@@ -10,7 +10,7 @@ blocks:
   src: header.md
 - key: video
   type: video
-  url: https://www.youtube.com/watch?v=PENDING-AULA-14
+  url: https://www.youtube.com/watch?v=9EsSICPSNx0
 - key: content
   type: prose
   src: intro.md
