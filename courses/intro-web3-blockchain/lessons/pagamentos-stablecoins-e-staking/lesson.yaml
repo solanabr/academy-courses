@@ -1,0 +1,155 @@
+id: lesson-iwb-pagamentos-staking
+slug: pagamentos-stablecoins-e-staking
+title: Pagamentos, stablecoins e staking
+skills:
+- solana-pay
+- spl-tokens
+blocks:
+- key: header
+  type: prose
+  src: header.md
+- key: video
+  type: video
+  url: https://www.youtube.com/watch?v=9b5Xi0b-f4s
+- key: content
+  type: prose
+  src: intro.md
+- key: quiz
+  type: quiz
+  questions:
+  - id: q1
+    prompt: Antes de dar baixa no pedido 27, o que a loja confere na Solana?
+    multiSelect: false
+    options:
+    - id: a
+      label: Se o cliente tem saldo em reais no banco
+      correct: false
+      feedback: O banco do cliente não entra nessa conferência. A loja olha o que
+        chegou na rede.
+    - id: b
+      label: Se o validador aprovou o nome do cliente
+      correct: false
+      feedback: Validadores conferem as regras da transação, não o nome de ninguém.
+    - id: d
+      label: Se o QR Code foi impresso pelo caixa certo
+      correct: false
+      feedback: O QR Code só apresenta o pedido. O que confirma o pagamento é o registro
+        na rede.
+    - id: c
+      label: Se recebeu o token, o valor e o endereço certos
+      correct: true
+      feedback: 'Isso. Token certo, valor certo e endereço correto: aí o pedido está
+        pago.'
+    - id: e
+      label: Se o pagamento caiu dentro do horário bancário
+      correct: false
+      feedback: A liquidação na rede pode acontecer fora do horário bancário.
+    explanation: A loja confere na Solana o token, o valor e o endereço antes de dar
+      baixa no pedido.
+  - id: q2
+    prompt: No stake nativo, quem fica com a chave que autoriza a retirada?
+    multiSelect: false
+    options:
+    - id: d
+      label: A Lia continua com ela
+      correct: true
+      feedback: Isso. A Lia delega o apoio, mas mantém a chave que autoriza a retirada.
+    - id: a
+      label: O validador escolhido
+      correct: false
+      feedback: O validador ganha peso de voto, mas não a chave de retirada.
+    - id: e
+      label: Ninguém, até a época virar
+      correct: false
+      feedback: A virada da época muda o saldo ativo. A chave continua com a Lia o
+        tempo todo.
+    - id: c
+      label: O prestador do on-ramp
+      correct: false
+      feedback: O on-ramp converte reais em tokens. Não tem relação com a conta de
+        stake.
+    - id: b
+      label: A Solana Foundation
+      correct: false
+      feedback: A fundação não guarda chaves de quem faz staking.
+    explanation: No stake nativo, o validador ganha peso de voto e a Lia mantém a
+      chave de retirada.
+  - id: q3
+    prompt: Na conta da tesouraria, o que é o spread?
+    multiSelect: false
+    options:
+    - id: c
+      label: A tarifa fixa do prestador
+      correct: false
+      feedback: A tarifa do prestador é cobrada à parte. O spread vem embutido.
+    - id: b
+      label: O prazo para o crédito em reais
+      correct: false
+      feedback: O prazo depende do serviço contratado. Não é o spread.
+    - id: e
+      label: A diferença embutida na cotação
+      correct: true
+      feedback: Isso. É a diferença que vem dentro da taxa de câmbio usada.
+    - id: a
+      label: A taxa paga à rede em SOL
+      correct: false
+      feedback: A taxa da rede é outro custo. O spread está na cotação.
+    - id: d
+      label: O limite de valor por operação
+      correct: false
+      feedback: Limites são regras das pontas do trajeto, não o spread.
+    explanation: O spread é a diferença embutida na cotação, somada à taxa da rede
+      e às tarifas.
+  - id: q4
+    prompt: Na prova de participação, do que depende o peso do voto de um validador?
+    multiSelect: false
+    options:
+    - id: b
+      label: Do número de transações que ele confere
+      correct: false
+      feedback: Conferir transações é o trabalho dele, mas não define o peso do voto.
+    - id: c
+      label: Do tempo que o computador dele está ligado
+      correct: false
+      feedback: O desempenho afeta as recompensas. O peso vem do SOL ativo.
+    - id: d
+      label: De quantos blocos ele já publicou na rede
+      correct: false
+      feedback: Publicar blocos faz parte do papel, não define o peso do voto.
+    - id: e
+      label: Da cidade onde o validador está instalado
+      correct: false
+      feedback: A localização não pesa. O que pesa é o SOL ativo delegado.
+    - id: a
+      label: Da quantidade de SOL ativo que o apoia
+      correct: true
+      feedback: Isso. Mais SOL ativo apoiando o validador, mais peso no voto.
+    explanation: Em proof of stake, o peso do voto depende do SOL ativo que apoia
+      o validador.
+  - id: q5
+    prompt: A recompensa bruta da posição da Lia é 1 SOL, e a comissão do validador
+      é 5%. Quanto ela recebe?
+    multiSelect: false
+    options:
+    - id: b
+      label: 0,05 SOL
+      correct: false
+      feedback: Esse é o valor da comissão, a parte do validador.
+    - id: a
+      label: 1 SOL
+      correct: false
+      feedback: A comissão sai da recompensa bruta antes de chegar à Lia.
+    - id: c
+      label: 1,05 SOL
+      correct: false
+      feedback: A comissão é descontada, não somada.
+    - id: e
+      label: 0,5 SOL
+      correct: false
+      feedback: 5% de 1 SOL é 0,05, não 0,5.
+    - id: d
+      label: 0,95 SOL
+      correct: true
+      feedback: Isso. 1 SOL menos 5% de comissão dá 0,95 SOL.
+    explanation: 1 SOL menos a comissão de 5% (0,05 SOL) dá 0,95 SOL. É um exemplo
+      fictício.

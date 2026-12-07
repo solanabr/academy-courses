@@ -1,0 +1,155 @@
+id: lesson-iwb-seguranca
+slug: seguranca-e-participacao-responsavel
+title: Segurança e participação responsável
+skills:
+- keypairs-wallets
+- signers
+blocks:
+- key: header
+  type: prose
+  src: header.md
+- key: video
+  type: video
+  url: https://www.youtube.com/watch?v=Yd3e9nGHMdc
+- key: content
+  type: prose
+  src: intro.md
+- key: quiz
+  type: quiz
+  questions:
+  - id: q1
+    prompt: 'A mensagem usa o nome da oficina e diz: "abra o link em 5 minutos ou
+      perca o acesso". Que técnica é essa?'
+    multiSelect: false
+    options:
+    - id: c
+      label: Custódia de terceiros
+      correct: false
+      feedback: Custódia de terceiros é deixar as chaves com uma empresa. A mensagem
+        tenta apressar a Lia.
+    - id: b
+      label: Engenharia social
+      correct: true
+      feedback: Isso. O nome conhecido e o prazo curto criam pressa para a vítima
+        não conferir.
+    - id: e
+      label: Prova de participação
+      correct: false
+      feedback: Prova de participação é como a rede pesa os votos dos validadores.
+    - id: d
+      label: Liquidação na rede
+      correct: false
+      feedback: Liquidação é a conclusão de uma transferência.
+    - id: a
+      label: Revogação de permissão
+      correct: false
+      feedback: Revogar cancela uma permissão. A mensagem tenta conseguir uma.
+    explanation: Usar um nome conhecido e inventar um prazo curto é engenharia social.
+  - id: q2
+    prompt: A página pede para permitir que um endereço acesse até 20 dólares digitais.
+      O que essa permissão faz?
+    multiSelect: false
+    options:
+    - id: d
+      label: Só mostra ao site o endereço público
+      correct: false
+      feedback: Isso é conectar. Permitir vai além.
+    - id: c
+      label: Deixa outro endereço mover os tokens dela
+      correct: true
+      feedback: Isso. E não só naquele momento, mas também depois.
+    - id: a
+      label: Envia 20 dólares uma única vez ao armazém
+      correct: false
+      feedback: Isso seria um envio. Uma permissão deixa outro endereço mover os tokens.
+    - id: e
+      label: Troca a frase de recuperação da carteira
+      correct: false
+      feedback: A frase de recuperação não muda com uma permissão.
+    - id: b
+      label: Mostra o certificado sem custo para a Lia
+      correct: false
+      feedback: O certificado não precisa de acesso ao saldo. Esse é o sinal de golpe.
+    explanation: Enviar autoriza uma transferência específica. Permitir deixa outro
+      endereço mover tokens, também depois.
+  - id: q3
+    prompt: A Lia revoga uma permissão depois de um envio já executado. O que acontece
+      com o envio?
+    multiSelect: false
+    options:
+    - id: a
+      label: É desfeito, e o saldo volta
+      correct: false
+      feedback: A revogação não desfaz o que já foi executado.
+    - id: b
+      label: 'Nada: revogar vale para o futuro'
+      correct: true
+      feedback: Isso. Revogar cancela a permissão para movimentações futuras.
+    - id: d
+      label: O validador estorna metade
+      correct: false
+      feedback: Validadores não estornam transferências.
+    - id: c
+      label: A rede devolve só a taxa em SOL
+      correct: false
+      feedback: A taxa também já foi paga e não volta.
+    - id: e
+      label: Fica pendente até a próxima época
+      correct: false
+      feedback: Épocas tratam do saldo de stake. Um envio executado já está concluído.
+    explanation: Revogar cancela a permissão para movimentações futuras. Um envio
+      executado não se desfaz.
+  - id: q4
+    prompt: O fornecedor precisa devolver um valor pago a mais. O que a Lia pode compartilhar
+      com ele?
+    multiSelect: false
+    options:
+    - id: c
+      label: Uma permissão de acesso
+      correct: false
+      feedback: Para receber, ninguém precisa de permissão sobre o seu saldo.
+    - id: e
+      label: A senha do aplicativo
+      correct: false
+      feedback: A senha protege o aplicativo e não serve para receber.
+    - id: d
+      label: O endereço público
+      correct: true
+      feedback: Isso. Ele serve para receber, como uma chave Pix.
+    - id: b
+      label: A frase de recuperação
+      correct: false
+      feedback: A frase restaura as chaves. Ela é só sua.
+    - id: a
+      label: A chave privada
+      correct: false
+      feedback: A chave privada assina. Nunca a compartilhe.
+    explanation: O endereço público pode ser compartilhado para receber. A chave privada
+      e a frase de recuperação, nunca.
+  - id: q5
+    prompt: Um e-mail do fornecedor traz um endereço novo para o pagamento. O que
+      a Lia deve fazer?
+    multiSelect: false
+    options:
+    - id: a
+      label: Pagar no endereço novo, porque o e-mail tem logotipo
+      correct: false
+      feedback: Logotipo pode ser copiado. Ele não prova quem enviou.
+    - id: e
+      label: Confirmar com o fornecedor pelo canal que já usa
+      correct: true
+      feedback: Isso. Antes de assinar, ela confirma a mudança pelo canal conhecido.
+    - id: d
+      label: Pedir a um validador que confirme o endereço
+      correct: false
+      feedback: Validadores não sabem qual endereço é do fornecedor.
+    - id: b
+      label: Conferir só os primeiros caracteres do endereço
+      correct: false
+      feedback: A tela pode abreviar, mas a Lia confere o endereço completo.
+    - id: c
+      label: Pagar metade em cada endereço para testar
+      correct: false
+      feedback: Metade num endereço falso também se perde.
+    explanation: Um endereço novo é confirmado com o fornecedor pelo canal que a Lia
+      já usa, antes de assinar.

@@ -170,6 +170,42 @@ const CARDS = [
     "<b>Devnet</b> e <b>Testnet:</b> aprender sem dinheiro real",
     "Esmola muito alta? <b>Desconfie e pesquise</b>",
   ]],
+  ["pagamentos-stablecoins-e-staking", "Pagamentos, stablecoins<br>e staking", "Uma manhã no edifício Horizonte", [
+    "<b>Solana Pay:</b> o pedido no QR Code",
+    "A loja <b>confere</b> token, valor e endereço",
+    "<b>Tesouraria:</b> quanto sai e quanto chega",
+    "<b>Staking:</b> delegar SOL a um validador",
+  ]],
+  ["defi-servicos-financeiros-digitais", "DeFi: serviços<br>financeiros digitais", "Fichas, prateleiras e garantias", [
+    "<b>DEX:</b> você troca pela sua carteira",
+    "<b>Slippage:</b> estimou 98, recebeu 97",
+    "<b>Garantia</b> maior que a dívida",
+    "De onde vem o <b>rendimento</b>?",
+  ]],
+  ["nfts-comunidades-jogos-e-credenciais", "NFTs, comunidades,<br>jogos e credenciais", "Um festival digital na cidade da Lia", [
+    "<b>NFT:</b> cada unidade tem identidade própria",
+    "Emitido pelo festival? <b>Já foi usado?</b>",
+    "<b>Metadados:</b> a etiqueta da caixa",
+    "Quer vender camisetas? <b>Leia a licença</b>",
+  ]],
+  ["tokenizacao-de-ativos-do-mundo-real", "Tokenização de ativos<br>do mundo real", "Uma saca de café e um direito digital", [
+    "O token representa um <b>direito</b>",
+    "100 tokens, <b>90 sacas:</b> e agora?",
+    "<b>Emissor, custodiante</b> e auditor",
+    "Liquidez e <b>risco regulatório</b>",
+  ]],
+  ["seguranca-e-participacao-responsavel", "Segurança e<br>participação responsável", "Um certificado que pede acesso ao saldo", [
+    "Pressa e logotipo copiado: <b>engenharia social</b>",
+    "Confira o <b>domínio</b> e o endereço completo",
+    "<b>Enviar</b> não é o mesmo que <b>permitir</b>",
+    "Revogar <b>não desfaz</b> um envio",
+  ]],
+  ["primeira-experiencia-pratica-segura", "Primeira experiência<br>prática e segura", "Um pagamento de treino na Devnet", [
+    "<b>Carteira separada</b> e duas contas de teste",
+    "<b>Faucet:</b> SOL de teste para a padaria",
+    "Envie <b>0,01 SOL</b> ao armazém",
+    "No <b>explorador:</b> resultado, transferência e taxa",
+  ]],
 ];
 
 const cube = (x, y, size, rx, ry, logo) => {

@@ -1,0 +1,154 @@
+id: lesson-iwb-nfts-credenciais
+slug: nfts-comunidades-jogos-e-credenciais
+title: NFTs, comunidades, jogos e credenciais
+skills:
+- token-metadata
+- state-compression
+blocks:
+- key: header
+  type: prose
+  src: header.md
+- key: video
+  type: video
+  url: https://www.youtube.com/watch?v=4LgQRepXjKk
+- key: content
+  type: prose
+  src: intro.md
+- key: quiz
+  type: quiz
+  questions:
+  - id: q1
+    prompt: Por que o ingresso da cadeira 12 ajuda a explicar um token não fungível?
+    multiSelect: false
+    options:
+    - id: b
+      label: Porque o festival pode trocá-lo por outro igual
+      correct: false
+      feedback: Trocar o ingresso troca o lugar. Por isso ele não é fungível.
+    - id: d
+      label: Porque ele só funciona com internet rápida
+      correct: false
+      feedback: A velocidade da internet não tem relação com a fungibilidade.
+    - id: e
+      label: Porque fica guardado fora de qualquer blockchain
+      correct: false
+      feedback: Um token é uma unidade registrada numa blockchain.
+    - id: a
+      label: Porque custou mais caro que os outros ingressos
+      correct: false
+      feedback: Os ingressos da Lia e da Bia custaram o mesmo preço.
+    - id: c
+      label: Porque cada unidade tem identidade própria
+      correct: true
+      feedback: Isso. Como um lugar numerado, cada unidade é única.
+    explanation: Não fungível quer dizer que cada unidade tem identidade própria,
+      como um ingresso numerado.
+  - id: q2
+    prompt: Um ingresso autêntico já foi usado. O que a portaria faz na segunda tentativa
+      de entrada?
+    multiSelect: false
+    options:
+    - id: d
+      label: Recusa a entrada, mesmo sendo autêntico
+      correct: true
+      feedback: Isso. Origem e autorização para entrar são verificações diferentes.
+    - id: a
+      label: Libera, porque o ingresso é autêntico
+      correct: false
+      feedback: Autêntico responde à origem. A autorização para entrar é outra verificação.
+    - id: c
+      label: Apaga o ingresso do registro da rede
+      correct: false
+      feedback: A portaria recusa a entrada. O registro do ingresso continua existindo.
+    - id: b
+      label: Emite um ingresso novo para a cadeira
+      correct: false
+      feedback: A portaria confere o ingresso. Ela não emite outro.
+    - id: e
+      label: Pede um novo pagamento e libera
+      correct: false
+      feedback: O ingresso já foi usado. A regra do festival é recusar a segunda entrada.
+    explanation: O ingresso continua autêntico, mas já foi usado, e a portaria recusa
+      a segunda entrada.
+  - id: q3
+    prompt: O que são os metadados de uma lembrança digital?
+    multiSelect: false
+    options:
+    - id: d
+      label: A licença de uso comercial da obra
+      correct: false
+      feedback: A licença diz como a obra pode ser usada. Os metadados descrevem o
+        item.
+    - id: a
+      label: A chave privada da carteira que recebeu o item
+      correct: false
+      feedback: A chave privada é o segredo de quem assina. Não é um dado do item.
+    - id: b
+      label: Informações que descrevem o item
+      correct: true
+      feedback: Isso. Nome, edição e o endereço onde a imagem está guardada, como
+        a etiqueta de uma caixa.
+    - id: c
+      label: O preço pago pela lembrança no festival
+      correct: false
+      feedback: A lembrança foi recebida no mural. Os metadados descrevem o item.
+    - id: e
+      label: A prova de que o passe faz parte do conjunto
+      correct: false
+      feedback: Essa prova é usada nos NFTs comprimidos, com a árvore de Merkle.
+    explanation: 'Metadados são informações que descrevem o item: nome, edição e onde
+      a imagem está guardada.'
+  - id: q4
+    prompt: Por que o festival emitiria os 10 mil passes como NFTs comprimidos?
+    multiSelect: false
+    options:
+    - id: a
+      label: Para cada passe ganhar uma imagem menor
+      correct: false
+      feedback: A compressão não mexe na imagem. Ela muda como a rede guarda o conjunto.
+    - id: b
+      label: Para os passes dispensarem um emissor
+      correct: false
+      feedback: Os passes continuam tendo um emissor, o festival.
+    - id: d
+      label: Para os passes valerem em qualquer jogo
+      correct: false
+      feedback: Para valer em outro jogo, esse jogo precisa reconhecer o item.
+    - id: c
+      label: Para ninguém saber qual carteira tem cada passe
+      correct: false
+      feedback: A compressão não esconde quem controla cada passe.
+    - id: e
+      label: Para a emissão ocupar menos espaço na rede
+      correct: true
+      feedback: Isso. A rede guarda um resumo do conjunto numa árvore de Merkle.
+    explanation: Com NFTs comprimidos, a rede guarda um resumo do conjunto, e a emissão
+      ocupa menos espaço.
+  - id: q5
+    prompt: A Lia quer vender camisetas com a arte da lembrança. Onde ela encontra
+      a resposta?
+    multiSelect: false
+    options:
+    - id: b
+      label: No registro da carteira dona
+      correct: false
+      feedback: O registro mostra qual carteira controla a lembrança, não o direito
+        de uso.
+    - id: e
+      label: No certificado da oficina
+      correct: false
+      feedback: O certificado comprova a oficina. Não trata da arte do mural.
+    - id: a
+      label: Na licença da obra
+      correct: true
+      feedback: Isso. A licença diz se a imagem pode ser usada num produto para vender.
+    - id: c
+      label: Nos metadados do item
+      correct: false
+      feedback: Os metadados descrevem o item. As condições de uso estão na licença.
+    - id: d
+      label: Na portaria do festival
+      correct: false
+      feedback: A portaria confere ingressos. Não decide sobre uso comercial.
+    explanation: O registro mostra quem controla a lembrança. O uso comercial da arte
+      depende da licença.
