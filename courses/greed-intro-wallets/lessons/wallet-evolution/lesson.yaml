@@ -22,7 +22,7 @@ blocks:
           - id: c
             label: "The service converts your money into a stablecoin, routes it over a blockchain, then converts it back to cash"
             correct: false
-            feedback: "Traditional digital payment services do not use stablecoins or blockchain technology. They operate on legacy banking infrastructure."
+            feedback: "A normal Venmo or PayPal payment does not use a stablecoin or a blockchain. PayPal has a stablecoin, PYUSD, but it is a separate feature."
           - id: d
             label: "Your money sits in a temporary escrow account until the recipient manually withdraws it to their bank"
             correct: false
@@ -39,7 +39,7 @@ blocks:
           - id: c
             label: "In banking, an institution controls your funds; in self-custody, you hold the keys with no middleman"
             correct: true
-            feedback: "Correct. Self-custody means no institution holds your funds, can freeze your account, or can deny you access. You control the keys, and that control works in both directions: no one can help you if you lose them."
+            feedback: "Correct. Self-custody means no institution holds your keys, can lock your wallet, or can deny you access to it. You control the keys, and that control works in both directions: no one can help you if you lose them."
           - id: d
             label: "Banks use centralized servers managed by the institution, while crypto wallets rely on decentralized network infrastructure"
             correct: false

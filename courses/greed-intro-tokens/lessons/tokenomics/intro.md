@@ -32,7 +32,7 @@ Some tokens have a hard cap on total issuance. Bitcoin's 21 million limit is the
 
 ### Infinite Supply and Emissions
 
-Tokens like ETH, SOL, and DOGE have no capped supply. They emit new tokens on an ongoing basis to reward validators and maintain network security. These emissions typically decrease over time. Solana's emission schedule, for example, reduces year over year. The design assumes that long-term demand for SOL as a gas and staking asset will keep pace with new supply.
+Tokens like ETH, SOL, and DOGE have no capped supply. They emit new tokens on an ongoing basis to reward validators or miners and maintain network security. Each network sets its own rule. Solana's inflation rate, for example, falls year over year, while Ethereum's issuance depends on how much ETH is staked. The design assumes that long-term demand for SOL as a gas and staking asset will keep pace with new supply.
 
 ### Burn Mechanisms
 

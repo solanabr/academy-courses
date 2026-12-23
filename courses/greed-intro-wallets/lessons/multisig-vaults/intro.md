@@ -26,7 +26,7 @@ Two tools dominate the space on Solana:
 
 **Realms** is the governance layer for DAOs on Solana. Built on the SPL Governance program, it handles proposals, votes, and token-weighted or NFT-weighted governance. A treasury placed under Realms governance operates under explicit rules: voting thresholds, quorum requirements, timelocks, and configurable approval paths. Token holders create proposals, the community votes, and if the proposal passes the configured threshold, it triggers an on-chain action. Projects like Marinade and MonkeDAO use Realms to run their DAOs.
 
-**Squads** is the multi-sig layer most Solana users interact with directly. It lets you create a shared wallet with multiple designated signers and a threshold rule. Every transaction becomes a proposal that eligible signers can approve or reject. Once the threshold is met, the transaction executes. Until then, it sits pending.
+**Squads** is the multi-sig layer most Solana users interact with directly. It lets you create a shared wallet with multiple designated signers and a threshold rule. Every transaction becomes a proposal that eligible signers can approve or reject. Once the threshold is met, the transaction is approved, and a member can execute it. Until then, it sits pending.
 
 Squads and Realms are designed to work together. A DAO typically uses Realms for the deliberation layer, where token holders vote on what should happen, and a Squads multi-sig for the execution layer, where a smaller group of trusted operators actually signs the transactions that carry out the approved proposal. Realms owns the politics. Squads owns the keys. By default, Squads does not check that a vote passed, so the DAO trusts its signers to act only on approved proposals.
 
@@ -40,7 +40,7 @@ The **threshold** is the number M in the M-of-N. It is recorded at creation and 
 
 The **vote state** is a running record of which signers have approved the current pending transaction. Every time a recognized signer approves, the program checks their key against the signer list, records their vote, and counts the approvals.
 
-The **threshold check** is the rule it enforces. When a signer approves, the program counts the total approvals. If the count is below the threshold, nothing happens yet. If the count meets or exceeds the threshold, the program executes the transaction. Once it executes, the vote state resets and the multi-sig is ready for the next proposal.
+The **threshold check** is the rule it enforces. When a signer approves, the program counts the total approvals. If the count is below the threshold, nothing happens yet. If the count meets or exceeds the threshold, the transaction is approved. On Squads, a member with permission then sends one more transaction to execute it. Each new proposal starts its own count.
 
 ## Vaults: Programmable Storage
 
@@ -50,7 +50,7 @@ The most common vault feature is a **timelock**. When a transaction is approved,
 
 Other vault designs enforce daily withdrawal limits, cap single-transaction sizes, or restrict destinations. Some vaults are deposit-only under normal conditions and require a separate governance action to unlock withdrawals. Each rule narrows what an attacker can accomplish even if they manage to pass a malicious transaction through the signing layer.
 
-On Solana, vaults appear in several forms. The Metaplex Vault Program handles NFT custody and fractionalization. For fungible tokens, teams frequently build custom vault programs tailored to their treasury rules, sometimes gating withdrawals behind a Realms vote or a Squads approval.
+On Solana, vaults appear in several forms. Every Squads multi-sig has vaults that can hold tokens and NFTs. Teams with special needs build custom vault programs tailored to their treasury rules, sometimes gating withdrawals behind a Realms vote or a Squads approval.
 
 ## Layered Security Architecture
 

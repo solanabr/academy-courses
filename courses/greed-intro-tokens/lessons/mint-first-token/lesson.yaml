@@ -81,17 +81,17 @@ blocks:
           - id: a
             label: "They use a different creation mechanism that bypasses the Token Program and builds tokens through a custom contract"
             correct: false
-            feedback: "All SPL tokens, whether created through a launchpad or the CLI, are managed by the same on-chain Token Program. Launchpads do not bypass it."
+            feedback: "Tokens created through a launchpad or the CLI are managed by Solana's shared token programs: the Token Program or Token-2022. Launchpads do not bypass them."
           - id: b
-            label: "They run the same on-chain instructions but wrap them in a user-friendly form-based interface"
+            label: "They run the same kind of on-chain steps but wrap them in a user-friendly form-based interface"
             correct: true
-            feedback: "Correct. Behind every launchpad form is the same sequence of on-chain instructions you performed manually. The launchpad abstracts the CLI steps into buttons and fields, but the blockchain operations are identical."
+            feedback: "Correct. Behind a launchpad form are the same kinds of on-chain steps you performed manually: create the mint, create a token account, and mint the supply. Many launchpads also add their own steps, such as a bonding curve."
           - id: c
             label: "They create tokens on a separate sidechain and then bridge them back to Solana mainnet after the mint completes"
             correct: false
-            feedback: "Launchpads create tokens directly on Solana mainnet (or devnet) using the native Token Program. No sidechain or bridge is involved."
+            feedback: "Launchpads create tokens directly on Solana mainnet (or devnet) using the Token Program or Token-2022. No sidechain or bridge is involved."
           - id: d
             label: "They handle metadata and logo creation for the token, while the actual minting step still requires CLI commands"
             correct: false
             feedback: "Launchpads handle the full flow: mint creation, supply minting, metadata, and often initial liquidity. They do not leave the minting step to the user."
-        explanation: "No-code launchpads are user-friendly wrappers around the same on-chain instructions you executed via the CLI. When you press mint on pump.fun or any other launchpad, it constructs and sends the same create-token, create-account, and mint transactions. Understanding the CLI workflow means you know exactly what those platforms do under the hood, and you can operate independently if a platform is unavailable or lacks an option you need."
+        explanation: "No-code launchpads are user-friendly wrappers around the same kind of on-chain steps you executed via the CLI. When you press mint on a launchpad such as pump.fun, its program creates the mint, creates the token account, and mints the supply for you, using the Token Program or Token-2022. Understanding the CLI workflow means you know exactly what those platforms do under the hood, and you can operate independently if a platform is unavailable or lacks an option you need."

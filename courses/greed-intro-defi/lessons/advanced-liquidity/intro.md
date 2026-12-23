@@ -31,7 +31,7 @@ The optimal strategy depends on the pair's volatility:
 - **Stable pairs** (USDC/USDT): Very tight ranges work well. Price barely moves, so the risk of going out of range is low and fee efficiency is high.
 - **Volatile pairs** (SOL/USDC): A narrower range generates higher fees when active but requires frequent adjustment as the price swings. A wider range earns less per trade but stays active longer with less management overhead.
 
-Automation tools like Gamma, Arrakis, and Visor have emerged to help manage CLMM positions, automatically rebalancing when the price drifts. On Solana, some vault protocols offer similar automation for Raydium and Orca Whirlpool positions.
+Automation tools like Gamma (formerly Visor) and Arrakis have emerged to help manage CLMM positions, automatically rebalancing when the price drifts. On Solana, some vault protocols offer similar automation for Raydium and Orca Whirlpool positions.
 
 ## Dynamic Liquidity: DLMMs
 

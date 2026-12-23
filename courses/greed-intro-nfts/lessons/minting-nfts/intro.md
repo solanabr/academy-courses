@@ -35,7 +35,7 @@ Here is what a typical minting flow looks like:
 
 1. **Connect your wallet** — the site requests your address and the ability to request transaction signatures. It will never ask for your seed phrase. If a minting site ever does, close the tab immediately.
 2. **Fill in the details** — enter a name, a symbol (a short ticker, usually three to five characters), and a description. An external URL is optional.
-3. **Upload your image** — the platform uploads it to Arweave or IPFS. The file will outlive any company's server because it lives on decentralized storage.
+3. **Upload your image** — the platform uploads it to Arweave or IPFS. Arweave is built for permanent storage, paid once upfront. A file on IPFS stays available only while at least one node keeps a copy, which is called pinning.
 4. **Set attributes and royalties** — attributes are traits written into the metadata (skip them for a first mint or add a couple to see how they display). Royalties set a percentage that goes back to the creator wallet on each secondary sale. Creator splits can divide royalties across up to five wallets.
 5. **Choose mutability** — the "Is Mutable" toggle decides whether the metadata can ever change after minting. Leave it on and you can fix a typo or update the image later. Turn it off and the on-chain record is locked forever. The image stays the same only if its file is on permanent storage.
 6. **Mint** — confirm the transaction in your wallet. Read the transaction screen before approving. The asset appears in your collectibles tab within seconds.

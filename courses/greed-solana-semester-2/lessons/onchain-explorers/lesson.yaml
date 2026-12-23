@@ -43,7 +43,7 @@ blocks:
           - id: a
             label: "The verified source code of each smart contract that was invoked during the transaction's execution on-chain"
             correct: false
-            feedback: "Explorers do not show source code. Program interactions show which programs were invoked and what instructions they executed."
+            feedback: "This section does not show source code. Solscan has a separate Verification tab on a program's page for that. Program interactions show which programs were invoked and what instructions they executed."
           - id: b
             label: "Which programs were called, what instructions ran, and what accounts changed"
             correct: true
@@ -70,9 +70,9 @@ blocks:
             correct: true
             feedback: "Correct. Explorers let you verify the mint address, check whether mint authority is revoked, and see how tokens are distributed, which are key signals for evaluating legitimacy."
           - id: d
-            label: "Check the trust rating the explorer assigns to each listed token as an investor protection feature"
+            label: "Trust the explorer's reputation label on the token page as proof that the token is a safe investment"
             correct: false
-            feedback: "Explorers do not assign ratings or scores to tokens. They present on-chain data objectively, and the analysis is up to you."
+            feedback: "Solscan does show reputation labels, but a label is not a safety guarantee. Use it as one signal, and check the on-chain facts yourself."
         explanation: "Blockchain explorers let you inspect a token's mint address (to confirm it matches official sources), check whether the mint authority has been revoked (preventing infinite minting), and analyze holder distribution to spot concentration risks. These checks are fundamental DYOR steps before interacting with any token."
       - id: q4
         prompt: "What can an explorer do better when a program has published its IDL on-chain?"

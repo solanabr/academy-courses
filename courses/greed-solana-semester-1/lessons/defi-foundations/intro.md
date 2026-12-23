@@ -49,7 +49,7 @@ Borrowing and lending are central pillars of DeFi. Users deposit assets as colla
 Key concepts to understand:
 
 - **APY vs APR** -- APY includes compounding; APR does not. A platform advertising 20% APY compounded daily translates to roughly 18.18% APR. Always check which metric is being used.
-- **Liquidation risk** -- If the value of your collateral falls below the protocol's threshold, it is automatically sold to repay your loan. This is called a margin call, and it happens fast during market swings.
+- **Liquidation risk** -- If the value of your collateral falls below the protocol's threshold, it is automatically sold to repay your loan. This is called liquidation, and it happens fast during market swings. Unlike a margin call from a broker, it usually gives you no extra time to add funds.
 - **Smart contract risk** -- All DeFi protocols carry the risk of bugs or vulnerabilities in their code that could lead to loss of funds.
 - **Variable vs fixed rates** -- Most DeFi rates are variable, fluctuating with market conditions. Fixed-rate options exist but are less common.
 

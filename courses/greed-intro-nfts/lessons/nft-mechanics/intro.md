@@ -12,7 +12,7 @@ Blockchains are expensive storage. Every byte written on-chain must be replicate
 
 That pointer leads to one of three places:
 
-- **IPFS (InterPlanetary File System)** — a decentralized network where files are addressed by their content hash rather than a server location. If the file exists anywhere on the network, IPFS can find it. This is the most common choice for projects that prioritize permanence.
+- **IPFS (InterPlanetary File System)** — a decentralized network where files are addressed by their content hash rather than a server location. If the file exists anywhere on the network, IPFS can find it. The file does not stay there by itself: at least one node must keep a copy, which is called pinning.
 - **Arweave** — a storage layer designed for permanent data, paid once upfront. Solana projects use it heavily because it is fast, affordable, and philosophically aligned with on-chain ownership. Most Solana NFT metadata lives on Arweave.
 - **Centralized servers** — a traditional hosting provider like AWS or a project's own website. This is the cheapest option but the riskiest. If the project shuts down or misses a hosting payment, the image vanishes. Several well-known NFT collections have already lost their art this way.
 
