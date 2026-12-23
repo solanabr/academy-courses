@@ -94,4 +94,4 @@ blocks:
             label: "When bridged tokens arrive on the destination chain broken into smaller denominations that cannot be recombined into a whole unit"
             correct: false
             feedback: "Bridges transfer full amounts. Fragmentation refers to ecosystem-level splitting of liquidity across different wrapped token standards, not to token denomination."
-        explanation: "When multiple bridges move the same asset (like ETH) to Solana, each creates its own wrapped version, such as whETH, weETH, or soETH. DeFi apps must choose which to support, users holding the wrong version get locked out of certain protocols, and overall liquidity is split across incompatible tokens instead of being unified."
+        explanation: "When multiple bridges move the same asset (like ETH) to Solana, each creates its own wrapped version, such as whETH or soETH. DeFi apps must choose which to support, users holding the wrong version get locked out of certain protocols, and overall liquidity is split across incompatible tokens instead of being unified."

@@ -52,7 +52,7 @@ blocks:
             label: "Low turnout triggers a lockdown of the DAO treasury that stays in place until member participation rates improve."
             correct: false
             feedback: "DAOs do not have lockdown mechanisms tied to participation rates. If quorum is met, proposals execute normally."
-        explanation: "The governance paradox is that low participation concentrates power in the hands of whales and insiders who consistently show up. When only two to three percent of token holders vote, anyone holding one to two percent of the supply can determine the outcome of any proposal. The system is structurally democratic but functionally oligarchic."
+        explanation: "The governance paradox is that low participation concentrates power in the hands of whales and insiders who consistently show up. When only two to three percent of token holders vote, anyone holding one to two percent of the supply can often decide a proposal, as long as it reaches quorum. The system is structurally democratic but functionally oligarchic."
       - id: q3
         prompt: "A token holder who lacks the time to evaluate proposals delegates their voting power to a trusted community member. What is the main tradeoff of this approach?"
         multiSelect: false

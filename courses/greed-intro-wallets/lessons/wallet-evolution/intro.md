@@ -44,7 +44,7 @@ When you create a blockchain wallet, you generate a private key — a piece of c
 
 This is **self-custody**. Sometimes called "banking yourself." It is the idea that you do not need a middleman to hold, move, or manage your money. The blockchain itself acts as the ledger, the consensus mechanism acts as the validator, and your wallet is the interface to all of it.
 
-The implications are significant. No one can freeze your crypto wallet because they do not like your politics. No bank holiday can lock you out of your funds. No wire transfer takes three business days. But also: no one can reverse a mistake you made, recover a key you lost, or reimburse you for a scam you fell for.
+The implications are significant. No one can lock your crypto wallet because they do not like your politics. There is one limit: the issuers of some tokens, such as USDC, can freeze those tokens in any wallet. No bank holiday can lock you out of your funds. No wire transfer takes three business days. But also: no one can reverse a mistake you made, recover a key you lost, or reimburse you for a scam you fell for.
 
 Self-custody is freedom and responsibility in equal measure.
 
@@ -86,6 +86,6 @@ What matters is that you understand the tradeoffs. When you choose a custodial w
 
 - The word "wallet" has evolved from physical coin pouches to digital payment apps to cryptographic key managers — each stage reflecting a shift in who controls your money.
 - Digital wallets (PayPal, Venmo, Apple Pay) are interfaces for the existing banking system. They inherited its convenience and its limitations: fees, delays, geographic restrictions, and institutional dependencies.
-- Blockchain wallets represent a fundamentally different model: **self-custody**, where you hold the keys and no intermediary can intervene. No freezes, no bank holidays, no three-day settlements — but also no safety net.
+- Blockchain wallets represent a fundamentally different model: **self-custody**, where you hold the keys and no intermediary can intervene. No locked accounts, no bank holidays, no three-day settlements — but also no safety net.
 - On Solana, transactions cost fractions of a cent and settle in under a second, compared to 25-50 USD and 3-5 days for international bank wires.
 - Trust shifts from centralized institutions (bank, regulator, insurer) to a distributed model (consensus mechanism, smart contract code, your own key management). Neither model is perfect — the question is where you want the risk to sit.

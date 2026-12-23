@@ -26,7 +26,7 @@ One of the most remarkable innovations in DeFi lending is the **flash loan**. A 
 
 ### Stablecoins
 
-Volatility is one of the biggest barriers to using crypto for everyday finance. Stablecoins solve this by pegging their value to a stable asset, typically the US dollar. USDC and USDT are backed by reserves held by centralized issuers, while DAI takes a fully decentralized approach: it is minted through MakerDAO's system of collateralized debt positions, where users lock crypto assets to generate new DAI.
+Volatility is one of the biggest barriers to using crypto for everyday finance. Stablecoins solve this by pegging their value to a stable asset, typically the US dollar. USDC and USDT are backed by reserves held by centralized issuers, while DAI takes a more decentralized approach: it is minted through Sky (formerly MakerDAO), where users lock collateral in smart contracts to generate new DAI.
 
 Stablecoins serve as the backbone of DeFi. They are the base currency for most liquidity pools, lending markets, and yield strategies, providing a reliable unit of account in an otherwise volatile ecosystem.
 
@@ -52,7 +52,7 @@ NFTs follow their own standards: **ERC-721** on Ethereum and the **Metaplex** st
 
 ## Challenges Ahead
 
-DeFi is not without risk. Smart contract vulnerabilities have led to hundreds of millions of dollars in losses. Regulatory frameworks are still evolving, and the complexity of interacting protocols can expose users to risks they may not fully understand. As DeFi matures, security practices, formal verification, and clearer regulation will be essential to its long-term growth.
+DeFi is not without risk. Hacks and exploits of DeFi protocols have caused more than $9 billion in losses, according to DefiLlama (December 2026). Regulatory frameworks are still evolving, and the complexity of interacting protocols can expose users to risks they may not fully understand. As DeFi matures, security practices, formal verification, and clearer regulation will be essential to its long-term growth.
 
 ## Key Takeaways
 

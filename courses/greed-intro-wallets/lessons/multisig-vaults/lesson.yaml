@@ -26,12 +26,12 @@ blocks:
           - id: b
             label: "The transaction stays pending until at least one more signer approves, reaching the required threshold of three."
             correct: true
-            feedback: "Correct. The multi-sig program counts approvals and executes when the count meets or exceeds the threshold, which is three."
+            feedback: "Correct. The multi-sig program counts approvals. The transaction can be executed once the count reaches the threshold, which is three."
           - id: a
             label: "The transaction executes at this point because two out of five signers already represent a sufficient majority."
             correct: false
             feedback: "A majority would be three out of five. Two approvals is below the configured threshold of three."
-        explanation: "In an M-of-N multi-sig, M is the minimum number of approvals required. The transaction stays pending until exactly M signers have approved. In a 3-of-5, that means three approvals trigger execution and nothing happens before that."
+        explanation: "In an M-of-N multi-sig, M is the minimum number of approvals required. The transaction stays pending until M signers have approved. In a 3-of-5, three approvals make the transaction ready, and a member can then execute it. Nothing can move before that."
       - id: q2
         prompt: "A Solana DAO uses both Realms and a Squads multi-sig. Which statement best describes their respective roles?"
         multiSelect: false

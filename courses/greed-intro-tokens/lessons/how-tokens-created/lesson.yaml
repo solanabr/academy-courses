@@ -47,12 +47,12 @@ blocks:
           - id: c
             label: "The CLI exposes every parameter directly, while launchpads wrap them in a simplified interface"
             correct: true
-            feedback: "Exactly. Both use the same Token Program underneath, but the CLI exposes every setting directly while launchpads simplify the process for non-technical users."
+            feedback: "Exactly. Both use Solana's shared token programs underneath (the Token Program or Token-2022), but the CLI exposes every setting directly while launchpads simplify the process for non-technical users."
           - id: a
             label: "CLI tokens are stored on a separate blockchain from launchpad tokens, using a different consensus protocol"
             correct: false
-            feedback: "Both methods create tokens on the same Solana blockchain using the same underlying Token Program."
-        explanation: "The Solana CLI and no-code launchpads both create SPL tokens using the same on-chain Token Program. The difference is in the interface: the CLI gives developers granular control over every parameter (authorities, decimals, metadata), while launchpads wrap that complexity in a simple form. Under the hood, the resulting tokens are identical."
+            feedback: "Both methods create tokens on the same Solana blockchain, using the Token Program or Token-2022."
+        explanation: "The Solana CLI and no-code launchpads both create tokens with Solana's shared on-chain programs: the Token Program or Token-2022. The difference is in the interface: the CLI gives developers granular control over every parameter (authorities, decimals, metadata), while launchpads wrap that complexity in a simple form. Under the hood, both paths produce standard Solana tokens."
       - id: q3
         prompt: "What does Solana's Token-2022 standard add beyond the original Token Program?"
         multiSelect: false

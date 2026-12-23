@@ -44,7 +44,7 @@ The majority of tokens on Solana today are launched without writing a single lin
 - **Moonshot, dev.fun, boop.fun** and others support community-driven launches
 - **Believe, letsbonk, and similar platforms** cater to meme and community tokens
 
-These tools abstract away the technical complexity. A creator fills out a form, presses mint, and the token is live on Solana. Behind the scenes, every launchpad uses the same Token Program that a CLI developer would use directly.
+These tools abstract away the technical complexity. A creator fills out a form, presses mint, and the token is live on Solana. Behind the scenes, launchpads use the same shared programs that a CLI developer can use directly: the Token Program or Token-2022. New pump.fun coins, for example, can be created with Token-2022.
 
 ## Three Categories of Tokens
 
@@ -79,6 +79,6 @@ Tokens serve as the currency, collateral, access mechanism, and rules of engagem
 
 - Tokens are created through **smart contracts** that define their supply, name, transferability, and special features.
 - On Solana, the **Token Program** handles core functionality, the **Metadata Program** adds identity, and **Token-2022** enables advanced extensions.
-- Tokens can be created through a **technical path** (CLI and frameworks) or a **no-code path** (launchpads), both using the same underlying programs.
+- Tokens can be created through a **technical path** (CLI and frameworks) or a **no-code path** (launchpads), both using the same shared programs (the Token Program or Token-2022).
 - Blockchain tokens fall into three categories: **fungible** (currencies, governance), **non-fungible** (unique digital assets), and **security/asset-backed** (real-world value representations).
 - Understanding how tokens are created is foundational to navigating the Solana ecosystem as a user or builder.

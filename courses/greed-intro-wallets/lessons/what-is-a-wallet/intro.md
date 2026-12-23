@@ -13,9 +13,9 @@ At its core, a crypto wallet is a tool that manages the cryptographic keys contr
 There are two keys to understand:
 
 - **Public key** — Works like an account number. It is the address others use to send you funds. You can share it freely.
-- **Private key** — This is your proof of ownership. Its human-readable form is the seed phrase (12 or 24 words). Whoever holds the private key controls the wallet. Full stop.
+- **Private key** — This is your proof of ownership. Most wallets create it from a seed phrase (12 or 24 words), and one seed phrase can create many private keys. Whoever holds the private key or the seed phrase controls the funds. Full stop.
 
-This is the fundamental shift from traditional finance. No bank holds your funds. No institution can freeze your account. But that also means no one can bail you out if you lose access. True ownership means true responsibility.
+This is the fundamental shift from traditional finance. No bank holds your funds. No institution can lock your wallet, although the issuers of some tokens, such as USDC, can freeze those tokens. But self-custody also means no one can bail you out if you lose access. True ownership means true responsibility.
 
 ## Types of Wallets
 

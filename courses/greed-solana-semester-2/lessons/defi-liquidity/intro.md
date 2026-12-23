@@ -54,7 +54,7 @@ DeFi creates yield by turning liquidity into a productive asset. For AMM-based l
 
 ## Best Practices for LPs
 
-- **Start with stablecoin pairs** — USDC-USDT with tight CLMM ranges for consistent returns with relatively low volatility
+- **Start with stablecoin pairs** — USDC-USDT prices usually stay close together, so tight CLMM ranges need less attention. The main risk is a depeg, when one of the coins loses its $1 value
 - **Track your positions** — use Raydium's dashboard or Jupiter Portfolio to monitor range status and fee earnings
 - **Check pool volume** — low-volume pools generate fewer fees and may leave your capital idle
 - **Mind the protocol** — only LP through battle-tested, audited contracts
@@ -66,4 +66,4 @@ DeFi creates yield by turning liquidity into a productive asset. For AMM-based l
 - **CLMMs** let LPs concentrate capital in a specific price range for higher efficiency.
 - **DLMMs** organize liquidity into price bins and raise fees when the market is volatile.
 - **Impermanent loss** is the core risk for LPs — it increases when pooled token prices diverge.
-- **Start simple**: stablecoin pairs and conservative ranges are the safest entry point for new LPs.
+- **Start simple**: stablecoin pairs and conservative ranges are a lower-risk entry point for new LPs, but they are not risk-free.

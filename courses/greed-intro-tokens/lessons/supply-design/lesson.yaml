@@ -31,7 +31,7 @@ blocks:
             label: "Tokens with uncapped supply are reserved for internal protocol operations and do not trade on exchanges"
             correct: false
             feedback: "Tokens with uncapped supply like ETH and SOL are among the most traded assets on exchanges worldwide. Supply model does not restrict exchange listing."
-        explanation: "Protocols with uncapped supply use ongoing token emissions to pay validators and stakers who secure the network. Bitcoin's fixed 21 million cap means that once all coins are mined, security must be funded entirely by transaction fees. Ethereum and Solana chose a different path: controlled, decreasing emissions that sustain incentives while assuming that long-term demand for the token as gas and staking collateral will keep pace with supply growth."
+        explanation: "Protocols with uncapped supply use ongoing token emissions to pay validators and stakers who secure the network. Bitcoin's fixed 21 million cap means that once all coins are mined, security must be funded entirely by transaction fees. Ethereum and Solana chose a different path: ongoing, rule-based emissions that sustain incentives while assuming that long-term demand for the token as gas and staking collateral will keep pace with supply growth."
       - id: q2
         prompt: "What is the purpose of token burn mechanics, and when do they fail?"
         multiSelect: false

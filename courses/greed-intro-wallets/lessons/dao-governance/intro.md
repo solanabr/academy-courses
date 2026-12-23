@@ -52,7 +52,7 @@ The numbers are sobering. Research on major DAOs consistently shows voter partic
 
 The reasons for low participation are familiar: wallet fatigue from approving yet another transaction, interfaces that assume technical fluency, proposals written in language only core contributors can parse, and the basic economic problem that voting costs time and attention while the benefits are diffuse and long-term.
 
-When turnout is three percent, a well-organized group holding one or two percent of the supply can swing any vote they care about. Whales can buy influence. Founders can push through self-serving proposals during low-attention periods. The system is democratic on paper and oligarchic in practice.
+When turnout is three percent, a well-organized group holding one or two percent of the supply can swing many of the votes they care about. A quorum, the minimum number of votes that a proposal needs, limits this only if it is set high enough. Whales can buy influence. Founders can push through self-serving proposals during low-attention periods. The system is democratic on paper and oligarchic in practice.
 
 ## Experimental Solutions
 

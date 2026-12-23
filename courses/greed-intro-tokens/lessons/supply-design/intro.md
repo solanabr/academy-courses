@@ -10,13 +10,13 @@ This lesson explores how protocols choose to grow or shrink their token supply o
 
 ## Infinite Supply Is Not Lazy Design
 
-Tokens like ETH, SOL, and DOGE technically have no capped supply. They emit new tokens on a regular schedule to reward validators and maintain network security. These emissions typically decrease over time, but they never reach a fixed ceiling.
+Tokens like ETH, SOL, and DOGE technically have no capped supply. They keep issuing new tokens to reward validators or miners and maintain network security. The pattern differs: SOL inflation falls each year, ETH issuance moves with the total amount staked, and DOGE adds about 5 billion coins a year. None of them has a fixed ceiling.
 
 Why would a protocol choose this model? Because capped systems like Bitcoin face a fundamental tension. Once all 21 million BTC are mined, there are no more block rewards. Network security then depends entirely on transaction fees being sufficient to incentivize miners. If fees are too low, security degrades.
 
 Ethereum addressed this by paying validators with newly minted ETH, balancing security costs against issuance. The introduction of EIP-1559 added a burn component to every transaction, creating a dynamic where ETH can be net-deflationary during high-usage periods while still maintaining validator incentives through emissions.
 
-Solana operates on a similar principle. Its emissions schedule starts at approximately 8% annual inflation and decreases by 15% each year, converging toward a long-term rate of around 1.5%. This design assumes that demand for SOL as a gas and staking asset will keep pace with supply growth over time.
+Solana operates on a similar principle. Its emissions schedule started at about 8% annual inflation. The rate falls by 15% each year toward a long-term rate of 1.5%. In December 2026 it is about 3.5%. This design assumes that demand for SOL as a gas and staking asset will keep pace with supply growth over time.
 
 Infinite supply, then, is not inflation for its own sake. It is a deliberate mechanism for aligning long-term security incentives with protocol sustainability.
 
@@ -66,7 +66,7 @@ Designing supply is not about what looks elegant in a whitepaper. It is about bu
 
 ## Key Takeaways
 
-- Infinite supply is a deliberate design choice for funding ongoing network security, not a sign of poor planning. Solana and Ethereum both use controlled, decreasing emissions.
+- Infinite supply is a deliberate design choice for funding ongoing network security, not a sign of poor planning. Solana lowers its inflation rate each year, while Ethereum's issuance depends on how much ETH is staked.
 - Burn mechanics permanently remove tokens from circulation, but deflation only works when paired with real utility and demand. Burns without usage lead to abandonment.
 - Depreciation models like rebasing and time-based decay introduce continuous supply dynamics that shape holder behavior in ways discrete burns cannot.
 - No single supply model is universally correct. The best designs balance user incentives, network security, governance alignment, and long-term utility.
