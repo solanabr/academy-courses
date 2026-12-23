@@ -1,0 +1,97 @@
+id: lesson-gs2-onchain-explorers
+slug: onchain-explorers
+title: "Onchain Explorers"
+skills:
+  - solana-fundamentals
+  - transactions
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What is the primary purpose of a blockchain explorer like Solscan or Orb?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "To give users a visual interface for reading and searching on-chain data such as transactions and accounts"
+            correct: true
+            feedback: "Correct. Explorers decode and display on-chain data in a human-readable format, letting anyone inspect transactions, accounts, tokens, and program interactions."
+          - id: d
+            label: "To maintain a redundant backup of all blockchain data so the ledger can be restored if the network goes offline"
+            correct: false
+            feedback: "Explorers query live blockchain data from RPC nodes. They are interfaces, not backup storage systems."
+          - id: c
+            label: "To execute smart contract calls and deploy new programs to the Solana network through a browser-based interface"
+            correct: false
+            feedback: "Explorers are read-only tools. Deploying programs and executing smart contracts requires CLI tools or SDKs, not an explorer."
+          - id: a
+            label: "To produce new blocks and validate pending transactions as part of the Solana consensus layer"
+            correct: false
+            feedback: "Block production and validation are performed by validators, not explorers. Explorers are read-only interfaces for inspecting on-chain data."
+        explanation: "Blockchain explorers are web-based tools that provide a human-readable interface for inspecting on-chain data. They let anyone search for transactions, view wallet balances, trace token transfers, inspect program interactions, and audit account activity, all without running a node."
+      - id: q2
+        prompt: "When inspecting a transaction on Solscan, what does the 'Program Interactions' section show you?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "A historical list of every wallet address that has ever submitted a transaction to the same on-chain programs"
+            correct: false
+            feedback: "Transaction details show the specific programs and accounts involved in that transaction, not a historical list of all users."
+          - id: a
+            label: "The verified source code of each smart contract that was invoked during the transaction's execution on-chain"
+            correct: false
+            feedback: "Explorers do not show source code. Program interactions show which programs were invoked and what instructions they executed."
+          - id: b
+            label: "Which programs were called, what instructions ran, and what accounts changed"
+            correct: true
+            feedback: "Correct. This section reveals the full chain of program calls and their effects, letting you understand exactly what a transaction did."
+          - id: d
+            label: "The cumulative revenue that the program developers have earned from priority fees paid across all historical transactions"
+            correct: false
+            feedback: "Program interactions show instruction execution details, not developer revenue. Transaction fees go to validators, not program authors."
+        explanation: "The Program Interactions section of a transaction on Solscan shows which on-chain programs were called, the specific instructions they executed (like Transfer, Swap, or MintTo), and the resulting changes to accounts. This is essential for understanding what a transaction actually did, especially when evaluating unfamiliar dApps."
+      - id: q3
+        prompt: "How can you use a blockchain explorer to verify the legitimacy of a token before interacting with it?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "Open the token's whitepaper from the explorer's built-in document storage and review the roadmap"
+            correct: false
+            feedback: "Explorers display on-chain data, not off-chain documents like whitepapers. Those are found on project websites or documentation portals."
+          - id: c
+            label: "Submit the token's mint address to the explorer's built-in audit engine for an automated smart contract security review"
+            correct: false
+            feedback: "Explorers do not perform security audits. They provide raw on-chain data that you can use for your own due diligence."
+          - id: a
+            label: "Look up the mint address, confirm whether the mint authority is revoked, and review the holder distribution"
+            correct: true
+            feedback: "Correct. Explorers let you verify the mint address, check whether mint authority is revoked, and see how tokens are distributed, which are key signals for evaluating legitimacy."
+          - id: d
+            label: "Check the trust rating the explorer assigns to each listed token as an investor protection feature"
+            correct: false
+            feedback: "Explorers do not assign ratings or scores to tokens. They present on-chain data objectively, and the analysis is up to you."
+        explanation: "Blockchain explorers let you inspect a token's mint address (to confirm it matches official sources), check whether the mint authority has been revoked (preventing infinite minting), and analyze holder distribution to spot concentration risks. These checks are fundamental DYOR steps before interacting with any token."
+      - id: q4
+        prompt: "What can an explorer do better when a program has published its IDL on-chain?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "Create new tokens for the program without a wallet, because the IDL holds the signing key of the mint"
+            correct: false
+            feedback: "An IDL only describes the program. It holds no keys, and minting tokens still needs a signed transaction."
+          - id: a
+            label: "Flag and reverse fraudulent transactions, because the IDL gives the explorer authority over the program"
+            correct: false
+            feedback: "No explorer can reverse transactions. Once confirmed on-chain, transactions are final and immutable."
+          - id: d
+            label: "Keep the program's transactions for longer, because records without an IDL are deleted after 90 days"
+            correct: false
+            feedback: "Transaction records do not depend on an IDL. It changes how a transaction is shown, not how long it is kept."
+          - id: b
+            label: "Show readable instruction and account names, because the IDL describes how the program is called"
+            correct: true
+            feedback: "Correct. With the IDL, the explorer can show names like swap or deposit instead of raw byte data."
+        explanation: "An IDL (Interface Definition Language) lists a program's instructions, accounts, and parameter types. When a program publishes its IDL on-chain, an explorer can use it to turn raw bytes into readable names. The IDL changes only how the data is shown. It gives the explorer no control over the program."

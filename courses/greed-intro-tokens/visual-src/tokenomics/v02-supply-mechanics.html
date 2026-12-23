@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:460px;height:480px;bottom:-290px;left:-200px;border-radius:48% 56% 50% 44% / 52% 48% 56% 50%;background:#008b4c;opacity:0.5;"></div>
+  <div style="position:absolute;width:440px;height:400px;right:-240px;top:100px;border-radius:54% 46% 52% 50% / 48% 56% 44% 54%;background:#306c40;opacity:0.5;"></div>
+</div>
+<div class="viz">
+<style>
+  .supply-cols { display: flex; gap: 32px; margin-top: 32px; }
+  .supply-card { flex: 1; border-radius: var(--radius-xl); overflow: hidden; border: var(--border-hair) solid var(--border-subtle); display: flex; flex-direction: column; }
+  .supply-header { padding: 28px 28px 20px; display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .supply-icon { width: 72px; height: 72px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+  .supply-icon span { font-family: var(--font-display); font-stretch: var(--display-stretch); font-weight: var(--weight-black); font-size: var(--text-2xl); }
+  .icon-fixed { background: var(--surface-accent); color: var(--text-on-accent); }
+  .icon-inflationary { background: var(--stbr-emerald); color: var(--text-on-brand); }
+  .icon-deflationary { background: var(--stbr-dark); color: var(--text-on-dark); }
+  .supply-title { font-family: var(--font-display); font-stretch: var(--display-stretch); font-weight: var(--weight-extrabold); font-size: var(--text-2xl); color: var(--text-primary); margin: 0 0 4px; }
+  .supply-sub { font-family: var(--font-body); font-size: var(--text-sm); color: var(--text-muted); margin: 0; }
+  .supply-body { background: var(--surface-card); padding: 24px 28px; flex: 1; }
+  .supply-traits { list-style: none; padding: 0; margin: 0; }
+  .supply-traits li { font-family: var(--font-body); font-size: var(--text-md); color: var(--text-secondary); padding: 10px 0; border-top: var(--border-hair) solid var(--border-subtle); line-height: 1.45; }
+  .supply-traits li:first-child { border-top: none; }
+  .trait-label { font-weight: var(--weight-semibold); color: var(--text-primary); }
+  .supply-examples { background: var(--surface-paper); padding: 16px 28px; border-top: var(--border-hair) solid var(--border-subtle); }
+  .supply-examples span { font-family: var(--font-mono); font-size: var(--text-sm); color: var(--stbr-emerald); font-weight: var(--weight-semibold); }
+</style>
+  <div class="stbr-eyebrow">SUPPLY DESIGN</div>
+  <h2 class="viz-title">Supply Mechanics Compared</h2>
+  <div class="supply-cols">
+    <div class="supply-card">
+      <div class="supply-header" style="background:var(--surface-paper);">
+        <div class="supply-icon icon-fixed"><span style="font-size: 22px;">21M</span></div>
+        <h3 class="supply-title">Fixed Supply</h3>
+        <p class="supply-sub">Hard cap, scarcity-driven</p>
+      </div>
+      <div class="supply-body">
+        <ul class="supply-traits">
+          <li><span class="trait-label">Cap:</span> Absolute maximum set at creation</li>
+          <li><span class="trait-label">New tokens:</span> None after full distribution</li>
+          <li><span class="trait-label">Incentives:</span> Shift to fees once cap is reached</li>
+          <li><span class="trait-label">Risk:</span> Stagnation if fees are insufficient</li>
+        </ul>
+      </div>
+      <div class="supply-examples"><span>BTC, early SPL tokens</span></div>
+    </div>
+    <div class="supply-card">
+      <div class="supply-header" style="background:var(--surface-paper);">
+        <div class="supply-icon icon-inflationary"><span>+</span></div>
+        <h3 class="supply-title">Inflationary</h3>
+        <p class="supply-sub">Continuous emissions, no maximum</p>
+      </div>
+      <div class="supply-body">
+        <ul class="supply-traits">
+          <li><span class="trait-label">Cap:</span> No hard maximum</li>
+          <li><span class="trait-label">New tokens:</span> Emitted to validators and stakers</li>
+          <li><span class="trait-label">Incentives:</span> Ongoing security and participation</li>
+          <li><span class="trait-label">Risk:</span> Dilution if demand does not keep pace</li>
+        </ul>
+      </div>
+      <div class="supply-examples"><span>ETH, SOL, DOGE</span></div>
+    </div>
+    <div class="supply-card">
+      <div class="supply-header" style="background:var(--surface-paper);">
+        <div class="supply-icon icon-deflationary"><span>-</span></div>
+        <h3 class="supply-title">Deflationary</h3>
+        <p class="supply-sub">Token removal, scarcity loops</p>
+      </div>
+      <div class="supply-body">
+        <ul class="supply-traits">
+          <li><span class="trait-label">Cap:</span> Shrinks over time via burns</li>
+          <li><span class="trait-label">New tokens:</span> Removed permanently per use or fee</li>
+          <li><span class="trait-label">Incentives:</span> Scarcity drives value if utility persists</li>
+          <li><span class="trait-label">Risk:</span> Ghost town if demand fades</li>
+        </ul>
+      </div>
+      <div class="supply-examples"><span>ETH (EIP-1559), BONK burns</span></div>
+    </div>
+  </div>
+</div>
+</body></html>

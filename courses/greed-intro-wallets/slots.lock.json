@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "slots": {
+    "lesson-giw-what-is-a-wallet": 0,
+    "lesson-giw-wallet-evolution": 1,
+    "lesson-giw-wallets-beyond": 2,
+    "lesson-giw-wallet-security": 3,
+    "lesson-giw-multisig-vaults": 4,
+    "lesson-giw-dao-governance": 5
+  },
+  "retired": [],
+  "next": 6
+}

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:490px;height:440px;bottom:-260px;left:-260px;border-radius:54% 42% 60% 46% / 50% 58% 48% 56%;background:#306c40;opacity:0.5;"></div>
+  <div style="position:absolute;width:400px;height:420px;right:-200px;top:80px;border-radius:48% 52% 56% 44% / 60% 46% 54% 40%;background:#008b4c;opacity:0.5;"></div>
+</div>
+<div class="viz">
+<style>
+  .flow-row { display: flex; align-items: center; justify-content: center; gap: 20px; margin-top: 24px; }
+  .proposal-box { background: var(--stbr-yellow); border: 3px solid var(--stbr-dark);
+                   border-radius: var(--radius-xl); padding: 20px 28px; text-align: center;
+                   min-width: 160px; }
+  .proposal-box .label { font-family: var(--font-display); font-weight: 800; font-size: 11px;
+                          letter-spacing: 0.12em; text-transform: uppercase; color: var(--stbr-dark); }
+  .proposal-box .name { font-family: var(--font-display); font-weight: 900; font-size: 22px;
+                         color: var(--stbr-dark); margin-top: 4px; }
+  .signers-block { display: flex; flex-direction: column; gap: 10px; }
+  .signer-row { display: flex; align-items: center; gap: 10px; }
+  .signer { background: var(--surface-card); border: 3px solid var(--stbr-dark);
+            border-radius: var(--radius-lg); padding: 12px 20px; font-family: var(--font-body);
+            font-weight: 700; font-size: 15px; color: var(--text-primary); min-width: 130px;
+            text-align: center; }
+  .signer.approved { background: var(--stbr-emerald); color: var(--text-on-brand);
+                     border-color: var(--stbr-emerald-700); }
+  .signer.pending { background: var(--surface-paper); color: var(--text-muted);
+                    border-color: var(--border-subtle); }
+  .check { font-family: var(--font-body); font-weight: 800; font-size: 14px;
+           color: var(--stbr-emerald); margin-left: 4px; }
+  .check-pending { font-family: var(--font-body); font-weight: 600; font-size: 14px;
+                   color: var(--text-muted); margin-left: 4px; }
+  .threshold-box { background: var(--surface-inverse); border: 3px solid var(--stbr-dark);
+                   border-radius: var(--radius-xl); padding: 20px 28px; text-align: center;
+                   min-width: 180px; }
+  .threshold-box .label { font-family: var(--font-display); font-weight: 800; font-size: 11px;
+                           letter-spacing: 0.12em; text-transform: uppercase;
+                           color: var(--stbr-yellow); }
+  .threshold-box .name { font-family: var(--font-display); font-weight: 900; font-size: 20px;
+                          color: var(--text-on-dark); margin-top: 4px; }
+  .execute-box { background: var(--stbr-emerald); border: 3px solid var(--stbr-emerald-800);
+                 border-radius: var(--radius-xl); padding: 20px 32px; text-align: center;
+                 min-width: 160px; }
+  .execute-box .label { font-family: var(--font-display); font-weight: 800; font-size: 11px;
+                         letter-spacing: 0.12em; text-transform: uppercase;
+                         color: rgba(245,232,202,0.7); }
+  .execute-box .name { font-family: var(--font-display); font-weight: 900; font-size: 22px;
+                        color: var(--text-on-brand); margin-top: 4px; }
+  .arrow-svg { flex: 0 0 auto; }
+  .bottom-note { margin-top: 28px; text-align: center; font-family: var(--font-body);
+                 font-weight: 600; font-size: 16px; color: var(--text-secondary);
+                 background: var(--surface-paper); border-radius: var(--radius-lg);
+                 padding: 14px 28px; }
+  .bottom-note strong { font-weight: 800; color: var(--stbr-emerald); }
+</style>
+  <div class="stbr-eyebrow">multi-signature execution</div>
+  <h2 class="viz-title">3-of-5 multi-sig transaction flow</h2>
+  <div class="flow-row">
+    <div class="proposal-box">
+      <div class="label">Step 1</div>
+      <div class="name">Proposal Created</div>
+    </div>
+    <svg class="arrow-svg" width="48" height="24" viewBox="0 0 48 24"><line x1="0" y1="12" x2="36" y2="12" stroke="#1B231D" stroke-width="2.5"/><polygon points="36,5 48,12 36,19" fill="#1B231D"/></svg>
+    <div class="signers-block">
+      <div class="signer-row">
+        <div class="signer approved">Signer 1</div><span class="check">Approved</span>
+      </div>
+      <div class="signer-row">
+        <div class="signer approved">Signer 2</div><span class="check">Approved</span>
+      </div>
+      <div class="signer-row">
+        <div class="signer approved">Signer 3</div><span class="check">Approved</span>
+      </div>
+      <div class="signer-row">
+        <div class="signer pending">Signer 4</div><span class="check-pending">Pending</span>
+      </div>
+      <div class="signer-row">
+        <div class="signer pending">Signer 5</div><span class="check-pending">Pending</span>
+      </div>
+    </div>
+    <svg class="arrow-svg" width="48" height="24" viewBox="0 0 48 24"><line x1="0" y1="12" x2="36" y2="12" stroke="#1B231D" stroke-width="2.5"/><polygon points="36,5 48,12 36,19" fill="#1B231D"/></svg>
+    <div class="threshold-box">
+      <div class="label">Threshold</div>
+      <div class="name">3 of 5 met</div>
+    </div>
+    <svg class="arrow-svg" width="48" height="24" viewBox="0 0 48 24"><line x1="0" y1="12" x2="36" y2="12" stroke="#008b4c" stroke-width="2.5"/><polygon points="36,5 48,12 36,19" fill="#008b4c"/></svg>
+    <div class="execute-box">
+      <div class="label">Step 2</div>
+      <div class="name">Execute</div>
+    </div>
+  </div>
+  <div class="bottom-note">
+    Only <strong>3 approvals</strong> are needed out of 5 signers &mdash; no single key can move funds alone
+  </div>
+</div>
+</body></html>

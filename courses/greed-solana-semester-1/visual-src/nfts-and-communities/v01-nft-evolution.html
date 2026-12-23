@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:440px;height:420px;bottom:-220px;left:-200px;border-radius:54% 46% 50% 50% / 50% 50% 46% 54%;background:var(--stbr-green);opacity:0.4;"></div>
+  <div style="position:absolute;width:360px;height:380px;right:-180px;top:-200px;border-radius:46% 54% 52% 48% / 54% 46% 52% 48%;background:var(--stbr-emerald);opacity:0.36;"></div>
+</div>
+<div class="viz">
+<style>
+  .timeline { display: flex; align-items: stretch; gap: 16px; margin-top: 24px; position: relative; }
+  .timeline::before { content: ''; position: absolute; top: 34px; left: 40px; right: 40px;
+                      height: 3px; background: var(--stbr-emerald); opacity: 0.3; }
+  .era { flex: 1; background: var(--surface-card); border-radius: var(--radius-xl);
+         padding: 28px 20px; border: var(--border-hair) solid var(--border-subtle);
+         text-align: center; position: relative; z-index: 1; }
+  .era-year { font-family: var(--font-display); font-stretch: var(--display-stretch);
+              font-weight: var(--weight-black); font-size: var(--text-lg);
+              color: var(--stbr-emerald); margin: 0 0 8px; }
+  .era-title { font-family: var(--font-display); font-stretch: var(--display-stretch);
+               font-weight: var(--weight-bold); font-size: var(--text-md);
+               color: var(--text-primary); margin: 0 0 6px; }
+  .era-desc { font-family: var(--font-body); font-size: var(--text-xs);
+              color: var(--text-secondary); margin: 0; line-height: var(--leading-normal); }
+  .era-dot { width: 14px; height: 14px; border-radius: 50%; background: var(--stbr-emerald);
+             margin: 0 auto 12px; border: 3px solid var(--surface-card); }
+</style>
+  <div class="stbr-eyebrow">NFTS AND COMMUNITIES</div>
+  <h2 class="viz-title">NFT Evolution Timeline</h2>
+  <div class="timeline">
+    <div class="era">
+      <div class="era-dot"></div>
+      <p class="era-year">2014</p>
+      <p class="era-title">Quantum</p>
+      <p class="era-desc">First NFT minted on Namecoin by artist Kevin McCoy. Artists controlling their work.</p>
+    </div>
+    <div class="era">
+      <div class="era-dot"></div>
+      <p class="era-year">2015</p>
+      <p class="era-title">ERC-20</p>
+      <p class="era-desc">Ethereum token standard enables wrapping tokens in smart contracts. Foundation for NFTs.</p>
+    </div>
+    <div class="era">
+      <div class="era-dot"></div>
+      <p class="era-year">2017</p>
+      <p class="era-title">ERC-721</p>
+      <p class="era-desc">NFTs officially integrated into Ethereum. CryptoPunks and CryptoKitties launch.</p>
+    </div>
+    <div class="era">
+      <div class="era-dot"></div>
+      <p class="era-year">2021</p>
+      <p class="era-title">Explosion</p>
+      <p class="era-desc">NFTs go mainstream. Art, gaming, music, real estate. Multi-chain adoption.</p>
+    </div>
+    <div class="era">
+      <div class="era-dot"></div>
+      <p class="era-year">Today</p>
+      <p class="era-title">Utility Era</p>
+      <p class="era-desc">NFTs power memberships, RWAs, gaming assets, and community governance on Solana.</p>
+    </div>
+  </div>
+</div>
+</body></html>

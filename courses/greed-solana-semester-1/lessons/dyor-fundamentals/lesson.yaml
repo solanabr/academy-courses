@@ -1,0 +1,97 @@
+id: lesson-gs1-dyor-fundamentals
+slug: dyor-fundamentals
+title: "DYOR Fundamentals"
+skills:
+  - solana-fundamentals
+  - program-security
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What is the first thing you should verify when researching a new crypto project?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "How many influencers are publicly endorsing the project on social media channels like Twitter and YouTube at the moment"
+            correct: false
+            feedback: "Influencer endorsements are often paid. The number of promoters does not indicate a project's quality or legitimacy."
+          - id: d
+            label: "Whether the project has been listed on a major centralized exchange like Binance or Coinbase, since listings signal credibility"
+            correct: false
+            feedback: "Exchange listings do not guarantee quality. Many listed projects have failed, and many strong projects start on decentralized platforms."
+          - id: c
+            label: "Whether the team is identifiable and has a verifiable track record"
+            correct: true
+            feedback: "Correct. Team transparency is the foundation of trust. Doxxed teams with verifiable experience are far less likely to disappear with funds."
+          - id: a
+            label: "Whether the token price has been climbing steadily over the last 30 days, which usually suggests strong demand from the market"
+            correct: false
+            feedback: "Price momentum alone says nothing about a project's fundamentals. Rising prices can be manufactured through market manipulation."
+        explanation: "Team verification is the most fundamental DYOR step. A doxxed team with verifiable experience, LinkedIn profiles, and a track record in the industry provides accountability. Anonymous teams can disappear without consequence."
+      - id: q2
+        prompt: "What does a healthy token distribution typically look like?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "The full token supply is locked with no circulating amount until a single future unlock event releases them all at once"
+            correct: false
+            feedback: "A token with no circulating supply has no functional market. Some initial circulation is necessary for the ecosystem to operate."
+          - id: b
+            label: "Supply is spread across community, development, liquidity, and treasury pools, each subject to reasonable vesting schedules"
+            correct: true
+            feedback: "Correct. A balanced distribution with time-locked vesting shows the team is committed to long-term success rather than short-term extraction."
+          - id: c
+            label: "Tokens are distributed equally among the first 1000 buyers with no portion reserved for future development or ecosystem growth"
+            correct: false
+            feedback: "While equal distribution sounds fair, allocating nothing for development, liquidity, or future growth creates sustainability problems."
+          - id: a
+            label: "The founding team retains more than 50% of the total supply so they can maintain direct control over the project roadmap"
+            correct: false
+            feedback: "Heavy insider concentration is a major red flag. It gives the team power to crash the price by selling and reduces community trust."
+        explanation: "Healthy tokenomics show a balanced distribution: a reasonable portion for the community, development funding, liquidity provision, and treasury, with vesting schedules that lock insider tokens over time. Heavy concentration in any single wallet is a warning sign."
+      - id: q3
+        prompt: "Which of the following is a reliable red flag that a project may be a scam?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "The project uses dense technical language in its documentation that you, as a newcomer, do not fully understand yet"
+            correct: false
+            feedback: "Technical documentation is normal for blockchain projects. Not understanding it means you need to learn more, not that the project is a scam."
+          - id: d
+            label: "The project has fewer than 10,000 followers on social media platforms like Twitter and Discord after several months of activity"
+            correct: false
+            feedback: "Follower count is easily manipulated. Many legitimate early-stage projects have small but genuine communities."
+          - id: a
+            label: "The team has been in development for over a year without launching a token, choosing to focus on code rather than announcements"
+            correct: false
+            feedback: "Long development cycles before token launch can indicate a team focused on building rather than extracting. This is often a positive sign."
+          - id: c
+            label: "The project promises guaranteed high returns with no explanation of where the yield originates or what economic activity funds it"
+            correct: true
+            feedback: "Correct. Legitimate yield always has a source (trading fees, lending interest, staking rewards). Unexplained guaranteed returns are the hallmark of unsustainable or fraudulent schemes."
+        explanation: "If a project promises guaranteed high returns without clearly explaining the source of that yield, it is a major red flag. Legitimate returns come from identifiable economic activity. Unexplained returns typically mean either a Ponzi structure or outright fraud."
+      - id: q4
+        prompt: "Why should you check a project's smart contract audit status during your research?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "Because the audit report discloses the project's private keys so the public can verify that funds are stored securely"
+            correct: false
+            feedback: "Audit reports review code quality and logic, not private keys. Private keys are not disclosed in an audit."
+          - id: a
+            label: "Because audited contracts are legally certified to be free of vulnerabilities, giving depositors a binding safety guarantee"
+            correct: false
+            feedback: "Audits reduce risk but do not eliminate it. No audit provides a legal guarantee of zero vulnerabilities. It is one layer of due diligence."
+          - id: b
+            label: "Because an audit by a reputable firm shows the team invested in security and had their code independently reviewed for logic flaws and vulnerabilities"
+            correct: true
+            feedback: "Correct. A professional audit indicates the team takes security seriously and was willing to have their code scrutinized. It significantly reduces (but does not eliminate) smart contract risk."
+          - id: c
+            label: "Because Solana validators reject transactions that interact with contracts lacking a published audit, blocking unaudited programs"
+            correct: false
+            feedback: "Solana does not block unaudited contracts. Any program can be deployed and used, regardless of audit status."
+        explanation: "A smart contract audit by a reputable firm (Halborn, OtterSec, Neodyme) shows the team invested in security. The audit report identifies vulnerabilities found and fixed. While no audit guarantees perfection, it is a strong signal of professionalism and commitment to user safety."

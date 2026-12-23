@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:540px;height:460px;right:-300px;bottom:-240px;border-radius:50% 44% 58% 46% / 54% 60% 44% 52%;background:#008b4c;opacity:0.45;"></div>
+  <div style="position:absolute;width:380px;height:380px;left:-200px;top:-160px;border-radius:46% 54% 48% 52% / 56% 44% 56% 48%;background:#306c40;opacity:0.45;"></div>
+</div>
+<div class="viz">
+<style>
+  .layers { display: flex; flex-direction: column; gap: 16px; margin-top: 16px; }
+  .layer { display: flex; align-items: stretch; gap: 20px; }
+  .layer-badge { flex: 0 0 160px; border-radius: var(--radius-xl); display: flex;
+                 flex-direction: column; align-items: center; justify-content: center;
+                 padding: 18px 14px; text-align: center; }
+  .layer-badge .l-num { font-family: var(--font-display); font-weight: 900; font-size: 36px;
+                         line-height: 1; }
+  .layer-badge .l-name { font-family: var(--font-display); font-weight: 700; font-size: 13px;
+                          letter-spacing: 0.08em; text-transform: uppercase; margin-top: 6px; }
+  .badge-gov { background: var(--stbr-yellow); border: 3px solid var(--stbr-dark); }
+  .badge-gov .l-num, .badge-gov .l-name { color: var(--stbr-dark); }
+  .badge-exec { background: var(--surface-inverse); border: 3px solid var(--stbr-dark); }
+  .badge-exec .l-num, .badge-exec .l-name { color: var(--text-on-dark); }
+  .badge-con { background: var(--stbr-emerald); border: 3px solid var(--stbr-emerald-800); }
+  .badge-con .l-num, .badge-con .l-name { color: var(--text-on-brand); }
+  .layer-card { flex: 1 1 0; background: var(--surface-card); border: 3px solid var(--stbr-dark);
+                border-radius: var(--radius-xl); padding: 22px 28px;
+                display: flex; flex-direction: column; justify-content: center; gap: 8px; }
+  .layer-card .lc-title { font-family: var(--font-display); font-weight: 800; font-size: 22px;
+                            color: var(--text-primary); }
+  .layer-card .lc-tool { font-family: var(--font-body); font-weight: 700; font-size: 14px;
+                           color: var(--stbr-emerald); }
+  .layer-card .lc-desc { font-family: var(--font-body); font-weight: 500; font-size: 15px;
+                           color: var(--text-secondary); line-height: 1.45; }
+  .layer-card .lc-catches { font-family: var(--font-body); font-weight: 700; font-size: 13px;
+                              color: var(--stbr-green); background: rgba(0,139,76,0.08);
+                              border-radius: var(--radius-md); padding: 8px 14px; margin-top: 2px; }
+  .arrow-between { display: flex; justify-content: center; padding: 0 0 0 80px; }
+  .arrow-between svg { display: block; }
+</style>
+  <div class="stbr-eyebrow">defense in depth</div>
+  <h2 class="viz-title">layered security architecture</h2>
+  <div class="layers">
+    <div class="layer">
+      <div class="layer-badge badge-gov">
+        <div class="l-num">1</div>
+        <div class="l-name">Governance</div>
+      </div>
+      <div class="layer-card">
+        <div class="lc-title">Token-Weighted Voting</div>
+        <div class="lc-tool">Realms (SPL Governance)</div>
+        <div class="lc-desc">Token holders propose and vote. Proposals must meet quorum and threshold to pass.</div>
+        <div class="lc-catches">Catches: malicious proposals that lack community support</div>
+      </div>
+    </div>
+    <div class="arrow-between">
+      <svg width="24" height="32" viewBox="0 0 24 32"><line x1="12" y1="0" x2="12" y2="22" stroke="#1B231D" stroke-width="2.5"/><polygon points="5,22 12,32 19,22" fill="#1B231D"/></svg>
+    </div>
+    <div class="layer">
+      <div class="layer-badge badge-exec">
+        <div class="l-num">2</div>
+        <div class="l-name">Execution</div>
+      </div>
+      <div class="layer-card">
+        <div class="lc-title">Multi-Sig Signing</div>
+        <div class="lc-tool">Squads (M-of-N threshold)</div>
+        <div class="lc-desc">Trusted operators co-sign approved transactions. M of N must agree before execution.</div>
+        <div class="lc-catches">Catches: manipulated votes that signers recognize as illegitimate</div>
+      </div>
+    </div>
+    <div class="arrow-between">
+      <svg width="24" height="32" viewBox="0 0 24 32"><line x1="12" y1="0" x2="12" y2="22" stroke="#1B231D" stroke-width="2.5"/><polygon points="5,22 12,32 19,22" fill="#1B231D"/></svg>
+    </div>
+    <div class="layer">
+      <div class="layer-badge badge-con">
+        <div class="l-num">3</div>
+        <div class="l-name">Constraint</div>
+      </div>
+      <div class="layer-card">
+        <div class="lc-title">Vault + Timelock</div>
+        <div class="lc-tool">Programmable delay (24-72h)</div>
+        <div class="lc-desc">Approved transactions enter a visible waiting period before funds move.</div>
+        <div class="lc-catches">Catches: compromised signers &mdash; community watchers can intervene during the delay</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

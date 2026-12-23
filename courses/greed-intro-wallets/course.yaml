@@ -1,0 +1,33 @@
+id: course-greed-intro-wallets
+slug: greed-intro-wallets
+sourceLocale: en
+title: "GREED Academy: Introduction to Wallets"
+description: "A beginner course on crypto wallets covering what wallets are, their evolution from physical pouches to self-custody, wallets as identity and control centers, security threats and defenses, multi-sig and vault architecture, and DAO governance participation."
+difficulty: beginner
+duration: 6
+xpPerLesson: 20
+xpReward: 150
+creatorRewardXp: 30
+trackId: 0
+trackLevel: 0
+creator: 3WECquwCtcKVRYNWBPFWE28ag3b1CDKchLZPXxifAJzQ
+thumbnail: assets/banner.webp
+modules:
+  - key: wallet-foundations
+    title: "Wallet Foundations"
+    description: "What crypto wallets are and how they evolved from physical money to self-custody."
+    lessons:
+      - lesson-giw-what-is-a-wallet
+      - lesson-giw-wallet-evolution
+  - key: wallet-security
+    title: "Architecture and Security"
+    description: "Wallets as identity hubs and the threats every user must understand."
+    lessons:
+      - lesson-giw-wallets-beyond
+      - lesson-giw-wallet-security
+  - key: advanced-protection
+    title: "Advanced Protection and Governance"
+    description: "Multi-sig vaults, layered security, and DAO governance participation."
+    lessons:
+      - lesson-giw-multisig-vaults
+      - lesson-giw-dao-governance

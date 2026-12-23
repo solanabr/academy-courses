@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+
+  .spectrum {
+    margin-top: 40px;
+    position: relative;
+  }
+  .spectrum-bar {
+    height: 12px;
+    border-radius: var(--radius-pill);
+    background: linear-gradient(90deg, var(--stbr-dark) 0%, var(--stbr-green) 25%, var(--stbr-emerald) 50%, var(--stbr-yellow) 75%, var(--status-danger) 100%);
+    margin: 0 60px;
+  }
+  .spectrum-arrow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 40px;
+    padding-top: 4px;
+  }
+  .arrow-label {
+    font-family: var(--font-body);
+    font-size: var(--text-xs);
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-wide);
+  }
+  .stops {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 32px;
+    gap: 16px;
+  }
+  .stop {
+    flex: 1;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .stop-dot {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 3px solid var(--stbr-dark);
+    background: var(--surface-card);
+    position: relative;
+  }
+  .stop-dot::after {
+    content: "";
+    position: absolute;
+    top: -32px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 24px;
+    background: var(--border-subtle);
+  }
+  .stop-name {
+    font-family: var(--font-display);
+    font-stretch: var(--display-stretch);
+    font-weight: var(--weight-bold);
+    font-size: var(--text-lg);
+    color: var(--text-primary);
+    line-height: 1.2;
+  }
+  .stop-example {
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    color: var(--stbr-emerald);
+    background: rgba(0,139,76,0.08);
+    padding: 2px 10px;
+    border-radius: var(--radius-pill);
+  }
+  .stop-desc {
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+    color: var(--text-muted);
+    line-height: 1.4;
+    max-width: 220px;
+  }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:540px;height:490px;bottom:-300px;left:-270px;border-radius:58% 38% 52% 44% / 42% 56% 44% 58%;background:#306c40;opacity:0.5;"></div>
+  <div style="position:absolute;width:460px;height:430px;right:-240px;top:100px;border-radius:44% 52% 48% 56% / 54% 46% 52% 48%;background:#008b4c;opacity:0.5;"></div>
+</div>
+<div class="viz">
+  <div class="stbr-eyebrow">SUPPLY DESIGN</div>
+  <h2 class="viz-title">The Supply Design Spectrum</h2>
+  <div class="spectrum">
+    <div class="spectrum-bar"></div>
+    <div class="spectrum-arrow">
+      <span class="arrow-label">Growth</span>
+      <span class="arrow-label">Contraction</span>
+    </div>
+    <div class="stops">
+      <div class="stop">
+        <div class="stop-dot"></div>
+        <div class="stop-name">Inflationary</div>
+        <div class="stop-example">SOL, ETH</div>
+        <div class="stop-desc">Ongoing emissions to fund security. No maximum supply.</div>
+      </div>
+      <div class="stop">
+        <div class="stop-dot"></div>
+        <div class="stop-name">Fixed Cap</div>
+        <div class="stop-example">BTC</div>
+        <div class="stop-desc">Hard limit on total supply. No new tokens after cap is reached.</div>
+      </div>
+      <div class="stop">
+        <div class="stop-dot"></div>
+        <div class="stop-name">Burn / Deflation</div>
+        <div class="stop-example">BONK, SHIB</div>
+        <div class="stop-desc">Tokens permanently destroyed on use. Supply shrinks with activity.</div>
+      </div>
+      <div class="stop">
+        <div class="stop-dot"></div>
+        <div class="stop-name">Rebase</div>
+        <div class="stop-example">AMPL</div>
+        <div class="stop-desc">Wallet balances adjust algorithmically to target a price peg.</div>
+      </div>
+      <div class="stop">
+        <div class="stop-dot"></div>
+        <div class="stop-name">Depreciation</div>
+        <div class="stop-example">In-game items</div>
+        <div class="stop-desc">Time-based or usage-based decay. Value erodes as tokens are held or used.</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

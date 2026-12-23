@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "slots": {
+    "lesson-git-what-is-a-token": 0,
+    "lesson-git-how-tokens-created": 1,
+    "lesson-git-token-standards": 2,
+    "lesson-git-tokenomics": 3,
+    "lesson-git-token-security": 4,
+    "lesson-git-supply-design": 5,
+    "lesson-git-mint-first-token": 6
+  },
+  "retired": [],
+  "next": 7
+}

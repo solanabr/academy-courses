@@ -1,0 +1,33 @@
+id: course-greed-intro-defi
+slug: greed-intro-defi
+sourceLocale: en
+title: "GREED Academy: Introduction to DeFi"
+description: "A beginner course exploring decentralized finance from the ground up: what DeFi is, how liquidity pools and AMMs work, the composability that makes DeFi protocols interoperable, yield farming risks, cross-chain bridges, and advanced liquidity design on Solana."
+difficulty: beginner
+duration: 6
+xpPerLesson: 20
+xpReward: 150
+creatorRewardXp: 30
+trackId: 0
+trackLevel: 0
+creator: 3WECquwCtcKVRYNWBPFWE28ag3b1CDKchLZPXxifAJzQ
+thumbnail: assets/banner.webp
+modules:
+  - key: defi-foundations
+    title: "DeFi Foundations"
+    description: "What DeFi is and how liquidity pools power decentralized exchanges."
+    lessons:
+      - lesson-gid-what-is-defi
+      - lesson-gid-liquidity-amms
+  - key: defi-mechanics
+    title: "DeFi Mechanics"
+    description: "Composability, yield farming, slippage, and impermanent loss."
+    lessons:
+      - lesson-gid-composability
+      - lesson-gid-yield-and-risks
+  - key: advanced-defi
+    title: "Advanced DeFi"
+    description: "Cross-chain bridges and advanced liquidity models."
+    lessons:
+      - lesson-gid-cross-chain
+      - lesson-gid-advanced-liquidity

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:540px;height:460px;bottom:-300px;right:-240px;border-radius:58% 38% 52% 48% / 44% 62% 50% 56%;background:#008b4c;opacity:0.5;"></div>
+  <div style="position:absolute;width:400px;height:420px;left:-260px;top:200px;border-radius:42% 54% 60% 46% / 56% 48% 52% 44%;background:#306c40;opacity:0.5;"></div>
+</div>
+<div class="viz">
+<style>
+  .tl-track { position: relative; margin-top: 24px; padding: 0 20px; }
+  .tl-line { position: absolute; top: 8px; left: 20px; right: 20px; height: 4px;
+             background: linear-gradient(90deg, var(--stbr-dark), var(--stbr-emerald)); border-radius: 2px; }
+  .tl-nodes { display: flex; justify-content: space-between; position: relative; z-index: 1; }
+  .tl-node { display: flex; flex-direction: column; align-items: center; width: 260px; }
+  .tl-dot { width: 20px; height: 20px; border-radius: 50%; border: 4px solid var(--surface-page);
+            background: var(--stbr-emerald); margin-bottom: 20px; flex-shrink: 0; }
+  .tl-node:first-child .tl-dot { background: var(--stbr-dark); }
+  .tl-node:last-child .tl-dot { background: var(--stbr-yellow); }
+  .tl-card { background: var(--surface-card); border: 2px solid var(--border-subtle);
+             border-radius: var(--radius-xl); padding: 22px 24px; width: 100%; text-align: center; flex: 1; }
+  .tl-era { font-family: var(--font-body); font-weight: 800; font-size: 11px;
+            letter-spacing: 0.12em; text-transform: uppercase; color: var(--stbr-emerald);
+            margin-bottom: 6px; }
+  .tl-name { font-family: var(--font-display); font-stretch: var(--display-stretch);
+             font-weight: var(--weight-bold); font-size: 20px; color: var(--text-primary);
+             margin-bottom: 8px; }
+  .tl-desc { font-family: var(--font-body); font-size: 14px; line-height: 1.5;
+             color: var(--text-secondary); }
+  .tl-custody { margin-top: 10px; font-family: var(--font-body); font-weight: 700;
+                font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase;
+                padding: 5px 14px; border-radius: var(--radius-pill); display: inline-block; }
+  .c-you { background: rgba(0,139,76,0.1); color: var(--stbr-emerald); }
+  .c-inst { background: rgba(255,210,63,0.18); color: var(--stbr-dark); }
+  .c-self { background: var(--stbr-emerald); color: var(--stbr-cream); }
+  .tl-arrow { display: flex; align-items: center; justify-content: center; padding-top: 34px; }
+  .tl-arrow svg { flex-shrink: 0; }
+</style>
+  <div class="stbr-eyebrow">a brief history</div>
+  <h2 class="viz-title">the evolution of wallets</h2>
+  <div class="tl-track">
+    <div class="tl-line"></div>
+    <div class="tl-nodes">
+
+      <div class="tl-node">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-era">ancient &ndash; 1900s</div>
+          <div class="tl-name">Physical Pouches</div>
+          <div class="tl-desc">Coins and precious metals carried on the body. You held your wealth directly.</div>
+          <div class="tl-custody c-you">custody: you</div>
+        </div>
+      </div>
+
+      <div class="tl-node">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-era">1900s &ndash; 1990s</div>
+          <div class="tl-name">Banks &amp; Billfolds</div>
+          <div class="tl-desc">Paper currency, bank accounts, and fractional-reserve lending. Institutions hold your money.</div>
+          <div class="tl-custody c-inst">custody: institution</div>
+        </div>
+      </div>
+
+      <div class="tl-node">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-era">1990s &ndash; 2010s</div>
+          <div class="tl-name">Digital Wallets</div>
+          <div class="tl-desc">PayPal, Venmo, Apple Pay. Smoother interface, same banking rails underneath.</div>
+          <div class="tl-custody c-inst">custody: institution</div>
+        </div>
+      </div>
+
+      <div class="tl-node">
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-era">2009 &ndash; present</div>
+          <div class="tl-name">Crypto Wallets</div>
+          <div class="tl-desc">Private keys on your device. No intermediary. Global, instant, permissionless.</div>
+          <div class="tl-custody c-self">custody: self</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+</body></html>

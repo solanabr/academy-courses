@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:440px;height:400px;bottom:-220px;right:-180px;border-radius:52% 48% 44% 56% / 48% 52% 48% 52%;background:var(--stbr-green);opacity:0.45;"></div>
+  <div style="position:absolute;width:360px;height:380px;left:-200px;top:-200px;border-radius:46% 54% 50% 50% / 54% 46% 54% 46%;background:var(--stbr-emerald);opacity:0.4;"></div>
+</div>
+<div class="viz">
+<style>
+  .flow { display: flex; align-items: center; gap: 32px; margin-top: 28px; }
+  .flow-card { background: var(--surface-card); border-radius: var(--radius-xl);
+               padding: 36px 32px; border: var(--border-hair) solid var(--border-subtle);
+               flex: 1; text-align: center; }
+  .flow-icon { width: 72px; height: 72px; border-radius: var(--radius-lg);
+               display: flex; align-items: center; justify-content: center;
+               font-family: var(--font-display); font-stretch: var(--display-stretch);
+               font-weight: var(--weight-black); font-size: 22px; margin: 0 auto 16px; }
+  .icon-nft { background: var(--stbr-emerald); color: var(--stbr-cream); }
+  .icon-chain { background: var(--stbr-yellow); color: var(--stbr-dark); }
+  .icon-wallet { background: var(--stbr-green); color: var(--stbr-cream); }
+  .flow-label { font-family: var(--font-display); font-stretch: var(--display-stretch);
+                font-weight: var(--weight-bold); font-size: var(--text-lg);
+                color: var(--text-primary); margin: 0 0 8px; }
+  .flow-desc { font-family: var(--font-body); font-size: var(--text-sm);
+               color: var(--text-secondary); margin: 0; line-height: var(--leading-normal); }
+  .arrow { font-size: 36px; color: var(--stbr-emerald); font-weight: 700;
+           flex-shrink: 0; }
+</style>
+  <div class="stbr-eyebrow">WHAT IS AN NFT?</div>
+  <h2 class="viz-title">How NFT Ownership Works</h2>
+  <div class="flow">
+    <div class="flow-card">
+      <div class="flow-icon icon-nft">NFT</div>
+      <p class="flow-label">Unique Token</p>
+      <p class="flow-desc">A distinct digital certificate with its own mint address, metadata, and ownership history.</p>
+    </div>
+    <div class="arrow">&rarr;</div>
+    <div class="flow-card">
+      <div class="flow-icon icon-chain">&#128279;</div>
+      <p class="flow-label">Blockchain Record</p>
+      <p class="flow-desc">Ownership is recorded on-chain, publicly verifiable, and cannot be forged or duplicated.</p>
+    </div>
+    <div class="arrow">&rarr;</div>
+    <div class="flow-card">
+      <div class="flow-icon icon-wallet">&#x1F511;</div>
+      <p class="flow-label">Wallet Holder</p>
+      <p class="flow-desc">Only the wallet with the private key can transfer, sell, or burn the token.</p>
+    </div>
+  </div>
+</div>
+</body></html>

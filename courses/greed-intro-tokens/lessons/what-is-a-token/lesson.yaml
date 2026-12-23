@@ -1,0 +1,97 @@
+id: lesson-git-what-is-a-token
+slug: what-is-a-token
+title: "What Is a Token?"
+skills:
+  - solana-fundamentals
+  - spl-tokens
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What is a blockchain token at its core?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "A login password or authentication credential that grants access to a cryptocurrency exchange account"
+            correct: false
+            feedback: "Passwords and authentication tokens are different from blockchain tokens. A blockchain token represents value or an asset, not login credentials."
+          - id: a
+            label: "A physical coin or hardware component stored inside a computer that processes blockchain data"
+            correct: false
+            feedback: "Tokens are purely digital. They exist as data recorded on a blockchain, not as physical objects inside hardware."
+          - id: b
+            label: "A digital unit representing value or an asset that is recorded and tracked on a blockchain"
+            correct: true
+            feedback: "Correct. A token can represent money, ownership, access rights, or virtually any asset, all tracked transparently on-chain."
+          - id: d
+            label: "A specialized type of blockchain node that is responsible for validating and confirming transactions"
+            correct: false
+            feedback: "Nodes are computers that run the blockchain network. Tokens are the digital assets that move through that network."
+        explanation: "A blockchain token is a digital representation of value or an asset. It can stand for currency, ownership rights, voting power, in-game items, or any other concept that benefits from transparent, verifiable tracking on a distributed ledger."
+      - id: q2
+        prompt: "Which of the following correctly describes the difference between fungible and non-fungible tokens?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "Fungible tokens are interchangeable and divisible, while non-fungible tokens are unique and original"
+            correct: true
+            feedback: "Exactly. Fungibility means any unit can replace another of equal value. Non-fungibility means each token is one of a kind."
+          - id: a
+            label: "Fungible tokens are unique and indivisible, while non-fungible tokens are freely interchangeable and divisible"
+            correct: false
+            feedback: "This reverses the definitions. Fungible means interchangeable and divisible; non-fungible means unique and typically indivisible."
+          - id: b
+            label: "Fungible tokens serve as payment tools, while non-fungible tokens serve as digital art certificates"
+            correct: false
+            feedback: "Both token types have far broader use cases. Fungible tokens power governance, staking, and gaming. Non-fungible tokens cover real estate, music, identity, and more."
+          - id: d
+            label: "There is no real difference; both terms describe the same underlying blockchain technology"
+            correct: false
+            feedback: "The distinction is fundamental. Fungible and non-fungible tokens follow different standards, serve different purposes, and behave differently on-chain."
+        explanation: "Fungible tokens are interchangeable (one unit equals any other), divisible (can be split into smaller amounts), and uniform (every unit is identical). Non-fungible tokens are unique (each one is distinct), whole (not naturally divisible), and original (cannot be perfectly replicated)."
+      - id: q3
+        prompt: "Which project is widely recognized as the first non-fungible token?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "Bitcoin, the cryptocurrency minted by Satoshi Nakamoto in January 2009 on the Bitcoin blockchain"
+            correct: false
+            feedback: "Bitcoin was the first major fungible cryptocurrency. It was not designed to represent unique, non-fungible assets."
+          - id: d
+            label: "eCash, the digital currency protocol created by David Chaum in 1983 through his company DigiCash"
+            correct: false
+            feedback: "eCash was an early digital currency experiment focused on fungible electronic cash, not unique digital assets."
+          - id: b
+            label: "CryptoPunks, the pixel-art collection that launched in 2017 on the Ethereum network"
+            correct: false
+            feedback: "CryptoPunks were among the earliest popular NFT collections on Ethereum, but the concept of a non-fungible token predates them by several years."
+          - id: c
+            label: "Quantum, the digital artwork minted by the artist Kevin McCoy in 2014 on Namecoin"
+            correct: true
+            feedback: "Correct. Quantum was minted by Kevin McCoy in 2014, years before the term NFT became mainstream."
+        explanation: "Quantum, an artwork minted on the Namecoin blockchain in 2014 by Kevin McCoy, who developed the idea with Anil Dash, is widely recognized as the first non-fungible token. Its creators wanted to ensure artists could maintain control over and earn from their digital work."
+      - id: q4
+        prompt: "Which of the following is a real-world use case for non-fungible tokens beyond digital art?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "Replacing real-world banking systems and payment infrastructure with token-based decentralized alternatives"
+            correct: false
+            feedback: "NFTs do not replace banking systems. Fungible tokens and stablecoins are closer to that use case, but even they complement rather than fully replace traditional finance."
+          - id: b
+            label: "Tokenizing real-world assets such as real estate, enabling verifiable on-chain proof of ownership and transfer"
+            correct: true
+            feedback: "Correct. Companies like Propy have already conducted real estate transactions using NFTs to represent property ownership on-chain."
+          - id: d
+            label: "Increasing the total supply of a cryptocurrency over time through emission schedules and inflation mechanics"
+            correct: false
+            feedback: "Supply mechanics like inflation or emission schedules are features of fungible token economics, not of NFTs."
+          - id: c
+            label: "Mining new proof-of-work blocks on a blockchain network to validate transactions and earn rewards"
+            correct: false
+            feedback: "Block mining is a network consensus activity performed by nodes and miners, not a function of NFTs."
+        explanation: "Non-fungible tokens extend well beyond digital art. They can represent ownership of real-world assets like real estate, music rights, in-game items, event tickets, and identity credentials. Any unique asset that benefits from verifiable on-chain provenance is a candidate for NFT representation."

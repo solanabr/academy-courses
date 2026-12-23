@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:460px;height:420px;bottom:-220px;left:-200px;border-radius:52% 48% 56% 44% / 48% 52% 48% 52%;background:var(--stbr-green);opacity:0.42;"></div>
+  <div style="position:absolute;width:380px;height:380px;right:-180px;top:-200px;border-radius:46% 54% 48% 52% / 54% 46% 52% 48%;background:var(--stbr-emerald);opacity:0.38;"></div>
+</div>
+<div class="viz">
+<style>
+  .columns { display: flex; gap: 40px; margin-top: 20px; }
+  .col { flex: 1; background: var(--surface-card); border-radius: var(--radius-xl);
+         padding: 32px 28px; border: var(--border-hair) solid var(--border-subtle); }
+  .col-label { font-family: var(--font-display); font-stretch: var(--display-stretch);
+               font-weight: var(--weight-extrabold); font-size: var(--text-xl);
+               color: var(--text-primary); margin: 0 0 6px; text-align: center; }
+  .col-sub { font-family: var(--font-body); font-size: var(--text-xs);
+             color: var(--text-muted); text-align: center; margin: 0 0 20px; }
+  .bar-chart { display: flex; flex-direction: column; gap: 10px; }
+  .bar-row { display: flex; align-items: center; gap: 12px; }
+  .bar-label { font-family: var(--font-body); font-size: var(--text-xs);
+               color: var(--text-secondary); width: 80px; flex-shrink: 0; text-align: right; }
+  .bar-track { flex: 1; height: 24px; background: var(--stbr-cream-200); border-radius: var(--radius-sm); overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: var(--radius-sm); }
+  .healthy .bar-fill { background: var(--stbr-emerald); }
+  .risky .bar-fill { background: #c0392b; }
+  .bar-pct { font-family: var(--font-display); font-stretch: var(--display-stretch);
+             font-weight: var(--weight-bold); font-size: var(--text-xs);
+             color: var(--text-primary); width: 40px; }
+  .verdict { text-align: center; margin-top: 16px; font-family: var(--font-display);
+             font-stretch: var(--display-stretch); font-weight: var(--weight-bold);
+             font-size: var(--text-sm); padding: 8px 16px; border-radius: var(--radius-pill);
+             display: inline-block; }
+  .v-good { background: var(--stbr-emerald); color: var(--stbr-cream); }
+  .v-bad { background: #c0392b; color: var(--stbr-cream); }
+</style>
+  <div class="stbr-eyebrow">DYOR: RESEARCHING PROJECTS</div>
+  <h2 class="viz-title">Holder Distribution Analysis</h2>
+  <div class="columns">
+    <div class="col healthy">
+      <p class="col-label">Healthy Distribution</p>
+      <p class="col-sub">Broad ownership, no single entity dominates</p>
+      <div class="bar-chart">
+        <div class="bar-row">
+          <span class="bar-label">Community</span>
+          <div class="bar-track"><div class="bar-fill" style="width:45%"></div></div>
+          <span class="bar-pct">45%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Liquidity</span>
+          <div class="bar-track"><div class="bar-fill" style="width:20%"></div></div>
+          <span class="bar-pct">20%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Treasury</span>
+          <div class="bar-track"><div class="bar-fill" style="width:15%"></div></div>
+          <span class="bar-pct">15%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Team (vested)</span>
+          <div class="bar-track"><div class="bar-fill" style="width:12%"></div></div>
+          <span class="bar-pct">12%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Advisors</span>
+          <div class="bar-track"><div class="bar-fill" style="width:8%"></div></div>
+          <span class="bar-pct">8%</span>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:16px;"><span class="verdict v-good">Lower Risk</span></div>
+    </div>
+    <div class="col risky">
+      <p class="col-label">Concentrated Distribution</p>
+      <p class="col-sub">Few wallets hold most supply, no vesting</p>
+      <div class="bar-chart">
+        <div class="bar-row">
+          <span class="bar-label">Wallet A</span>
+          <div class="bar-track"><div class="bar-fill" style="width:40%"></div></div>
+          <span class="bar-pct">40%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Wallet B</span>
+          <div class="bar-track"><div class="bar-fill" style="width:25%"></div></div>
+          <span class="bar-pct">25%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Wallet C</span>
+          <div class="bar-track"><div class="bar-fill" style="width:15%"></div></div>
+          <span class="bar-pct">15%</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-label">Everyone else</span>
+          <div class="bar-track"><div class="bar-fill" style="width:20%"></div></div>
+          <span class="bar-pct">20%</span>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:16px;"><span class="verdict v-bad">Higher Risk</span></div>
+    </div>
+  </div>
+</div>
+</body></html>

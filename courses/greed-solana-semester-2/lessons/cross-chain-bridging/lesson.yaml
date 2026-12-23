@@ -1,0 +1,97 @@
+id: lesson-gs2-cross-chain-bridging
+slug: cross-chain-bridging
+title: "Cross-Chain and Bridging"
+skills:
+  - solana-fundamentals
+  - transactions
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What is the core difference between a Layer 2 rollup and a cross-chain bridge?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "Rollups handle scaling exclusively on Bitcoin while bridges operate exclusively between Ethereum and Solana ecosystems"
+            correct: false
+            feedback: "Rollups exist primarily on Ethereum but are chain-agnostic in concept. Bridges connect any pair of blockchains, not just specific ones."
+          - id: a
+            label: "Rollups scale a single ecosystem by processing transactions off the base layer; bridges move assets between separate chains"
+            correct: true
+            feedback: "Correct. Rollups are scaling solutions that anchor back to their parent chain. Bridges are interoperability solutions that move assets across independent networks."
+          - id: d
+            label: "There is no meaningful difference between the two; rollups and bridges are interchangeable names for the same underlying technology"
+            correct: false
+            feedback: "They solve fundamentally different problems. Rollups handle scalability within an ecosystem; bridges handle interoperability across ecosystems."
+          - id: c
+            label: "Rollups sacrifice speed for stronger security guarantees, while bridges sacrifice security to offer faster cross-network transfers"
+            correct: false
+            feedback: "Speed depends on implementation. Neither statement is universally true, and no bridge is fully trustless. Both involve different trust and security models."
+        explanation: "Rollups are scaling solutions: they process transactions on a secondary chain and settle results back to the base layer (like Ethereum). They stay within one ecosystem and inherit the base layer's security. Bridges are interoperability solutions: they move assets and data between entirely separate blockchains with different consensus mechanisms and trust models."
+      - id: q2
+        prompt: "What is a major security risk specific to cross-chain bridges?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "Bridges lock bridged assets on the source chain permanently, with no redemption mechanism available to retrieve them afterward"
+            correct: false
+            feedback: "Bridged assets can typically be bridged back. The lock-and-mint mechanism is designed to be reversible, though bridge failures can strand assets."
+          - id: a
+            label: "Bridges are restricted to transferring stablecoins, which limits their usefulness for projects that need to move other token types"
+            correct: false
+            feedback: "Bridges support many asset types, not just stablecoins. The risk is not about asset limitations but about the security of the bridging mechanism."
+          - id: b
+            label: "Complex validator sets and smart contracts create large attack surfaces for exploits"
+            correct: true
+            feedback: "Correct. The Ronin Bridge hack ($600M) and the Wormhole exploit ($320M) both targeted vulnerabilities in bridge infrastructure, including validator sets and smart contract verification."
+          - id: c
+            label: "Users must transmit their private keys to the bridge operator for transaction signing, exposing their wallet to theft"
+            correct: false
+            feedback: "Bridges do not require private key transfer. Users sign transactions locally. The risk lies in the bridge's own smart contracts and validator infrastructure."
+        explanation: "Cross-chain bridges rely on complex systems of validators, oracles, relayers, and smart contracts. This complexity creates large attack surfaces. The Ronin Bridge hack ($600M) exploited a small validator set, and the Wormhole exploit ($320M) targeted a smart contract verification flaw. No bridge is fully trustless; each introduces unique trust assumptions."
+      - id: q3
+        prompt: "How does Wormhole's guardian network facilitate cross-chain asset transfers?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "Guardians run prediction markets where participants stake tokens to vote on whether a pending bridge transfer should be approved"
+            correct: false
+            feedback: "Wormhole guardians verify events cryptographically, not through market-based mechanisms. Each guardian independently validates and signs bridge messages."
+          - id: a
+            label: "Guardians observe events on the source chain, verify them independently, and co-sign messages that the destination chain uses to mint wrapped tokens"
+            correct: true
+            feedback: "Correct. When assets are locked on one chain, Wormhole guardians verify the event and sign a message. The destination chain's contract reads this signature and mints the corresponding wrapped token."
+          - id: b
+            label: "Guardians transfer tokens between blockchain databases by writing directly to each chain's storage layer without going through consensus"
+            correct: false
+            feedback: "Blockchains do not allow direct database modification. Guardians verify events and produce cryptographic attestations that smart contracts on the destination chain can verify."
+          - id: c
+            label: "Guardians custody every bridged asset in a single cold-storage wallet secured by a multisig that all guardian nodes co-manage"
+            correct: false
+            feedback: "Wormhole's guardian model is based on message verification, not asset custody in a single wallet. The locking and minting happens through smart contracts on each chain."
+        explanation: "Wormhole uses a network of trusted validators called guardians. When a user locks ETH on Ethereum, the guardians independently observe and verify this event, then sign a message (a VAA, or Verified Action Approval). The destination chain's Wormhole contract verifies the guardian signatures and mints the corresponding wrapped token."
+      - id: q4
+        prompt: "What is liquidity fragmentation in the context of cross-chain bridging?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "When network congestion causes pending bridge transactions to stall and leaves tokens stuck in an intermediate state"
+            correct: false
+            feedback: "Network congestion is a throughput issue. Liquidity fragmentation specifically refers to the proliferation of incompatible wrapped token versions."
+          - id: b
+            label: "When a bridge exhausts its token reserves on one side of the transfer and can no longer process new incoming requests"
+            correct: false
+            feedback: "Running out of liquidity on one side is a bridge capacity issue, not fragmentation. Fragmentation is about multiple incompatible wrapped versions of the same asset."
+          - id: a
+            label: "When multiple bridges each create their own incompatible wrapped version of the same asset, splitting liquidity across competing tokens"
+            correct: true
+            feedback: "Correct. If three bridges create three different wrapped ETH tokens on Solana, DeFi apps must choose which to support, and users holding the wrong version may be locked out."
+          - id: d
+            label: "When bridged tokens arrive on the destination chain broken into smaller denominations that cannot be recombined into a whole unit"
+            correct: false
+            feedback: "Bridges transfer full amounts. Fragmentation refers to ecosystem-level splitting of liquidity across different wrapped token standards, not to token denomination."
+        explanation: "When multiple bridges move the same asset (like ETH) to Solana, each creates its own wrapped version, such as whETH, weETH, or soETH. DeFi apps must choose which to support, users holding the wrong version get locked out of certain protocols, and overall liquidity is split across incompatible tokens instead of being unified."

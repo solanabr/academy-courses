@@ -1,0 +1,97 @@
+id: lesson-gs1-hype-and-market-psychology
+slug: hype-and-market-psychology
+title: "Hype and Market Psychology"
+skills:
+  - solana-fundamentals
+  - program-security
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What is the difference between a rug pull and a dead project in web3?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "They are identical in practice, since both describe a project whose token price eventually dropped to zero"
+            correct: false
+            feedback: "While both can result in losses, the intent and mechanism are fundamentally different."
+          - id: c
+            label: "A rug pull is limited to NFT collections, while dead projects happen with fungible tokens and DeFi protocols"
+            correct: false
+            feedback: "Both rug pulls and dead projects can occur with any type of token or digital asset."
+          - id: d
+            label: "A dead project causes more harm than a rug pull because the slow decline gives investors fewer exit signals"
+            correct: false
+            feedback: "While the slow decline of a dead project can be painful, a rug pull involves deliberate deception and theft, which is categorically different."
+          - id: b
+            label: "A rug pull is intentional theft where founders disappear with funds, while a dead project is a gradual failure of the business model or execution"
+            correct: true
+            feedback: "Correct. Rug pulls are deliberate scams. Dead projects may have had genuine intent but failed due to poor execution, lost interest, or market conditions."
+        explanation: "A rug pull is intentional: founders promote a project specifically to collect funds and then vanish with the money. A dead project may start with genuine intentions but fails over time due to poor execution, lack of interest, or unsustainable models. Both result in losses, but only one is a deliberate scam."
+      - id: q2
+        prompt: "Which of the following is a common red flag that a web3 project may be driven by hype rather than substance?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "The project has been building quietly for over a year before making public announcements, letting the code speak for itself"
+            correct: false
+            feedback: "Building before promoting is a healthy sign. Hype-driven projects tend to do the opposite, promoting heavily before building anything."
+          - id: c
+            label: "The project relies on buzzwords, vague promises, and influencer endorsements with no working product to show"
+            correct: true
+            feedback: "Correct. Overuse of buzzwords, vague roadmaps, and paid influencer promotion without a tangible product are classic indicators of hype over substance."
+          - id: a
+            label: "The project has published a detailed technical whitepaper with estimated timelines, clear milestones, and design decisions"
+            correct: false
+            feedback: "Detailed documentation with realistic timelines is a positive sign, not a red flag."
+          - id: b
+            label: "The team is fully doxxed with LinkedIn profiles, conference talks, and a verifiable track record of shipping products"
+            correct: false
+            feedback: "Transparency and experience are strong indicators of legitimacy, not warning signs."
+        explanation: "Hype-driven projects compensate for lack of substance with aggressive marketing, buzzword-heavy messaging, and influencer endorsements. Projects with real substance tend to let their work speak and provide verifiable documentation."
+      - id: q3
+        prompt: "How did the original GREED token experiment demonstrate the dangers of hype in web3?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "It revealed specific technical vulnerabilities in the Solana runtime that bad actors could generally exploit to amplify hype-driven market manipulation"
+            correct: false
+            feedback: "The experiment exposed human psychology, not technical blockchain vulnerabilities."
+          - id: a
+            label: "It proved that tokens backed by strong fundamentals tend to outperform hype-driven projects over medium-term periods"
+            correct: false
+            feedback: "The experiment did not compare performance. It demonstrated how hype alone can drive dangerous behavior regardless of fundamentals."
+          - id: c
+            label: "It demonstrated that community-created tokens with no roadmap tend to lose their value within the first week after launch"
+            correct: false
+            feedback: "The experiment was not about token longevity. It was about how greed and FOMO override rational security behavior."
+          - id: b
+            label: "It showed that participants ignored all standard security practices and signed unknown transactions when FOMO and social pressure took hold"
+            correct: true
+            feedback: "Correct. The GREED token was created with no purpose or documentation, yet participants rushed to interact with it, signing transactions they did not understand."
+        explanation: "The GREED token had no whitepaper, no roadmap, and no stated purpose. Despite this, participants rushed to interact with it, signing unknown transactions and granting permissions to unaudited contracts. The experiment proved that FOMO can completely override basic security awareness."
+      - id: q4
+        prompt: "What is the best first step when you encounter a heavily promoted web3 project?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "Check whether the project is trending on social media, since high visibility across platforms generally signals a safe investment"
+            correct: false
+            feedback: "Popularity and safety are unrelated. Hype-driven scams are often the most popular projects on social media right before they fail."
+          - id: a
+            label: "Invest a small amount right away to avoid missing out on early gains, then do your research later when you have more time"
+            correct: false
+            feedback: "Investing before researching is the FOMO behavior that bad actors exploit. Research should come first."
+          - id: c
+            label: "Ask yourself critical questions: Is the team doxxed? Is there a working product? Are the promised returns realistic and sourced?"
+            correct: true
+            feedback: "Correct. DYOR starts with asking the right questions about the team, the product, the tokenomics, and whether the claims are verifiable."
+          - id: d
+            label: "Wait for a well-known influencer to review and endorse the project publicly before forming your own opinion about it"
+            correct: false
+            feedback: "Influencers are often paid to promote projects. Relying on their endorsement instead of your own research is a recipe for loss."
+        explanation: "Due diligence starts with critical questions: Is the team transparent? Is there a working product or just promises? Are returns realistic? Is the documentation detailed or filled with buzzwords? Answering these questions before committing any resources is the foundation of DYOR."

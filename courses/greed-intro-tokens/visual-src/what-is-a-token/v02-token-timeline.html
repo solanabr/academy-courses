@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:500px;height:460px;bottom:-260px;right:-240px;border-radius:50% 44% 56% 48% / 52% 56% 44% 50%;background:var(--stbr-emerald);opacity:0.4;"></div>
+  <div style="position:absolute;width:400px;height:380px;left:-220px;bottom:-200px;border-radius:44% 56% 48% 52% / 56% 44% 52% 48%;background:var(--stbr-green);opacity:0.35;"></div>
+</div>
+<div class="viz">
+<style>
+  .timeline-wrap { margin-top: 40px; position: relative; padding: 0 20px; }
+  .timeline-line { position: absolute; top: 8px; left: 20px; right: 20px; height: 4px;
+                   background: linear-gradient(90deg, var(--stbr-emerald), var(--stbr-yellow));
+                   border-radius: 2px; }
+  .timeline-items { display: flex; justify-content: space-between; position: relative; }
+  .tl-item { display: flex; flex-direction: column; align-items: center; width: 170px; }
+  .tl-dot { width: 20px; height: 20px; border-radius: 50%; background: var(--stbr-emerald);
+            border: 4px solid var(--surface-page); position: relative; z-index: 1;
+            flex-shrink: 0; }
+  .tl-dot.nft { background: var(--stbr-yellow); }
+  .tl-dot.btc { background: var(--stbr-dark); width: 28px; height: 28px; margin: -4px 0; }
+  .tl-year { font-family: var(--font-display); font-stretch: var(--display-stretch);
+             font-weight: var(--weight-extrabold); font-size: var(--text-xl);
+             color: var(--text-primary); margin: 14px 0 6px; }
+  .tl-label { font-family: var(--font-display); font-stretch: var(--display-stretch);
+              font-weight: var(--weight-bold); font-size: var(--text-sm);
+              color: var(--stbr-emerald); text-align: center; margin: 0 0 4px; }
+  .tl-label.nft-label { color: var(--stbr-yellow-700); }
+  .tl-desc { font-family: var(--font-body); font-size: 12px;
+             color: var(--text-muted); text-align: center; margin: 0;
+             line-height: var(--leading-normal); }
+  .legend { display: flex; gap: 32px; margin-top: 48px; }
+  .legend-item { display: flex; align-items: center; gap: 8px;
+                 font-family: var(--font-body); font-size: var(--text-sm);
+                 color: var(--text-secondary); }
+  .legend-dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
+  .legend-dot.ft { background: var(--stbr-emerald); }
+  .legend-dot.nft-leg { background: var(--stbr-yellow); }
+</style>
+  <div class="stbr-eyebrow">WHAT IS A TOKEN?</div>
+  <h2 class="viz-title">Token History Timeline</h2>
+  <div class="timeline-wrap">
+    <div class="timeline-line"></div>
+    <div class="timeline-items">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">1983</div>
+        <div class="tl-label">eCash</div>
+        <div class="tl-desc">First cryptographic digital currency by DigiCash</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">1996</div>
+        <div class="tl-label">E-Gold</div>
+        <div class="tl-desc">Digital gold-backed token system</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">1998</div>
+        <div class="tl-label">Bit Gold / B-Money</div>
+        <div class="tl-desc">Proof-of-work and anonymous cash proposals</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot btc"></div>
+        <div class="tl-year">2009</div>
+        <div class="tl-label">Bitcoin</div>
+        <div class="tl-desc">First decentralized fungible cryptocurrency</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot nft"></div>
+        <div class="tl-year">2014</div>
+        <div class="tl-label nft-label">Quantum</div>
+        <div class="tl-desc">First NFT minted on Namecoin</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-year">2015</div>
+        <div class="tl-label">ERC-20</div>
+        <div class="tl-desc">Ethereum fungible token standard</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot nft"></div>
+        <div class="tl-year">2017</div>
+        <div class="tl-label nft-label">ERC-721</div>
+        <div class="tl-desc">NFT standard, CryptoPunks era</div>
+      </div>
+    </div>
+  </div>
+  <div class="legend">
+    <div class="legend-item"><div class="legend-dot ft"></div> Fungible milestones</div>
+    <div class="legend-item"><div class="legend-dot nft-leg"></div> Non-fungible milestones</div>
+  </div>
+</div>
+</body></html>

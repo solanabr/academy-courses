@@ -1,0 +1,27 @@
+id: course-greed-intro-nfts
+slug: greed-intro-nfts
+sourceLocale: en
+title: "GREED Academy: Introduction to NFTs"
+description: "A beginner course on non-fungible tokens covering what NFTs are and why they were invented, the onchain mechanics behind ownership and metadata storage, how to mint your first NFT on Solana with no code, and the four NFT types defined by mutability and edition supply."
+difficulty: beginner
+duration: 4
+xpPerLesson: 20
+xpReward: 150
+creatorRewardXp: 30
+trackId: 0
+trackLevel: 0
+creator: 3WECquwCtcKVRYNWBPFWE28ag3b1CDKchLZPXxifAJzQ
+thumbnail: assets/banner.webp
+modules:
+  - key: nft-foundations
+    title: "NFT Foundations"
+    description: "What NFTs are, why they exist, and how ownership and metadata work onchain."
+    lessons:
+      - lesson-gin-what-is-an-nft
+      - lesson-gin-nft-mechanics
+  - key: creating-and-classifying
+    title: "Creating and Classifying NFTs"
+    description: "Mint your first NFT on Solana and learn the four types every project chooses from."
+    lessons:
+      - lesson-gin-minting-nfts
+      - lesson-gin-nft-types

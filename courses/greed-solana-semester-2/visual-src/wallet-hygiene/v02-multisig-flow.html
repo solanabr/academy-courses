@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:400px;height:380px;bottom:-220px;left:-140px;border-radius:48% 52% 56% 44% / 50% 50% 50% 50%;background:var(--stbr-emerald);opacity:0.4;"></div>
+  <div style="position:absolute;width:340px;height:360px;right:-180px;top:-160px;border-radius:50% 50% 44% 56% / 56% 44% 56% 44%;background:var(--stbr-green);opacity:0.35;"></div>
+</div>
+<div class="viz">
+<style>
+  .ms-layout { display: flex; gap: 48px; margin-top: 28px; align-items: center; justify-content: space-between; }
+  .signers { display: flex; flex-direction: column; gap: 20px; flex: 0 0 auto; }
+  .signer { display: flex; align-items: center; gap: 16px; padding: 16px 24px;
+            background: var(--surface-card); border-radius: var(--radius-lg);
+            border: var(--border-hair) solid var(--border-subtle); min-width: 280px; }
+  .signer-icon { width: 52px; height: 52px; border-radius: var(--radius-md);
+                 display: flex; align-items: center; justify-content: center;
+                 font-family: var(--font-display); font-stretch: var(--display-stretch);
+                 font-weight: var(--weight-black); font-size: 20px; flex-shrink: 0; }
+  .signer.approved .signer-icon { background: var(--stbr-emerald); color: var(--stbr-cream); }
+  .signer.pending .signer-icon { background: var(--stbr-ink-100); color: var(--stbr-ink-500); }
+  .signer-info { flex: 1; }
+  .signer-label { font-family: var(--font-display); font-stretch: var(--display-stretch);
+                  font-weight: var(--weight-bold); font-size: var(--text-md);
+                  color: var(--text-primary); margin: 0 0 2px; }
+  .signer-status { font-family: var(--font-body); font-size: var(--text-sm);
+                   color: var(--text-muted); margin: 0; }
+  .signer.approved .signer-status { color: var(--stbr-emerald); }
+  .flow-arrow { display: flex; flex-direction: column; align-items: center;
+                gap: 8px; color: var(--stbr-emerald); }
+  .flow-arrow-line { width: 80px; height: 3px; background: var(--stbr-emerald); border-radius: 2px; }
+  .flow-arrow-label { font-family: var(--font-body); font-size: var(--text-xs);
+                      color: var(--text-muted); text-transform: uppercase;
+                      letter-spacing: 0.08em; }
+  .threshold { background: var(--stbr-dark); border-radius: var(--radius-xl);
+               padding: 36px 44px; color: var(--stbr-cream); flex: 0 0 auto; text-align: center; }
+  .threshold-num { font-family: var(--font-display); font-stretch: var(--display-stretch);
+                   font-weight: var(--weight-black); font-size: 56px; line-height: 1;
+                   color: var(--stbr-yellow); }
+  .threshold-of { font-family: var(--font-body); font-size: var(--text-lg);
+                  color: var(--stbr-ink-300); margin: 4px 0; }
+  .threshold-label { font-family: var(--font-body); font-size: var(--text-sm);
+                     color: var(--stbr-ink-300); margin-top: 10px; }
+  .result { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+  .result-box { background: var(--stbr-emerald); color: var(--stbr-cream);
+                padding: 20px 32px; border-radius: var(--radius-lg);
+                font-family: var(--font-display); font-stretch: var(--display-stretch);
+                font-weight: var(--weight-bold); font-size: var(--text-lg); text-align: center; }
+  .result-note { font-family: var(--font-body); font-size: var(--text-sm);
+                 color: var(--text-muted); text-align: center; max-width: 200px; }
+</style>
+  <div class="stbr-eyebrow">WALLET HYGIENE</div>
+  <h2 class="viz-title">Multi-Sig: 2-of-3 Approval</h2>
+  <div class="ms-layout">
+    <div class="signers">
+      <div class="signer approved">
+        <div class="signer-icon">&#10003;</div>
+        <div class="signer-info">
+          <p class="signer-label">Signer A</p>
+          <p class="signer-status">Approved</p>
+        </div>
+      </div>
+      <div class="signer approved">
+        <div class="signer-icon">&#10003;</div>
+        <div class="signer-info">
+          <p class="signer-label">Signer B</p>
+          <p class="signer-status">Approved</p>
+        </div>
+      </div>
+      <div class="signer pending">
+        <div class="signer-icon">?</div>
+        <div class="signer-info">
+          <p class="signer-label">Signer C</p>
+          <p class="signer-status">Not needed</p>
+        </div>
+      </div>
+    </div>
+    <div class="flow-arrow">
+      <div class="flow-arrow-line"></div>
+      <span class="flow-arrow-label">Threshold</span>
+    </div>
+    <div class="threshold">
+      <div class="threshold-num">2</div>
+      <div class="threshold-of">of 3</div>
+      <div class="threshold-label">signatures required</div>
+    </div>
+    <div class="flow-arrow">
+      <div class="flow-arrow-line"></div>
+      <span class="flow-arrow-label">Execute</span>
+    </div>
+    <div class="result">
+      <div class="result-box">Transaction<br>Approved</div>
+      <p class="result-note">One compromised key cannot drain the wallet alone</p>
+    </div>
+  </div>
+</div>
+</body></html>

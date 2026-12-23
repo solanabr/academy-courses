@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:460px;height:440px;bottom:-240px;left:-200px;border-radius:54% 46% 52% 48% / 50% 50% 46% 54%;background:var(--stbr-green);opacity:0.42;"></div>
+  <div style="position:absolute;width:360px;height:380px;right:-180px;top:-200px;border-radius:48% 52% 46% 54% / 54% 46% 52% 48%;background:var(--stbr-emerald);opacity:0.38;"></div>
+</div>
+<div class="viz">
+<style>
+  .kp-flow { display: flex; align-items: center; gap: 24px; margin-top: 28px; }
+  .kp-box { background: var(--surface-card); border-radius: var(--radius-xl);
+            padding: 32px 28px; border: var(--border-hair) solid var(--border-subtle);
+            text-align: center; flex: 1; }
+  .kp-box.secret { border: 2px solid #c0392b; }
+  .kp-box.public { border: 2px solid var(--stbr-emerald); }
+  .kp-icon { width: 64px; height: 64px; border-radius: var(--radius-lg); margin: 0 auto 14px;
+             display: flex; align-items: center; justify-content: center;
+             font-family: var(--font-display); font-stretch: var(--display-stretch);
+             font-weight: var(--weight-black); font-size: 24px; }
+  .ki-seed { background: var(--stbr-yellow); color: var(--stbr-dark); }
+  .ki-priv { background: #c0392b; color: var(--stbr-cream); }
+  .ki-pub { background: var(--stbr-emerald); color: var(--stbr-cream); }
+  .ki-addr { background: var(--stbr-dark); color: var(--stbr-cream); }
+  .kp-title { font-family: var(--font-display); font-stretch: var(--display-stretch);
+              font-weight: var(--weight-bold); font-size: var(--text-md);
+              color: var(--text-primary); margin: 0 0 6px; }
+  .kp-desc { font-family: var(--font-body); font-size: var(--text-xs);
+             color: var(--text-secondary); margin: 0; line-height: var(--leading-normal); }
+  .kp-warn { font-family: var(--font-body); font-size: var(--text-2xs); font-weight: var(--weight-semibold);
+             color: #c0392b; margin: 8px 0 0; text-transform: uppercase; letter-spacing: 0.08em; }
+  .kp-safe { font-family: var(--font-body); font-size: var(--text-2xs); font-weight: var(--weight-semibold);
+             color: var(--stbr-emerald); margin: 8px 0 0; text-transform: uppercase; letter-spacing: 0.08em; }
+  .arrow { font-family: var(--font-display); font-stretch: var(--display-stretch);
+           font-weight: var(--weight-black); font-size: 28px; color: var(--stbr-emerald);
+           flex-shrink: 0; }
+</style>
+  <div class="stbr-eyebrow">WALLETS AND KEYPAIRS</div>
+  <h2 class="viz-title">Keypair Architecture</h2>
+  <div class="kp-flow">
+    <div class="kp-box secret">
+      <div class="kp-icon ki-seed">12</div>
+      <p class="kp-title">Seed Phrase</p>
+      <p class="kp-desc">12 or 24 words that derive all your private keys. The master backup.</p>
+      <p class="kp-warn">Never share. Store offline.</p>
+    </div>
+    <div class="arrow">&rarr;</div>
+    <div class="kp-box secret">
+      <div class="kp-icon ki-priv">K</div>
+      <p class="kp-title">Private Key</p>
+      <p class="kp-desc">Signs every transaction. Proves you authorized it. Must stay secret.</p>
+      <p class="kp-warn">Never expose. Never paste online.</p>
+    </div>
+    <div class="arrow">&rarr;</div>
+    <div class="kp-box public">
+      <div class="kp-icon ki-pub">P</div>
+      <p class="kp-title">Public Key</p>
+      <p class="kp-desc">Derived from the private key via one-way cryptography. Cannot be reversed.</p>
+      <p class="kp-safe">Safe to share publicly.</p>
+    </div>
+    <div class="arrow">&rarr;</div>
+    <div class="kp-box public">
+      <div class="kp-icon ki-addr">@</div>
+      <p class="kp-title">Wallet Address</p>
+      <p class="kp-desc">Your on-chain identity. Others use it to send you tokens and NFTs.</p>
+      <p class="kp-safe">Safe to share publicly.</p>
+    </div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,76 @@
+id: lesson-gs1-welcome-to-greed-academy
+slug: welcome-to-greed-academy
+title: "Welcome to GREED Academy"
+skills:
+  - solana-fundamentals
+  - spl-tokens
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What event originally inspired the creation of the GREED Academy?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "The Real GREED Experiment, which revealed gaps in education among web3 participants"
+            correct: true
+            feedback: "Correct. The experiment showed that the community would greatly benefit from structured, accessible learning resources."
+          - id: d
+            label: "A partnership between multiple blockchain networks to create a standardized cross-chain education platform for onboarding new users"
+            correct: false
+            feedback: "The GREED Academy is a Solana-native initiative, not a cross-chain partnership effort."
+          - id: a
+            label: "A hackathon organized by Solana Labs where winning teams received grants to build open-source educational tools for the ecosystem"
+            correct: false
+            feedback: "The GREED Academy was not born from a hackathon. It grew out of a community experiment that highlighted the need for structured education."
+          - id: c
+            label: "A grant from the Solana Foundation specifically allocated to fund free online courses covering blockchain security and token safety"
+            correct: false
+            feedback: "While ecosystem support plays a role, the Academy was directly inspired by community observations during the GREED Experiment."
+        explanation: "The Real GREED Experiment highlighted that many web3 participants lacked foundational knowledge. This insight motivated the team to build the GREED Academy as a long-term educational initiative."
+      - id: q2
+        prompt: "How is the GREED Academy funded to remain free for learners?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "Through token sales of the GREED governance token listed on centralized and decentralized exchanges in the Solana ecosystem"
+            correct: false
+            feedback: "There is no GREED governance token sold to fund education. The original GREED token was part of a social experiment."
+          - id: a
+            label: "Through mandatory tuition fees paid in SOL at enrollment, with discounts for staking participants who delegate to partner validators"
+            correct: false
+            feedback: "The Academy is explicitly free. It does not charge tuition fees of any kind."
+          - id: c
+            label: "Through block rewards earned by the GREED Validator, supplemented by partner donations to the incentive fund"
+            correct: true
+            feedback: "Correct. The validator's block rewards provide a sustainable funding stream, supplemented by partner donations to the incentive fund."
+          - id: b
+            label: "Through advertising revenue from partner protocols that display sponsored content alongside educational material"
+            correct: false
+            feedback: "The funding model relies on validator economics, not advertising revenue."
+        explanation: "The GREED Academy aims for long-term sustainability through the block rewards earned by the GREED Validator. Partner donations to the incentive fund supplement this core funding mechanism."
+      - id: q3
+        prompt: "What was the original purpose of the GREED token created before the Academy launched?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "A governance token that gives holders voting rights over Academy curriculum decisions and content updates"
+            correct: false
+            feedback: "The GREED token was not a governance instrument. Its purpose was far more provocative and educational."
+          - id: d
+            label: "A utility token that learners need in their wallet before they can access premium lessons in the Academy"
+            correct: false
+            feedback: "All Academy content is free and publicly accessible. No token is required to participate."
+          - id: c
+            label: "A social experiment deliberately designed to show how hype, greed, and FOMO can override security awareness in the web3 space"
+            correct: true
+            feedback: "Correct. The token was deliberately created with no clear purpose to demonstrate how FOMO can lead people to ignore security best practices."
+          - id: b
+            label: "A stablecoin pegged to the SOL price that the team planned to use for distributing Academy reward payouts"
+            correct: false
+            feedback: "The GREED token had no stable value or peg. It was created as a social experiment, not a financial tool."
+        explanation: "The GREED token was a social commentary. It was created with no clear purpose, leveraging hype and FOMO to show how greed can cloud judgment and lead users to ignore security practices like signing unknown transactions."

@@ -1,0 +1,97 @@
+id: lesson-gs1-wallets-and-keypairs
+slug: wallets-and-keypairs
+title: "Wallets, Keypairs, and Daily Security"
+skills:
+  - keypairs-wallets
+  - solana-fundamentals
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What is the relationship between a private key and a public key in a Solana wallet?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "They are the same key displayed in two different encoding formats, letting users choose which representation is more convenient"
+            correct: false
+            feedback: "Private and public keys are mathematically related but entirely different. The private key must stay secret; the public key is shared freely."
+          - id: b
+            label: "The private key generates the public key through one-way cryptography, and the private key alone can authorize transactions"
+            correct: true
+            feedback: "Correct. The private key derives the public key, but the reverse is computationally impossible. This one-way relationship is what makes the system secure."
+          - id: c
+            label: "The public key is the credential used to sign transactions, while the private key serves as the wallet address visible on-chain"
+            correct: false
+            feedback: "This is reversed. The private key signs transactions. The public key (or a derivation of it) serves as your wallet address."
+          - id: d
+            label: "Both keys are required to receive incoming tokens, but sending tokens from a wallet does not involve either key at all"
+            correct: false
+            feedback: "You need the private key to sign and send transactions. Only the public key (address) is needed to receive tokens."
+        explanation: "A Solana wallet is built on asymmetric cryptography. The private key generates the public key through a one-way mathematical function. The private key signs transactions (proving ownership), while the public key serves as your on-chain address for receiving assets."
+      - id: q2
+        prompt: "What is a seed phrase (recovery phrase), and why is it critical?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "An optional security add-on that provides two-factor authentication whenever you submit wallet transactions to the network"
+            correct: false
+            feedback: "Seed phrases are not optional and are not related to two-factor authentication. They are the foundational backup mechanism for your wallet."
+          - id: a
+            label: "A password chosen by the user during setup to log into their wallet application across different devices and browsers"
+            correct: false
+            feedback: "A seed phrase is not a user-chosen password. It is a cryptographically generated sequence of words that derives your private keys."
+          - id: d
+            label: "A list of words that the wallet prompts you to enter every time you want to send a transaction or approve a signature"
+            correct: false
+            feedback: "You do not enter your seed phrase for every transaction. It is used for wallet recovery or setup on a new device."
+          - id: b
+            label: "A 12- or 24-word sequence that regenerates every private key in a wallet"
+            correct: true
+            feedback: "Correct. The seed phrase is the master key to your wallet. Anyone who has it can reconstruct all your private keys and access all your assets."
+        explanation: "A seed phrase is a sequence of 12 or 24 words generated when you create a wallet. It deterministically derives all your private keys. If you lose access to your wallet, the seed phrase is the only way to recover your assets. If someone else obtains it, they have full control of your wallet."
+      - id: q3
+        prompt: "Which practice best protects your seed phrase from theft or loss?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "Write it on paper or engrave it on a metal plate, then store it in a secure physical location away from all digital devices"
+            correct: true
+            feedback: "Correct. Physical offline storage (paper in a safe, metal plate) eliminates digital attack vectors while protecting against device failure."
+          - id: a
+            label: "Store it in an encrypted cloud-synced password manager so you can access it from any internet-connected device"
+            correct: false
+            feedback: "Cloud storage introduces hacking risk. If the service is compromised, your seed phrase is exposed. Physical offline storage is safer."
+          - id: c
+            label: "Take a screenshot and save it in your phone's photo gallery for quick reference whenever you need the words"
+            correct: false
+            feedback: "Screenshots can be synced to cloud services, accessed by malware, or exposed if your phone is stolen. Do not store seed phrases digitally on a connected device."
+          - id: d
+            label: "Share the full phrase with a trusted friend or family member so they can serve as a backup if you lose yours"
+            correct: false
+            feedback: "Sharing your seed phrase with anyone gives them full access to your wallet. Trust is not a security mechanism in cryptography."
+        explanation: "The safest approach is offline physical storage: writing the seed phrase on paper and storing it in a secure location (a safe, a safety deposit box), or engraving it on a metal plate for fire and water resistance. Never store it digitally on a connected device."
+      - id: q4
+        prompt: "What should you do if a website or dApp asks you to enter your seed phrase to connect your wallet?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "Refuse immediately, because no legitimate service, dApp, or wallet connection flow will ever ask for your seed phrase"
+            correct: true
+            feedback: "Correct. Wallet connections use signature requests, not seed phrases. Any site asking for your seed phrase is attempting to steal your assets."
+          - id: d
+            label: "Enter a fake seed phrase first to test whether the site is legitimate, then decide whether to provide the real one"
+            correct: false
+            feedback: "Testing with a fake phrase teaches you nothing about the site's legitimacy. The safe approach is to close the page and walk away."
+          - id: b
+            label: "Enter it if the site promises an airdrop or reward, since you need to prove ownership of the receiving wallet"
+            correct: false
+            feedback: "This is one of the most common phishing tactics. Airdrops and rewards do not require your seed phrase."
+          - id: a
+            label: "Enter it if the website looks professional and carries a recognizable brand name you have seen elsewhere"
+            correct: false
+            feedback: "Scammers create convincing replicas of legitimate sites. A professional appearance does not prove a site is safe."
+        explanation: "No legitimate dApp, exchange, or wallet service will ever ask for your seed phrase. Wallet connections work through signature requests that prove ownership without exposing private keys. Any request for your seed phrase is a phishing attempt."

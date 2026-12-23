@@ -1,0 +1,97 @@
+id: lesson-giw-multisig-vaults
+slug: multisig-vaults
+title: "Multi-Sig Wallets and Vaults"
+skills:
+  - keypairs-wallets
+  - signers
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "A team creates a 3-of-5 multi-sig wallet on Squads. Two of the five signers approve a pending transfer. What happens next?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "The transaction is rejected because the full set of five signers must approve within the same block window."
+            correct: false
+            feedback: "The threshold is 3, not 5, and signers do not need to approve in the same block."
+          - id: d
+            label: "The transaction executes immediately but is flagged for review by the remaining three signers afterwards."
+            correct: false
+            feedback: "Transactions do not execute before the threshold is met. There is no post-execution review mechanism in the multi-sig program."
+          - id: b
+            label: "The transaction stays pending until at least one more signer approves, reaching the required threshold of three."
+            correct: true
+            feedback: "Correct. The multi-sig program counts approvals and executes when the count meets or exceeds the threshold, which is three."
+          - id: a
+            label: "The transaction executes at this point because two out of five signers already represent a sufficient majority."
+            correct: false
+            feedback: "A majority would be three out of five. Two approvals is below the configured threshold of three."
+        explanation: "In an M-of-N multi-sig, M is the minimum number of approvals required. The transaction stays pending until exactly M signers have approved. In a 3-of-5, that means three approvals trigger execution and nothing happens before that."
+      - id: q2
+        prompt: "A Solana DAO uses both Realms and a Squads multi-sig. Which statement best describes their respective roles?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "Realms handles governance votes from token holders and Squads handles the multi-sig execution of approved actions."
+            correct: true
+            feedback: "Correct. Realms owns the deliberation layer where token holders vote, and Squads owns the execution layer where designated signers carry out approved proposals."
+          - id: b
+            label: "Realms and Squads are interchangeable tools that both provide multi-sig signing and governance for Solana DAOs."
+            correct: false
+            feedback: "They solve different problems. Realms handles governance votes; Squads handles multi-sig transaction execution."
+          - id: d
+            label: "Squads replaces Realms once a DAO grows past a certain number of token holders and needs a more scalable solution."
+            correct: false
+            feedback: "They are complementary, not sequential. Most serious Solana DAOs use both simultaneously."
+          - id: a
+            label: "Realms holds the treasury funds and manages the vault, while Squads provides the voting interface for proposals."
+            correct: false
+            feedback: "This reverses the roles. Realms is the governance and voting layer; Squads is the execution layer that holds and moves funds."
+        explanation: "Realms and Squads serve different functions in a DAO's security architecture. Realms is the governance layer where token holders propose and vote. Squads is the execution layer where a smaller group of trusted signers actually signs the transactions that carry out approved proposals. Together they create separation of powers."
+      - id: q3
+        prompt: "A vault adds a 48-hour timelock to all approved transactions. What security benefit does this provide?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "It prevents the transaction from being front-run by MEV bots looking for profitable reordering on the network."
+            correct: false
+            feedback: "Timelocks do not address MEV. They are a governance safety mechanism, not a transaction-ordering protection."
+          - id: c
+            label: "It creates a window where the community or watchdogs can detect a malicious transaction and cancel it before any funds move."
+            correct: true
+            feedback: "Correct. The timelock makes pending actions visible on-chain, giving the community, co-signers, or independent watchers time to react and intervene if something looks wrong."
+          - id: b
+            label: "It gives the signers additional time to review the details and re-approve the transaction before execution."
+            correct: false
+            feedback: "Signers already approved before the timelock begins. The delay is not about collecting more signatures."
+          - id: a
+            label: "It gives the blockchain time to verify the transaction is not fraudulent before it gets confirmed."
+            correct: false
+            feedback: "The blockchain confirms transactions in seconds. The timelock is a programmatic delay imposed by the vault, not a blockchain verification step."
+        explanation: "A vault timelock delays execution after approval, creating a window of visibility. If a malicious proposal somehow passes both the governance vote and the multi-sig signing, the timelock is the last line of defense, giving the broader community time to notice and organize a response before funds actually move."
+      - id: q4
+        prompt: "In a fully layered security architecture, an attacker compromises the multi-sig signers. Why might the treasury still be safe?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "The blockchain reverses unauthorized transactions once the network detects suspicious transfer patterns."
+            correct: false
+            feedback: "Blockchain transactions are irreversible. There is no reversal mechanism built into the network."
+          - id: b
+            label: "The vault timelock holds the transfer for a set time, so honest signers and the community can see it and react."
+            correct: true
+            feedback: "Correct. By default, Squads does not check for a passed vote, so compromised signers who reach the threshold can approve a transfer. The timelock still delays it, which gives others time to act before funds move."
+          - id: c
+            label: "Multi-sig wallets lock themselves down when their internal monitoring detects unusual signing patterns."
+            correct: false
+            feedback: "Multi-sig programs do not have anomaly detection. They enforce a threshold rule, nothing more."
+          - id: d
+            label: "The vault encrypts stored funds so that compromised signers have no way to determine which tokens to target."
+            correct: false
+            feedback: "Blockchain data is public. Vaults enforce rules about how funds move, not about hiding what is stored."
+        explanation: "Layered security means each layer catches failures from the layers above it. If multi-sig signers are compromised (the execution layer fails), the governance vote does not stop them, because Squads does not check for one by default. The constraint layer (vault with timelock) still delays execution, so others have time to notice and respond. Without that delay, the funds could move at once."

@@ -1,0 +1,76 @@
+id: lesson-gs1-defi-foundations
+slug: defi-foundations
+title: "DeFi Foundations"
+skills:
+  - solana-fundamentals
+  - spl-tokens
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What is DeFi (Decentralized Finance) at its core?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "A mobile banking application that aggregates balances from multiple traditional bank accounts into a single user-friendly interface"
+            correct: false
+            feedback: "Mobile banking aggregators are centralized fintech products. DeFi is fundamentally decentralized and runs on blockchain smart contracts."
+          - id: b
+            label: "A type of cryptocurrency that is backed by government bonds and subject to regulation by central banks and financial authorities"
+            correct: false
+            feedback: "DeFi operates outside of traditional regulatory structures. It is not backed by government bonds or controlled by central banks."
+          - id: a
+            label: "A financial ecosystem built on smart contracts that replaces traditional intermediaries"
+            correct: true
+            feedback: "Correct. DeFi allows users to lend, borrow, trade, and earn interest through protocols running on-chain, without relying on centralized institutions."
+          - id: d
+            label: "A rebranding of online banking services offered by fintech companies and digital wallets, using blockchain terminology for marketing"
+            correct: false
+            feedback: "Fintech still relies on centralized intermediaries. DeFi eliminates those intermediaries entirely through smart contract automation."
+        explanation: "DeFi is a financial ecosystem built on blockchain that replaces traditional intermediaries with smart contracts. It enables lending, borrowing, trading, and earning interest in a trustless, permissionless environment accessible to anyone with an internet connection."
+      - id: q2
+        prompt: "What is the key difference between APY and APR in DeFi?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "APY accounts for the effect of compounding interest over time, while APR reports only the flat annual rate"
+            correct: true
+            feedback: "Correct. APY (Annual Percentage Yield) includes compounding effects, making it appear higher than APR (Annual Percentage Rate) for the same underlying rate."
+          - id: d
+            label: "APY measures lending returns earned by depositors, while APR measures borrowing costs paid by loan takers"
+            correct: false
+            feedback: "Both metrics can describe either lending returns or borrowing costs. The difference is about compounding, not the type of activity."
+          - id: a
+            label: "APY and APR refer to the same calculation and protocols use the two labels interchangeably"
+            correct: false
+            feedback: "They are different. The distinction is important for understanding actual returns in DeFi."
+          - id: c
+            label: "APR ends up higher than APY because the APR formula includes platform fees on top of the base interest rate"
+            correct: false
+            feedback: "APR is typically lower than APY because APR does not include compounding. Neither metric inherently includes platform fees."
+        explanation: "APY (Annual Percentage Yield) includes the effect of compounding interest, so it appears higher. APR (Annual Percentage Rate) does not include compounding. Understanding this distinction helps you evaluate whether advertised returns are realistic."
+      - id: q3
+        prompt: "Which of the following is a major risk specific to DeFi borrowing?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "If your collateral value drops below the protocol's required threshold, the smart contract liquidates the position to repay the outstanding loan"
+            correct: true
+            feedback: "Correct. Liquidation risk is a fundamental concern in DeFi borrowing. Market volatility can rapidly reduce collateral value below the required ratio."
+          - id: c
+            label: "Interest rates in DeFi borrowing are fixed at origination, so borrowers miss out when market rates decline"
+            correct: false
+            feedback: "Most DeFi interest rates are variable, not fixed. Variable rates fluctuate with market conditions, which is both an opportunity and a risk."
+          - id: d
+            label: "DeFi loans require a traditional credit score check during onboarding, and that inquiry can lower your bureau rating"
+            correct: false
+            feedback: "DeFi is permissionless and does not use credit scores. Loans are secured by on-chain collateral, not creditworthiness assessments."
+          - id: a
+            label: "A government regulator can freeze your DeFi account if you miss a scheduled repayment deadline on the loan"
+            correct: false
+            feedback: "DeFi protocols operate outside traditional regulatory enforcement. There are no accounts to freeze in the traditional sense."
+        explanation: "Liquidation is one of DeFi's most significant risks. When a borrower's collateral value falls below the protocol's minimum threshold, the collateral is automatically sold to repay the loan. Market volatility makes this a constant concern for leveraged positions."

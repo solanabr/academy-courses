@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:480px;height:440px;bottom:-240px;left:-260px;border-radius:52% 44% 58% 48% / 46% 56% 42% 54%;background:#306c40;opacity:0.5;"></div>
+  <div style="position:absolute;width:400px;height:420px;top:-200px;right:-220px;border-radius:48% 52% 42% 55% / 58% 44% 56% 48%;background:#008b4c;opacity:0.5;"></div>
+</div>
+<div class="viz">
+<style>
+  .lego-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin-top: 24px;
+  }
+  .lego-row {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+  .lego-block {
+    flex: 1;
+    padding: 28px 36px;
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 80px;
+  }
+  .lego-block-label {
+    font-family: var(--font-display);
+    font-stretch: var(--display-stretch);
+    font-weight: var(--weight-bold);
+    font-size: 22px;
+    line-height: 1.2;
+  }
+  .lego-block-examples {
+    font-family: var(--font-body);
+    font-size: 16px;
+    color: inherit;
+    opacity: 0.85;
+    text-align: right;
+  }
+  .layer-5 { background: var(--stbr-dark); color: var(--text-on-dark); }
+  .layer-4 { background: var(--stbr-emerald); color: var(--text-on-brand); }
+  .layer-3 { background: var(--stbr-green); color: var(--text-on-dark); }
+  .layer-2 { background: var(--stbr-yellow); color: var(--text-on-accent); }
+  .layer-1 { background: var(--surface-card); color: var(--text-primary); border: 2px solid var(--stbr-dark); }
+  .connector {
+    display: flex;
+    justify-content: center;
+    padding: 6px 0;
+  }
+  .connector-arrow {
+    width: 3px;
+    height: 28px;
+    background: var(--stbr-dark);
+    position: relative;
+  }
+  .connector-arrow::after {
+    content: '';
+    position: absolute;
+    bottom: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 7px solid transparent;
+    border-right: 7px solid transparent;
+    border-top: 8px solid var(--stbr-dark);
+  }
+  .stack-label {
+    font-family: var(--font-body);
+    font-size: 14px;
+    color: var(--text-muted);
+    text-align: center;
+    padding: 2px 0;
+    letter-spacing: 0.02em;
+  }
+</style>
+  <div class="stbr-eyebrow">DEFI COMPOSABILITY</div>
+  <h2 class="viz-title">Money Legos: How Protocols Stack</h2>
+  <div class="lego-stack">
+    <div class="lego-row">
+      <div class="lego-block layer-5">
+        <span class="lego-block-label">Vaults &amp; Strategies</span>
+        <span class="lego-block-examples">Automated yield, compounding</span>
+      </div>
+    </div>
+    <div class="connector"><div class="connector-arrow"></div></div>
+    <div class="lego-row">
+      <div class="lego-block layer-4">
+        <span class="lego-block-label">Aggregators</span>
+        <span class="lego-block-examples">Jupiter</span>
+      </div>
+    </div>
+    <div class="connector"><div class="connector-arrow"></div></div>
+    <div class="lego-row">
+      <div class="lego-block layer-3">
+        <span class="lego-block-label">Lending &amp; Borrowing</span>
+        <span class="lego-block-examples">Kamino</span>
+      </div>
+    </div>
+    <div class="connector"><div class="connector-arrow"></div></div>
+    <div class="lego-row">
+      <div class="lego-block layer-2">
+        <span class="lego-block-label">Liquidity Pools</span>
+        <span class="lego-block-examples">Raydium, Orca</span>
+      </div>
+    </div>
+    <div class="connector"><div class="connector-arrow"></div></div>
+    <div class="lego-row">
+      <div class="lego-block layer-1">
+        <span class="lego-block-label">Token Standards (SPL)</span>
+        <span class="lego-block-examples">Foundation layer</span>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

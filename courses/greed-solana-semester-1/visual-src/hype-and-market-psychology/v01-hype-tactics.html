@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:440px;height:420px;bottom:-220px;right:-200px;border-radius:50% 50% 52% 48% / 48% 52% 48% 52%;background:var(--stbr-emerald);opacity:0.42;"></div>
+  <div style="position:absolute;width:360px;height:360px;left:-180px;top:-180px;border-radius:52% 48% 44% 56% / 56% 44% 56% 44%;background:var(--stbr-green);opacity:0.38;"></div>
+</div>
+<div class="viz">
+<style>
+  .tactics { display: flex; gap: 32px; margin-top: 24px; }
+  .tactic { flex: 1; background: var(--surface-card); border-radius: var(--radius-xl);
+            padding: 36px 28px; border: var(--border-hair) solid var(--border-subtle); text-align: center; }
+  .tactic-icon { width: 72px; height: 72px; border-radius: 50%; margin: 0 auto 16px;
+                 display: flex; align-items: center; justify-content: center;
+                 font-size: 32px; }
+  .ti-fomo { background: #c0392b; color: var(--stbr-cream); }
+  .ti-scar { background: var(--stbr-yellow); color: var(--stbr-dark); }
+  .ti-proof { background: var(--stbr-dark); color: var(--stbr-cream); }
+  .tactic-title { font-family: var(--font-display); font-stretch: var(--display-stretch);
+                  font-weight: var(--weight-bold); font-size: var(--text-xl);
+                  color: var(--text-primary); margin: 0 0 8px; }
+  .tactic-desc { font-family: var(--font-body); font-size: var(--text-sm);
+                 color: var(--text-secondary); margin: 0 0 16px; line-height: var(--leading-normal); }
+  .tactic-example { font-family: var(--font-body); font-size: var(--text-xs);
+                    color: var(--text-muted); margin: 0; padding-top: 12px;
+                    border-top: var(--border-hair) solid var(--border-subtle); line-height: var(--leading-normal); }
+</style>
+  <div class="stbr-eyebrow">HYPE AND MARKET PSYCHOLOGY</div>
+  <h2 class="viz-title">The Three Hype Triggers</h2>
+  <div class="tactics">
+    <div class="tactic">
+      <div class="tactic-icon ti-fomo">F</div>
+      <p class="tactic-title">FOMO</p>
+      <p class="tactic-desc">Fear of missing out pushes you to act before you think. The feeling that everyone else is profiting paralyzes rational analysis.</p>
+      <p class="tactic-example">"Last chance to get in before the price doubles!"</p>
+    </div>
+    <div class="tactic">
+      <div class="tactic-icon ti-scar">S</div>
+      <p class="tactic-title">Scarcity</p>
+      <p class="tactic-desc">Limited spots, capped allocations, and countdown timers create artificial urgency that short-circuits evaluation.</p>
+      <p class="tactic-example">"Only 500 whitelist spots remaining. First come, first served."</p>
+    </div>
+    <div class="tactic">
+      <div class="tactic-icon ti-proof">P</div>
+      <p class="tactic-title">Social Proof</p>
+      <p class="tactic-desc">Influencer endorsements, large follower counts, and busy-looking communities create an illusion of legitimacy.</p>
+      <p class="tactic-example">"20,000 Discord members can't be wrong."</p>
+    </div>
+  </div>
+</div>
+</body></html>

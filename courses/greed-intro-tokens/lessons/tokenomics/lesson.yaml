@@ -1,0 +1,97 @@
+id: lesson-git-tokenomics
+slug: tokenomics
+title: "Tokenomics"
+skills:
+  - solana-fundamentals
+  - spl-tokens
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What is the first and most important question when evaluating a token's economic model?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "What is the current market price of the token compared to its competitors and historical trading data"
+            correct: false
+            feedback: "Market price reflects current demand and speculation but tells you little about the underlying economic design."
+          - id: a
+            label: "What blockchain platform is the token built on and what consensus mechanism does that chain use"
+            correct: false
+            feedback: "While the chain matters for performance, the primary question in tokenomics is what purpose the token serves within its ecosystem."
+          - id: c
+            label: "What specific purpose does the token serve and what role does it fill within its ecosystem"
+            correct: true
+            feedback: "Correct. Governance, incentives, security, payments, or utility: the purpose shapes every other tokenomic decision."
+          - id: b
+            label: "How many major exchanges and decentralized trading platforms currently list the token for public trading"
+            correct: false
+            feedback: "Exchange listings affect accessibility but do not define the token's economic design or intended function."
+        explanation: "The foundational question in any tokenomic model is: what is the token for? Whether a token serves governance, incentive distribution, network security, or utility purposes shapes every subsequent design decision, from supply mechanics to distribution strategy."
+      - id: q2
+        prompt: "What is the key difference between a fixed-supply token like Bitcoin and an infinite-supply token like ETH or SOL?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "Fixed-supply tokens rely on fees after full distribution, while infinite-supply tokens emit new tokens to fund validators"
+            correct: true
+            feedback: "Correct. Bitcoin's 21 million cap creates scarcity but eventual fee-dependence, while ETH and SOL use ongoing emissions to sustain security incentives."
+          - id: c
+            label: "Infinite-supply tokens are inflationary and lose value, while fixed-supply tokens increase in value over time"
+            correct: false
+            feedback: "Infinite supply does not mean the token will lose value. Burn mechanisms (like Ethereum's EIP-1559) can offset emissions, and fixed supply does not guarantee price appreciation."
+          - id: a
+            label: "Fixed-supply tokens are incompatible with staking mechanics, while infinite-supply tokens support staking natively"
+            correct: false
+            feedback: "Staking capability is a function of the protocol's design, not whether the supply is capped or uncapped."
+          - id: d
+            label: "There is no meaningful difference between fixed and infinite supply; both models produce the same outcomes for holders"
+            correct: false
+            feedback: "The supply model fundamentally affects incentive structures, validator economics, and long-term scarcity dynamics."
+        explanation: "Fixed-supply tokens like Bitcoin have a hard cap (21 million BTC) and must eventually rely on transaction fees alone to incentivize miners and validators. Infinite-supply tokens like ETH and SOL emit new tokens over time to continuously reward validators and maintain network security, though emission rates typically decrease over time. Some infinite-supply tokens also include burn mechanisms that can make them deflationary in practice."
+      - id: q3
+        prompt: "Which of the following best describes the trade-offs between common token distribution methods?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "Airdrops are the best distribution method because they decentralize token holdings with no downsides"
+            correct: false
+            feedback: "Airdrops build goodwill and decentralization but can attract mercenaries who sell immediately, creating sell pressure."
+          - id: b
+            label: "Team allocations should be avoided because they frequently signal that a project was designed to extract value from buyers"
+            correct: false
+            feedback: "Team allocations are standard and can attract talent, but they must be transparent and typically include vesting schedules to build trust."
+          - id: c
+            label: "Each method has trade-offs: airdrops risk dumps, mining may be unsustainable, and team allocations need vesting"
+            correct: true
+            feedback: "Correct. Each distribution method has clear trade-offs, and the best tokenomic designs balance multiple approaches."
+          - id: d
+            label: "Private sales to investors are the most reliable distribution method because they lock in committed long-term holders"
+            correct: false
+            feedback: "Private sales provide early funding but investors typically have vesting cliffs followed by unlocks, which can create concentrated sell pressure."
+        explanation: "Token distribution involves balancing multiple methods, each with trade-offs. Airdrops build community goodwill and decentralization but can attract mercenary participants who dump tokens. Liquidity mining can rapidly build total value locked but may be unsustainable if rewards outpace real demand. Team allocations help attract and retain talent but must be transparent and vested to maintain community trust. The strongest tokenomic designs combine several approaches."
+      - id: q4
+        prompt: "Why is understanding a token's underlying code important when evaluating its tokenomics?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "Following a known standard makes code review unnecessary, since those implementations behave identically"
+            correct: false
+            feedback: "Standards define interfaces, not implementations. Two tokens following the same standard can behave very differently, and custom functions can override defaults."
+          - id: d
+            label: "Understanding token code is a concern for developers building them, not for regular users evaluating investments"
+            correct: false
+            feedback: "Any user evaluating a token's trustworthiness benefits from understanding what the code allows, even if they rely on auditors to read it."
+          - id: c
+            label: "The code defines what the token can and what it cannot do, including hidden functions like backdoors or uncapped minting"
+            correct: true
+            feedback: "Correct. The deployed code is the actual source of truth for a token's behavior, regardless of what the documentation or marketing claims."
+          - id: a
+            label: "The code affects the token's visual appearance in wallets and trading interfaces, not its economic behavior or supply mechanics"
+            correct: false
+            feedback: "Code defines every aspect of a token's economic behavior: supply, transferability, burnability, access control, and more."
+        explanation: "A token's code is the ultimate source of truth for its behavior. Tokenomics documents and whitepapers describe intentions, but the deployed contract defines reality. Some tokens include hidden functions such as backdoors, rug switches, uncapped minting, or honeypot logic that contradict their stated economics. Reviewing or having the code audited is essential for anyone evaluating a token's real risks."

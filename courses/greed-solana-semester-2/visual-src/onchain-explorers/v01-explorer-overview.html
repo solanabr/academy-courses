@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:400px;height:380px;bottom:-220px;right:-160px;border-radius:52% 48% 46% 54% / 48% 52% 48% 52%;background:var(--stbr-emerald);opacity:0.42;"></div>
+  <div style="position:absolute;width:340px;height:320px;left:-180px;top:-200px;border-radius:48% 52% 54% 46% / 54% 46% 54% 46%;background:var(--stbr-green);opacity:0.38;"></div>
+</div>
+<div class="viz">
+<style>
+  .explorers { display: flex; gap: 28px; margin-top: 24px; }
+  .explorer { flex: 1; background: var(--surface-card); border-radius: var(--radius-xl);
+              padding: 32px 28px; border: var(--border-hair) solid var(--border-subtle); }
+  .ex-name { font-family: var(--font-display); font-stretch: var(--display-stretch);
+             font-weight: var(--weight-extrabold); font-size: var(--text-2xl);
+             color: var(--text-primary); margin: 0 0 4px; }
+  .ex-url { font-family: var(--font-mono); font-size: var(--text-xs);
+            color: var(--stbr-emerald); margin: 0 0 14px; }
+  .ex-desc { font-family: var(--font-body); font-size: var(--text-sm);
+             color: var(--text-secondary); margin: 0 0 16px; line-height: 1.5; }
+  .ex-features { display: flex; flex-direction: column; gap: 8px; }
+  .ex-feat { display: flex; align-items: center; gap: 10px;
+             font-family: var(--font-body); font-size: var(--text-sm);
+             color: var(--text-primary); }
+  .ex-check { width: 24px; height: 24px; border-radius: 50%;
+              display: flex; align-items: center; justify-content: center;
+              font-size: 12px; flex-shrink: 0; }
+  .ex-check-on { background: var(--stbr-emerald); color: var(--stbr-cream); }
+</style>
+  <div class="stbr-eyebrow">ONCHAIN EXPLORERS</div>
+  <h2 class="viz-title">Solana Explorer Ecosystem</h2>
+  <div class="explorers">
+    <div class="explorer">
+      <p class="ex-name">Solscan</p>
+      <p class="ex-url">solscan.io</p>
+      <p class="ex-desc">The most popular Solana explorer. Detailed transactions, token analytics, and DeFi tracking.</p>
+      <div class="ex-features">
+        <div class="ex-feat"><span class="ex-check ex-check-on">&#10003;</span> Transaction breakdown</div>
+        <div class="ex-feat"><span class="ex-check ex-check-on">&#10003;</span> Token analytics</div>
+        <div class="ex-feat"><span class="ex-check ex-check-on">&#10003;</span> DeFi activity</div>
+        <div class="ex-feat"><span class="ex-check ex-check-on">&#10003;</span> NFT collections</div>
+      </div>
+    </div>
+    <div class="explorer">
+      <p class="ex-name">Orb</p>
+      <p class="ex-url">orbmarkets.io</p>
+      <p class="ex-desc">Built by Helius. Labels programs and explains transactions in plain language.</p>
+      <div class="ex-features">
+        <div class="ex-feat"><span class="ex-check ex-check-on">&#10003;</span> Plain-language summaries</div>
+        <div class="ex-feat"><span class="ex-check ex-check-on">&#10003;</span> Program and account labels</div>
+        <div class="ex-feat"><span class="ex-check ex-check-on">&#10003;</span> Token pages</div>
+        <div class="ex-feat"><span class="ex-check ex-check-on">&#10003;</span> Validator pages</div>
+      </div>
+    </div>
+    <div class="explorer">
+      <p class="ex-name">Solana Explorer</p>
+      <p class="ex-url">explorer.solana.com</p>
+      <p class="ex-desc">The official explorer, run by the Solana Foundation. Best for epochs, blocks, and network data.</p>
+      <div class="ex-features">
+        <div class="ex-feat"><span class="ex-check ex-check-on">&#10003;</span> Stake accounts</div>
+        <div class="ex-feat"><span class="ex-check ex-check-on">&#10003;</span> Epoch info</div>
+        <div class="ex-feat"><span class="ex-check ex-check-on">&#10003;</span> Transaction inspector</div>
+        <div class="ex-feat"><span class="ex-check ex-check-on">&#10003;</span> Block details</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:500px;height:460px;bottom:-260px;left:-220px;border-radius:52% 48% 56% 44% / 48% 52% 48% 52%;background:var(--stbr-green);opacity:0.42;"></div>
+  <div style="position:absolute;width:380px;height:400px;right:-180px;top:-200px;border-radius:46% 54% 50% 50% / 54% 46% 52% 48%;background:var(--stbr-emerald);opacity:0.38;"></div>
+</div>
+<div class="viz">
+<style>
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 20px; }
+  .card { background: var(--surface-card); border-radius: var(--radius-xl);
+          padding: 28px 24px; border: var(--border-hair) solid var(--border-subtle); }
+  .card-icon { width: 48px; height: 48px; border-radius: var(--radius-md);
+               display: flex; align-items: center; justify-content: center;
+               font-family: var(--font-display); font-stretch: var(--display-stretch);
+               font-weight: var(--weight-black); font-size: 18px; margin-bottom: 12px; }
+  .ci-stable { background: var(--stbr-yellow); color: var(--stbr-dark); }
+  .ci-dex { background: var(--stbr-emerald); color: var(--stbr-cream); }
+  .ci-lend { background: var(--stbr-green); color: var(--stbr-cream); }
+  .ci-yield { background: var(--stbr-emerald-700); color: var(--stbr-cream); }
+  .ci-lst { background: var(--stbr-dark); color: var(--stbr-cream); }
+  .ci-deriv { background: var(--stbr-cream-300); color: var(--stbr-dark); }
+  .card-title { font-family: var(--font-display); font-stretch: var(--display-stretch);
+                font-weight: var(--weight-bold); font-size: var(--text-md);
+                color: var(--text-primary); margin: 0 0 6px; }
+  .card-desc { font-family: var(--font-body); font-size: var(--text-xs);
+               color: var(--text-secondary); margin: 0; line-height: var(--leading-normal); }
+  .card-ex { font-family: var(--font-body); font-size: var(--text-2xs);
+             color: var(--text-muted); margin: 8px 0 0; font-style: italic; }
+</style>
+  <div class="stbr-eyebrow">DEFI FOUNDATIONS</div>
+  <h2 class="viz-title">DeFi Protocol Types</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="card-icon ci-stable">$</div>
+      <p class="card-title">Stablecoins</p>
+      <p class="card-desc">Tokens pegged to fiat currencies, providing price stability for trading and lending.</p>
+      <p class="card-ex">USDC, DAI, USDT</p>
+    </div>
+    <div class="card">
+      <div class="card-icon ci-dex">X</div>
+      <p class="card-title">DEXs</p>
+      <p class="card-desc">Decentralized exchanges for trading tokens without centralized intermediaries.</p>
+      <p class="card-ex">Jupiter, Raydium, Orca</p>
+    </div>
+    <div class="card">
+      <div class="card-icon ci-lend">L</div>
+      <p class="card-title">Lending</p>
+      <p class="card-desc">Deposit assets to earn interest or borrow against collateral.</p>
+      <p class="card-ex">Kamino, Save</p>
+    </div>
+    <div class="card">
+      <div class="card-icon ci-yield">Y</div>
+      <p class="card-title">Yield Aggregation</p>
+      <p class="card-desc">Platforms that optimize returns across multiple DeFi protocols.</p>
+      <p class="card-ex">Lulo, Kamino Vaults</p>
+    </div>
+    <div class="card">
+      <div class="card-icon ci-lst">S</div>
+      <p class="card-title">Liquid Staking</p>
+      <p class="card-desc">Tradeable tokens representing staked SOL, usable across DeFi.</p>
+      <p class="card-ex">Marinade, Jito, BlazeStake</p>
+    </div>
+    <div class="card">
+      <div class="card-icon ci-deriv">D</div>
+      <p class="card-title">Derivatives</p>
+      <p class="card-desc">Futures, options, and prediction markets for advanced trading strategies.</p>
+      <p class="card-ex">Jupiter Perps, Polymarket</p>
+    </div>
+  </div>
+</div>
+</body></html>

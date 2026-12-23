@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "slots": {
+    "lesson-gs2-wallet-hygiene": 0,
+    "lesson-gs2-digital-assets": 1,
+    "lesson-gs2-governance-daos": 2,
+    "lesson-gs2-defi-liquidity": 3,
+    "lesson-gs2-perpetual-futures": 4,
+    "lesson-gs2-onchain-explorers": 5,
+    "lesson-gs2-stablecoins": 6,
+    "lesson-gs2-cross-chain-bridging": 7
+  },
+  "retired": [],
+  "next": 8
+}

@@ -1,0 +1,97 @@
+id: lesson-gs1-governance
+slug: governance
+title: "Governance and DAOs"
+skills:
+  - solana-fundamentals
+  - transactions
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What is a Decentralized Autonomous Organization (DAO)?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "A Telegram group or Discord server where community members can typically discuss project ideas in an informal setting"
+            correct: false
+            feedback: "Chat groups are not DAOs. A DAO requires on-chain governance structures, smart contracts, and verifiable voting mechanisms."
+          - id: d
+            label: "A type of blockchain node that validates transactions based on predefined rules without any human oversight"
+            correct: false
+            feedback: "Nodes and DAOs serve different purposes. DAOs are organizational structures, not network infrastructure."
+          - id: a
+            label: "A traditional company that accepts cryptocurrency payments from customers alongside regular fiat transactions"
+            correct: false
+            feedback: "Accepting crypto does not make an organization decentralized or autonomous. A DAO is governed by smart contracts and community votes."
+          - id: b
+            label: "An on-chain entity governed by smart contracts where every member can make decisions through transparent, verifiable voting"
+            correct: true
+            feedback: "Correct. DAOs replace traditional bylaws with smart contracts and let members participate in decision-making through on-chain votes."
+        explanation: "A DAO is a blockchain-native organization governed by smart contracts. Its rules are transparent and immutable, and decisions are made through on-chain voting by members who hold governance tokens or NFTs."
+      - id: q2
+        prompt: "What is the primary governance framework used to create and manage DAOs on Solana?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "The Metaplex Token Standard, which assigns voting power to NFT holders based on the rarity tier of each asset"
+            correct: false
+            feedback: "Metaplex focuses on digital asset standards, not governance. While NFTs can be used for voting, the governance program itself is SPL-Governance."
+          - id: a
+            label: "The SPL-Governance program, which provides on-chain voting and treasury management through the Realms interface"
+            correct: true
+            feedback: "Correct. SPL-Governance provides the smart contract framework, and Realms offers a user-friendly interface for creating and managing DAOs."
+          - id: d
+            label: "The Solana Validator Client, which includes built-in governance features that let validators propose protocol changes"
+            correct: false
+            feedback: "The validator client handles network consensus, not DAO governance. These are separate systems with different purposes."
+          - id: c
+            label: "Snapshot, an off-chain voting tool built for Ethereum DAOs that some Solana projects have adapted with integrations"
+            correct: false
+            feedback: "Snapshot is popular in the Ethereum ecosystem but is not Solana's primary governance framework."
+        explanation: "Solana's governance ecosystem centers on the SPL-Governance program developed by Solana Labs. The Realms interface provides tools for creating DAOs, managing proposals, casting votes, and handling treasury operations."
+      - id: q3
+        prompt: "Why is on-chain governance considered more trustworthy than traditional voting systems?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "Because participation is restricted to verified domain experts, which ensures higher quality outcomes for every governance decision"
+            correct: false
+            feedback: "DAOs typically allow any qualifying token holder to vote. The strength is in transparency, not in restricting participation."
+          - id: b
+            label: "Because every vote is recorded immutably on-chain, making it infeasible to fake, alter, or tamper with the results after they are cast"
+            correct: true
+            feedback: "Correct. On-chain governance is fully transparent and trustless. Every vote is verifiable, and results cannot be altered after the fact."
+          - id: d
+            label: "Because a central authority reviews each proposal before it reaches voters, filtering out low-quality submissions"
+            correct: false
+            feedback: "Central review contradicts the principle of decentralized governance. The point is to remove reliance on trusted intermediaries."
+          - id: a
+            label: "Because blockchain transaction throughput is faster than counting paper ballots by hand in a traditional election"
+            correct: false
+            feedback: "Speed is a benefit, but the core advantage of on-chain governance is verifiability and tamper resistance, not raw speed."
+        explanation: "On-chain governance records every decision immutably on the blockchain. Votes cannot be stolen, faked, or suppressed by a centralized entity, making the process fully transparent and trustless."
+      - id: q4
+        prompt: "What must you do before you can vote on a proposal in a Solana DAO through Realms?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "Run a validator node and delegate at least 1000 SOL to the DAO's preferred validator before the proposal vote opens"
+            correct: false
+            feedback: "Validator operation is unrelated to DAO participation. Governance voting requires holding governance tokens, not running infrastructure."
+          - id: c
+            label: "Submit a written application to the DAO council explaining your background and your motivation to participate"
+            correct: false
+            feedback: "DAOs are permissionless by nature. If you hold the right tokens, you can participate without any application."
+          - id: a
+            label: "Pay a one-time membership fee in SOL to register your wallet address with the DAO's on-chain member registry"
+            correct: false
+            feedback: "DAOs on Realms do not charge membership fees. Participation is based on holding and depositing the governance token."
+          - id: b
+            label: "Deposit the DAO's governance tokens into Realms so the platform can assign you proportional voting power"
+            correct: true
+            feedback: "Correct. You must deposit your governance tokens (or qualify with NFTs) through Realms before you can cast a vote."
+        explanation: "To vote in a Solana DAO through Realms, you must own the governance token (or qualifying NFT) and deposit it into the Realms platform. Depositing gives you voting power proportional to your token holdings."

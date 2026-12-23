@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:460px;height:440px;bottom:-260px;left:-180px;border-radius:50% 50% 54% 46% / 46% 54% 46% 54%;background:var(--stbr-emerald);opacity:0.42;"></div>
+  <div style="position:absolute;width:380px;height:360px;right:-160px;top:-200px;border-radius:46% 54% 48% 52% / 52% 48% 52% 48%;background:var(--stbr-green);opacity:0.38;"></div>
+</div>
+<div class="viz">
+<style>
+  .pillars { display: flex; gap: 32px; margin-top: 24px; }
+  .pillar { flex: 1; background: var(--surface-card); border-radius: var(--radius-xl);
+            padding: 36px 28px; border: var(--border-hair) solid var(--border-subtle);
+            text-align: center; }
+  .pillar-icon { width: 72px; height: 72px; border-radius: 50%; margin: 0 auto 18px;
+                 display: flex; align-items: center; justify-content: center;
+                 font-family: var(--font-display); font-stretch: var(--display-stretch);
+                 font-weight: var(--weight-black); font-size: 28px; }
+  .p1 .pillar-icon { background: var(--stbr-emerald); color: var(--stbr-cream); }
+  .p2 .pillar-icon { background: var(--stbr-yellow); color: var(--stbr-dark); }
+  .p3 .pillar-icon { background: var(--stbr-dark); color: var(--stbr-cream); }
+  .pillar-title { font-family: var(--font-display); font-stretch: var(--display-stretch);
+                  font-weight: var(--weight-extrabold); font-size: var(--text-xl);
+                  color: var(--text-primary); margin: 0 0 8px; }
+  .pillar-desc { font-family: var(--font-body); font-size: var(--text-sm);
+                 color: var(--text-secondary); margin: 0 0 14px; line-height: 1.5; }
+  .pillar-tools { font-family: var(--font-body); font-size: var(--text-xs);
+                  color: var(--text-muted); margin: 0; }
+  .loop-label { text-align: center; margin-top: 24px; padding: 12px 28px;
+                background: var(--stbr-dark); border-radius: var(--radius-pill);
+                display: inline-block; }
+  .loop-text { font-family: var(--font-display); font-stretch: var(--display-stretch);
+               font-weight: var(--weight-bold); font-size: var(--text-sm);
+               color: var(--stbr-cream); letter-spacing: 0.08em; }
+  .center-wrap { text-align: center; }
+</style>
+  <div class="stbr-eyebrow">GOVERNANCE &amp; DAOs</div>
+  <h2 class="viz-title">Three Cornerstones of DAO Governance</h2>
+  <div class="pillars">
+    <div class="pillar p1">
+      <div class="pillar-icon">&#9825;</div>
+      <p class="pillar-title">Measuring Sentiment</p>
+      <p class="pillar-desc">Sensing the community's mood through polls, votes, and discussion.</p>
+      <p class="pillar-tools">Realms &middot; Snapshot &middot; Discord</p>
+    </div>
+    <div class="pillar p2">
+      <div class="pillar-icon">&#9733;</div>
+      <p class="pillar-title">Treasury Management</p>
+      <p class="pillar-desc">Deploying funds for grants, compensation, investments, and growth.</p>
+      <p class="pillar-tools">Squads &middot; Realms Treasury &middot; Multi-sig</p>
+    </div>
+    <div class="pillar p3">
+      <div class="pillar-icon">&#9999;</div>
+      <p class="pillar-title">Stakeholder Engagement</p>
+      <p class="pillar-desc">Cultivating participation, onboarding contributors, and amplifying voices.</p>
+      <p class="pillar-tools">VSR &middot; NFT Gating</p>
+    </div>
+  </div>
+  <div class="center-wrap">
+    <div class="loop-label">
+      <span class="loop-text">SENTIMENT &rarr; TREASURY &rarr; ENGAGEMENT &rarr; REPEAT</span>
+    </div>
+  </div>
+</div>
+</body></html>

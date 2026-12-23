@@ -1,0 +1,34 @@
+id: course-greed-intro-tokens
+slug: greed-intro-tokens
+sourceLocale: en
+title: "GREED Academy: Introduction to Tokens"
+description: "A comprehensive beginner course covering what tokens are, how they are created, token standards across Ethereum and Solana, tokenomics design, security considerations, supply mechanics, and a hands-on walkthrough of minting your first SPL token on Solana."
+difficulty: beginner
+duration: 7
+xpPerLesson: 20
+xpReward: 150
+creatorRewardXp: 30
+trackId: 0
+trackLevel: 0
+creator: 3WECquwCtcKVRYNWBPFWE28ag3b1CDKchLZPXxifAJzQ
+thumbnail: assets/banner.webp
+modules:
+  - key: token-foundations
+    title: "Token Foundations"
+    description: "What tokens are, how they are created, and the standards that define them."
+    lessons:
+      - lesson-git-what-is-a-token
+      - lesson-git-how-tokens-created
+      - lesson-git-token-standards
+  - key: token-economics
+    title: "Token Economics and Security"
+    description: "Tokenomics design, security pitfalls, and supply mechanics."
+    lessons:
+      - lesson-git-tokenomics
+      - lesson-git-token-security
+      - lesson-git-supply-design
+  - key: hands-on
+    title: "Hands-On Practice"
+    description: "Mint your first token on Solana using the CLI."
+    lessons:
+      - lesson-git-mint-first-token

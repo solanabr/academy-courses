@@ -1,0 +1,97 @@
+id: lesson-gs2-governance-daos
+slug: governance-daos
+title: "Governance and DAOs"
+skills:
+  - solana-fundamentals
+  - transactions
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What are the three cornerstones of effective DAO governance as described by the Realms framework?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "Commissioning smart contract audits, maintaining insurance pools, and establishing legal wrappers for liability protection"
+            correct: false
+            feedback: "These are risk mitigation tools. While important, they are safeguards rather than the foundational pillars of governance design."
+          - id: a
+            label: "Tracking total token supply, monitoring market capitalization trends, and analyzing daily trading volume on exchanges"
+            correct: false
+            feedback: "These are market metrics, not governance pillars. Effective governance focuses on decision-making processes and organizational health."
+          - id: d
+            label: "Managing code deployments to mainnet, selecting validators for the network, and tuning transaction finality parameters"
+            correct: false
+            feedback: "These relate to network operations and infrastructure, not to the governance framework that guides DAO decision-making."
+          - id: c
+            label: "Measuring community sentiment, managing the treasury, and driving stakeholder engagement"
+            correct: true
+            feedback: "Correct. These three pillars create a feedback loop: sentiment guides priorities, the treasury funds action, and engagement sustains momentum."
+        explanation: "The Realms framework identifies three cornerstones: Measuring Sentiment (reading the community's mood through polls and votes), Treasury Management (deploying funds for grants, compensation, and investments), and Stakeholder Engagement (cultivating participation and onboarding contributors)."
+      - id: q2
+        prompt: "How does quadratic voting differ from standard token-weighted voting?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "It gives each wallet address exactly one vote regardless of how many governance tokens the holder owns"
+            correct: false
+            feedback: "That describes one-person-one-vote, not quadratic voting. Quadratic voting still allows more votes with more tokens, but at increasing cost."
+          - id: b
+            label: "It makes every additional vote cost more tokens, so large holders get diminishing returns and smaller holders gain amplified influence"
+            correct: true
+            feedback: "Correct. The cost of votes increases quadratically, so a whale spending the same amount of tokens gets diminishing influence compared to many small holders."
+          - id: d
+            label: "It requires every token holder to cast a vote on each proposal or face automatic slashing penalties from the protocol"
+            correct: false
+            feedback: "Quadratic voting does not mandate participation or impose penalties. It changes how voting power scales with token holdings."
+          - id: c
+            label: "It restricts governance participation to treasury spending proposals and does not cover protocol upgrade or parameter votes"
+            correct: false
+            feedback: "Quadratic voting is a general voting mechanism that can apply to any proposal type, not just treasury decisions."
+        explanation: "In standard token-weighted voting, power is proportional to tokens held: 1000 tokens means 1000 votes. Quadratic voting makes each additional vote cost more (the cost of N votes is N²), so concentrating power becomes expensive. This amplifies the voice of many small holders relative to a few whales."
+      - id: q3
+        prompt: "What is futarchy as a governance model?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "A governance model where the founding team retains exclusive proposal rights for the first two years"
+            correct: false
+            feedback: "That describes a form of progressive decentralization or centralized governance, not futarchy."
+          - id: a
+            label: "A governance model where prediction markets tied to measurable outcomes determine which proposals get executed"
+            correct: true
+            feedback: "Correct. In futarchy, members bet on outcomes linked to metrics like TVL or revenue. The proposal with the most market confidence gets executed."
+          - id: d
+            label: "A reputation-weighted governance model where contributors with longer participation histories receive more voting power"
+            correct: false
+            feedback: "Reputation-weighted voting is a distinct model. Futarchy relies on prediction markets rather than reputation scores."
+          - id: c
+            label: "A voting system that requires participants to permanently lock tokens in a staking contract to earn governance rights"
+            correct: false
+            feedback: "Token locking for governance rights (like veTokens) is a separate mechanism. Futarchy is specifically about using prediction markets to make decisions."
+        explanation: "Futarchy uses prediction markets to make governance decisions. Members bet on outcomes tied to measurable metrics; the proposal with the strongest market confidence is executed. On Solana, MetaDAO is pioneering this approach. It shifts power from opinion-based voting to incentive-driven forecasting."
+      - id: q4
+        prompt: "Why do many DAOs adopt progressive decentralization rather than launching fully decentralized?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "Because governance token holders must first complete a structured training program before the protocol grants them voting rights"
+            correct: false
+            feedback: "While education is valuable, progressive decentralization is about organizational structure, not individual training requirements."
+          - id: a
+            label: "Because launching a fully decentralized DAO from day one is prohibited by the consensus rules of most blockchain protocols"
+            correct: false
+            feedback: "There is no protocol-level prohibition. The choice is strategic, not technical."
+          - id: b
+            label: "Because a core team can iterate faster during early development and then shift power to the community"
+            correct: true
+            feedback: "Correct. Progressive decentralization balances speed in early development with community ownership over time."
+          - id: c
+            label: "Because on-chain prediction markets used for governance decisions require a minimum membership threshold before they can operate"
+            correct: false
+            feedback: "Prediction markets are one governance model, not a requirement. Progressive decentralization is about organizational maturity, not market mechanics."
+        explanation: "Progressive decentralization lets a DAO start with a focused core team that can iterate quickly, then gradually hand control to the community as the protocol matures and governance structures are battle-tested. It is a tradeoff between speed and decentralization that works when incentives and trust are aligned."

@@ -1,0 +1,97 @@
+id: lesson-gs2-wallet-hygiene
+slug: wallet-hygiene
+title: "Wallets and Wallet Hygiene"
+skills:
+  - keypairs-wallets
+  - program-security
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What is the main architectural advantage of Hierarchical Deterministic (HD) wallets over early non-deterministic wallets?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "They remove the need for seed phrases entirely by replacing cryptographic key backup with biometric device authentication"
+            correct: false
+            feedback: "HD wallets still use seed phrases (BIP-39) as the master backup. Biometrics may protect the device, not the seed itself."
+          - id: a
+            label: "They centralize private key storage on a remote server so users can recover accounts without local backups"
+            correct: false
+            feedback: "HD wallets are non-custodial. They derive all keys locally from a single master seed, never relying on a centralized server."
+          - id: b
+            label: "They derive a complete tree of key pairs from one master seed, making backup and recovery straightforward"
+            correct: true
+            feedback: "Correct. HD wallets (BIP-32) derive an entire tree of key pairs from one seed, making backup and recovery straightforward."
+          - id: d
+            label: "They split signing authority across several independent hardware devices to authorize each transaction"
+            correct: false
+            feedback: "That describes a multi-sig setup, not the core HD wallet architecture. An HD wallet can sign transactions with a single device."
+        explanation: "Hierarchical Deterministic wallets derive all key pairs from a single master seed using a tree structure (BIP-32). This replaced non-deterministic wallets where each key was random and independent, making backup and management far simpler."
+      - id: q2
+        prompt: "Why should you use a burner wallet when interacting with an unfamiliar dApp?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "It isolates your funds so a malicious contract can access the burner balance and nothing else"
+            correct: true
+            feedback: "Correct. A burner wallet limits your exposure to exactly the funds you transferred into it for that specific interaction."
+          - id: d
+            label: "Burner wallets detect unverified contracts and revert harmful transactions before confirmation"
+            correct: false
+            feedback: "No wallet type reverts transactions on its own. Once a transaction is signed and confirmed on-chain, it is final."
+          - id: a
+            label: "Burner wallets bypass the standard signature verification step, reducing confirmation time for each transaction"
+            correct: false
+            feedback: "Burner wallets follow the same transaction signing process as any other wallet. Speed is not the reason to use them."
+          - id: c
+            label: "Burner wallets are resistant to phishing and prevent users from approving harmful transfers"
+            correct: false
+            feedback: "If you sign a malicious transaction from any wallet, including a burner, you authorize whatever it executes. Burners limit the blast radius, not the risk of signing."
+        explanation: "A burner wallet is a temporary, single-purpose wallet funded with only the assets needed for a specific interaction. If the dApp or contract turns out to be malicious, your exposure is limited to the small amount in the burner rather than your entire portfolio."
+      - id: q3
+        prompt: "What happens to the SOL locked as rent when you close an empty token account on Solana?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "The SOL stays locked in the account until the next network epoch rolls over and a validator releases it"
+            correct: false
+            feedback: "Closing an account returns the rent immediately in the same transaction. There is no epoch-based delay."
+          - id: a
+            label: "The SOL is permanently burned by the runtime and removed from Solana's circulating token supply"
+            correct: false
+            feedback: "Closing a token account does not burn SOL. The rent-exempt reserve is returned to the account owner."
+          - id: b
+            label: "The SOL is forwarded to the Solana Foundation treasury as a network maintenance contribution"
+            correct: false
+            feedback: "Rent reclamation returns funds to the wallet owner, not to any foundation or protocol treasury."
+          - id: d
+            label: "The SOL is always returned to the wallet owner who held the token account as a rent refund"
+            correct: true
+            feedback: "Correct. When you close an empty token account, the rent-exempt SOL is reclaimed and sent back to the account owner."
+        explanation: "Every token account on Solana reserves a small amount of SOL for rent exemption. When you close an empty token account, that SOL is returned to the account owner. Closing unused accounts is good wallet hygiene because it reclaims locked funds."
+      - id: q4
+        prompt: "In a 2-of-3 multi-signature wallet, what happens if one of the three signing keys is compromised?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "The attacker cannot move funds alone because two valid signatures are required for every transaction"
+            correct: true
+            feedback: "Correct. A 2-of-3 multi-sig requires at least two approvals. One compromised key is not enough to authorize a transaction."
+          - id: a
+            label: "The compromised key alone can drain the wallet since it has full signing authority"
+            correct: false
+            feedback: "A single key in a 2-of-3 setup cannot authorize any transaction. Two signatures are required in all cases."
+          - id: c
+            label: "The wallet is frozen and stays locked until all three signers confirm a recovery"
+            correct: false
+            feedback: "The wallet is not frozen. The remaining two uncompromised signers can still authorize transactions normally."
+          - id: b
+            label: "The multi-sig program detects the breach and rotates all three keys to new addresses to prevent unauthorized access"
+            correct: false
+            feedback: "Multi-sig wallets do not auto-rotate keys. The remaining key holders must take manual action to secure the wallet."
+        explanation: "A 2-of-3 multi-signature wallet requires two out of three key holders to approve any transaction. If one key is compromised, the attacker cannot act alone. The remaining two key holders can still operate the wallet and should rotate the compromised key."

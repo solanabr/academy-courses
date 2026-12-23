@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:420px;height:400px;bottom:-240px;right:-180px;border-radius:50% 50% 54% 46% / 46% 54% 46% 54%;background:var(--stbr-emerald);opacity:0.42;"></div>
+  <div style="position:absolute;width:360px;height:340px;left:-180px;top:-200px;border-radius:48% 52% 46% 54% / 54% 46% 54% 46%;background:var(--stbr-green);opacity:0.38;"></div>
+</div>
+<div class="viz">
+<style>
+  .sc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 24px; }
+  .sc-card { background: var(--surface-card); border-radius: var(--radius-xl);
+             padding: 28px 24px; border: var(--border-hair) solid var(--border-subtle);
+             display: flex; gap: 18px; }
+  .sc-icon { width: 52px; height: 52px; border-radius: var(--radius-lg);
+             display: flex; align-items: center; justify-content: center;
+             font-family: var(--font-display); font-stretch: var(--display-stretch);
+             font-weight: var(--weight-black); font-size: 18px; flex-shrink: 0; }
+  .sc1 .sc-icon { background: var(--stbr-emerald); color: var(--stbr-cream); }
+  .sc2 .sc-icon { background: var(--stbr-yellow); color: var(--stbr-dark); }
+  .sc3 .sc-icon { background: var(--stbr-dark); color: var(--stbr-cream); }
+  .sc4 .sc-icon { background: var(--status-danger); color: white; }
+  .sc-content { flex: 1; }
+  .sc-title { font-family: var(--font-display); font-stretch: var(--display-stretch);
+              font-weight: var(--weight-bold); font-size: var(--text-lg);
+              color: var(--text-primary); margin: 0 0 4px; }
+  .sc-share { font-family: var(--font-body); font-size: var(--text-xs);
+              color: var(--stbr-emerald); margin: 0 0 8px; font-weight: var(--weight-medium); }
+  .sc-desc { font-family: var(--font-body); font-size: var(--text-sm);
+             color: var(--text-secondary); margin: 0 0 10px; line-height: 1.4; }
+  .sc-examples { font-family: var(--font-body); font-size: var(--text-xs);
+                 color: var(--text-muted); margin: 0; }
+</style>
+  <div class="stbr-eyebrow">STABLECOINS</div>
+  <h2 class="viz-title">Types of Stablecoins</h2>
+  <div class="sc-grid">
+    <div class="sc-card sc1">
+      <div class="sc-icon">$</div>
+      <div class="sc-content">
+        <p class="sc-title">Fiat-Collateralized</p>
+        <p class="sc-share">Over 90% of the market (Dec 2026)</p>
+        <p class="sc-desc">Backed 1:1 by fiat currency reserves. Highest stability, lowest decentralization.</p>
+        <p class="sc-examples">USDC &middot; USDT &middot; PYUSD &middot; FDUSD</p>
+      </div>
+    </div>
+    <div class="sc-card sc2">
+      <div class="sc-icon">&#9830;</div>
+      <div class="sc-content">
+        <p class="sc-title">Crypto-Collateralized</p>
+        <p class="sc-share">Under 10% of the market (Dec 2026)</p>
+        <p class="sc-desc">Backed by crypto in smart contracts at 150%+ ratios. More decentralized, less capital efficient.</p>
+        <p class="sc-examples">USDS (Sky Protocol) &middot; sUSD</p>
+      </div>
+    </div>
+    <div class="sc-card sc3">
+      <div class="sc-icon">Au</div>
+      <div class="sc-content">
+        <p class="sc-title">Commodity-Backed</p>
+        <p class="sc-share">About $5 billion in gold tokens (Dec 2026)</p>
+        <p class="sc-desc">Backed by physical assets like gold in audited vaults. Bridges precious metals and crypto.</p>
+        <p class="sc-examples">PAXG &middot; XAUT</p>
+      </div>
+    </div>
+    <div class="sc-card sc4">
+      <div class="sc-icon">&#8710;</div>
+      <div class="sc-content">
+        <p class="sc-title">Algorithmic</p>
+        <p class="sc-share">UST collapsed in May 2022</p>
+        <p class="sc-desc">Uses algorithms for supply adjustment. Capital efficient but highest stability risk.</p>
+        <p class="sc-examples">UST (TerraUSD)</p>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:420px;height:400px;bottom:-240px;right:-180px;border-radius:50% 50% 46% 54% / 48% 52% 48% 52%;background:var(--stbr-emerald);opacity:0.42;"></div>
+  <div style="position:absolute;width:340px;height:360px;left:-160px;top:-200px;border-radius:54% 46% 50% 50% / 52% 48% 52% 48%;background:var(--stbr-green);opacity:0.38;"></div>
+</div>
+<div class="viz">
+<style>
+  .evo-row { display: flex; gap: 24px; margin-top: 24px; align-items: stretch; }
+  .evo-card { flex: 1; background: var(--surface-card); border-radius: var(--radius-xl);
+              padding: 28px 24px; border: var(--border-hair) solid var(--border-subtle);
+              display: flex; flex-direction: column; }
+  .evo-num { font-family: var(--font-display); font-stretch: var(--display-stretch);
+             font-weight: var(--weight-black); font-size: 40px; line-height: 1;
+             margin-bottom: 8px; }
+  .e1 .evo-num { color: var(--stbr-ink-500); }
+  .e2 .evo-num { color: var(--stbr-emerald); }
+  .e3 .evo-num { color: var(--stbr-yellow-700); }
+  .e4 .evo-num { color: var(--stbr-dark); }
+  .evo-title { font-family: var(--font-display); font-stretch: var(--display-stretch);
+               font-weight: var(--weight-extrabold); font-size: var(--text-lg);
+               color: var(--text-primary); margin: 0 0 4px; }
+  .evo-year { font-family: var(--font-body); font-size: var(--text-xs);
+              color: var(--text-muted); margin: 0 0 12px; }
+  .evo-desc { font-family: var(--font-body); font-size: var(--text-sm);
+              color: var(--text-secondary); margin: 0; line-height: 1.5; flex: 1; }
+  .evo-proto { font-family: var(--font-body); font-size: var(--text-xs);
+               color: var(--stbr-emerald); margin-top: 10px; font-weight: var(--weight-medium); }
+  .evo-arrow { display: flex; align-items: center; justify-content: center;
+               font-size: 28px; color: var(--stbr-emerald); font-weight: var(--weight-black);
+               flex-shrink: 0; }
+</style>
+  <div class="stbr-eyebrow">DeFi &amp; LIQUIDITY</div>
+  <h2 class="viz-title">The Evolution of On-Chain Trading</h2>
+  <div class="evo-row">
+    <div class="evo-card e1">
+      <div class="evo-num">01</div>
+      <p class="evo-title">Order Books</p>
+      <p class="evo-year">Traditional</p>
+      <p class="evo-desc">Matching buy/sell offers. Full control, but requires counterparties and active management.</p>
+      <p class="evo-proto">Serum &middot; OpenBook</p>
+    </div>
+    <div class="evo-arrow">&rarr;</div>
+    <div class="evo-card e2">
+      <div class="evo-num">02</div>
+      <p class="evo-title">AMMs</p>
+      <p class="evo-year">2017&ndash;2018 &mdash; Bancor / Uniswap</p>
+      <p class="evo-desc">Liquidity pools with pricing formulas. Permissionless, but capital spread across all prices.</p>
+      <p class="evo-proto">Raydium &middot; Orca</p>
+    </div>
+    <div class="evo-arrow">&rarr;</div>
+    <div class="evo-card e3">
+      <div class="evo-num">03</div>
+      <p class="evo-title">CLMMs</p>
+      <p class="evo-year">2021 &mdash; Uniswap V3</p>
+      <p class="evo-desc">Concentrated liquidity in defined ranges. Higher efficiency, but requires range management.</p>
+      <p class="evo-proto">Orca Whirlpools &middot; Raydium CLMM</p>
+    </div>
+    <div class="evo-arrow">&rarr;</div>
+    <div class="evo-card e4">
+      <div class="evo-num">04</div>
+      <p class="evo-title">DLMMs</p>
+      <p class="evo-year">2022 &mdash; Trader Joe, then Meteora</p>
+      <p class="evo-desc">Liquidity in price bins, with fees that rise with volatility. Still requires rebalancing.</p>
+      <p class="evo-proto">Meteora</p>
+    </div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,97 @@
+id: lesson-giw-wallet-security
+slug: wallet-security
+title: "Wallet Security in Practice"
+skills:
+  - keypairs-wallets
+  - program-security
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "A user receives a DM on Discord from someone claiming to be project support, asking them to visit a website and connect their wallet to claim a free airdrop. What is the most likely outcome if they follow through?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "The website installs malware that captures their computer password and stored login credentials."
+            correct: false
+            feedback: "While malware is a real threat, the most common phishing attack in crypto works by getting you to sign a malicious on-chain transaction, not by installing software."
+          - id: d
+            label: "Wallet connections are safe on their own, so funds stay secure provided the user guards their seed phrase."
+            correct: false
+            feedback: "Connecting a wallet and signing a transaction are different things. You can lose funds by signing a malicious approval even without sharing your seed phrase."
+          - id: a
+            label: "They receive the promised airdrop tokens without any issues and begin trading them on decentralized exchanges."
+            correct: false
+            feedback: "Legitimate airdrops are not distributed through unsolicited DMs. This is a textbook phishing attempt."
+          - id: b
+            label: "The site prompts them to sign a transaction that gives the attacker permission to drain their tokens."
+            correct: true
+            feedback: "Correct. Phishing sites disguise malicious approval requests as harmless actions like claiming airdrops. Once signed, the attacker can drain the approved tokens."
+        explanation: "Phishing is the most common attack vector in crypto. Attackers create fake websites that mimic real projects and trick users into signing transactions that grant unlimited token approvals. The signed transaction is final and irreversible. Legitimate projects never ask you to claim anything through Discord DMs."
+      - id: q2
+        prompt: "Three months ago, a user gave a DeFi protocol an unlimited approval to spend their USDC. They have not interacted with that protocol since. Today the protocol's smart contract is exploited by an attacker. What is the user's risk?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "The tokens originally deposited in the protocol are at risk, but the attacker has no way to reach the user's wallet balance."
+            correct: false
+            feedback: "An unlimited token approval grants access to the full balance in the user's wallet, not just what was deposited in the protocol."
+          - id: a
+            label: "No risk in this case, because token approvals expire after 30 days of inactivity on the protocol."
+            correct: false
+            feedback: "Token approvals do not expire by default. They remain active indefinitely until the user manually revokes them."
+          - id: b
+            label: "No risk, because the attacker can steal funds from users who are interacting with the protocol but not from inactive ones."
+            correct: false
+            feedback: "An active approval grants permission to move tokens regardless of whether the user is currently interacting with the protocol."
+          - id: c
+            label: "The attacker can drain every USDC token the user holds, because the approval is still active and grants permission to move their full balance."
+            correct: true
+            feedback: "Correct. Unless revoked, an approval remains active indefinitely. An exploited contract can use that standing permission to drain the approved tokens at any time."
+        explanation: "Token approvals stay active until manually revoked. If a protocol you approved gets compromised weeks or months later, the attacker can use that standing approval to drain every token you authorized. On EVM networks, Revoke.cash lets you audit and cancel old approvals. It does not cover Solana. Running a revoke check regularly is one of the simplest and most effective security habits."
+      - id: q3
+        prompt: "A user copies a wallet address from a message, pastes it into the send field, and verifies that the first four and last four characters match. The transaction confirms, but the funds arrive at a different wallet. What most likely happened?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "The wallet provider introduced an error during the transaction construction and broadcast process on the network."
+            correct: false
+            feedback: "Wallet software constructs transactions from exactly what the user pastes. The issue is that what was pasted was already compromised before it reached the wallet."
+          - id: d
+            label: "The recipient's wallet silently forwarded the incoming funds to a secondary address configured in its routing settings."
+            correct: false
+            feedback: "Standard wallet addresses do not auto-forward funds. The address in the signed transaction is where the funds land."
+          - id: a
+            label: "The blockchain network encountered a consensus-level bug that routed the confirmed transaction to the wrong address."
+            correct: false
+            feedback: "Blockchain networks execute transactions exactly as signed. If funds went to the wrong address, the signed transaction contained that address."
+          - id: b
+            label: "Clipboard malware replaced the address with an attacker's address sharing the same prefix and suffix"
+            correct: true
+            feedback: "Correct. Clipboard hijackers monitor for wallet-address-shaped strings and silently swap them with attacker-controlled addresses that match the first and last few characters."
+        explanation: "Clipboard hijacking is a stealthy attack where malware watches for wallet addresses on your clipboard and replaces them with attacker-controlled addresses that visually resemble the original. Checking only the first and last few characters is not sufficient. Always verify the full address character by character, or use address book features and QR codes to avoid clipboard exposure."
+      - id: q4
+        prompt: "Which combination of tools and habits provides the strongest everyday protection for an active crypto user?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "Store assets in a single hot wallet for convenience, and connect to well-known dApps that have a strong reputation."
+            correct: false
+            feedback: "Using a single wallet for everything means one compromise can drain all your holdings. Reputation alone does not protect against exploited or cloned sites."
+          - id: d
+            label: "Keep assets on a centralized exchange so a professional security team handles the protection of your holdings."
+            correct: false
+            feedback: "Custodial solutions trade self-custody for convenience. The collapse of FTX showed that exchange custody carries its own significant risks, and it locks you out of on-chain activity."
+          - id: c
+            label: "Use a transaction simulator for every signature, a burner wallet for exploring new dApps, and a hardware wallet for holdings."
+            correct: true
+            feedback: "Correct. This layered approach limits blast radius through wallet separation, catches malicious transactions through simulation, and protects long-term holdings through offline key storage."
+          - id: b
+            label: "Use a hardware wallet for all interactions including daily DeFi, so that your private keys stay offline at all times."
+            correct: false
+            feedback: "While hardware wallets are excellent for storage, using one for all daily interactions adds friction without addressing approval-drain risks or phishing."
+        explanation: "Effective wallet security is layered. Transaction simulators, such as the preview built into your wallet, help you catch malicious approvals before you sign them. Burner wallets limit damage from new or untested dApps. Hardware wallets keep long-term holdings offline. No single tool is a complete defense, but combining them dramatically reduces risk across all common attack vectors."

@@ -1,0 +1,36 @@
+id: course-greed-solana-semester-1
+slug: greed-solana-semester-1
+sourceLocale: en
+title: "GREED Academy: Solana Foundations (Semester 1)"
+description: "The first semester of the GREED Academy curriculum covering Solana fundamentals: staking and validators, on-chain governance, DeFi basics, hype and market psychology, wallet security, NFTs and communities, and practical DYOR skills for evaluating projects and collections."
+difficulty: beginner
+duration: 9
+xpPerLesson: 20
+xpReward: 200
+creatorRewardXp: 30
+trackId: 0
+trackLevel: 0
+creator: 3WECquwCtcKVRYNWBPFWE28ag3b1CDKchLZPXxifAJzQ
+thumbnail: assets/banner.webp
+modules:
+  - key: network-foundations
+    title: "Welcome and Network Foundations"
+    description: "An introduction to the GREED Academy, staking mechanics, and on-chain governance."
+    lessons:
+      - lesson-gs1-welcome-to-greed-academy
+      - lesson-gs1-staking-and-validators
+      - lesson-gs1-governance
+  - key: markets-and-assets
+    title: "Markets and Assets"
+    description: "DeFi fundamentals, hype and market psychology, and Solana wallet essentials."
+    lessons:
+      - lesson-gs1-defi-foundations
+      - lesson-gs1-hype-and-market-psychology
+      - lesson-gs1-wallets-and-keypairs
+  - key: ownership-and-research
+    title: "Digital Ownership and Research"
+    description: "NFTs and their communities, plus practical DYOR skills for evaluating tokens, projects, and collections."
+    lessons:
+      - lesson-gs1-nfts-and-communities
+      - lesson-gs1-dyor-fundamentals
+      - lesson-gs1-dyor-project-research

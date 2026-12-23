@@ -1,0 +1,97 @@
+id: lesson-git-supply-design
+slug: supply-design
+title: "Supply Design"
+skills:
+  - solana-fundamentals
+  - spl-tokens
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "Why do protocols like Solana and Ethereum choose an infinite (uncapped) token supply instead of a fixed cap like Bitcoin?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "Ongoing emissions reward validators and sustain long-term network security, which a fixed cap would eventually undermine"
+            correct: true
+            feedback: "Ongoing emissions fund the validators and stakers who secure the network. Without them, security would depend entirely on transaction fees, which may not be sufficient."
+          - id: a
+            label: "The fixed-cap design was a mistake, and changing the emission model now would require a protocol-breaking fork"
+            correct: false
+            feedback: "Infinite supply is a deliberate design decision, not a mistake. These protocols carefully chose their emission models to align with their security and sustainability goals."
+          - id: c
+            label: "Tokens with infinite supply lose value over time, making the network cheaper for developers to build on"
+            correct: false
+            feedback: "While inflation can affect token price, the purpose of an uncapped supply is to sustain validator incentives, not to make the network cheaper. Transaction fees are set independently of total supply."
+          - id: d
+            label: "Tokens with uncapped supply are reserved for internal protocol operations and do not trade on exchanges"
+            correct: false
+            feedback: "Tokens with uncapped supply like ETH and SOL are among the most traded assets on exchanges worldwide. Supply model does not restrict exchange listing."
+        explanation: "Protocols with uncapped supply use ongoing token emissions to pay validators and stakers who secure the network. Bitcoin's fixed 21 million cap means that once all coins are mined, security must be funded entirely by transaction fees. Ethereum and Solana chose a different path: controlled, decreasing emissions that sustain incentives while assuming that long-term demand for the token as gas and staking collateral will keep pace with supply growth."
+      - id: q2
+        prompt: "What is the purpose of token burn mechanics, and when do they fail?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "Burns increase a token's supply to reward holders, working like staking emissions in proof-of-stake"
+            correct: false
+            feedback: "Burns do the opposite of increasing supply. They permanently remove tokens, reducing total supply. Staking rewards are emissions, not burns."
+          - id: d
+            label: "Burns serve as promotional marketing tools and have no meaningful economic effect on established protocol tokens"
+            correct: false
+            feedback: "Major protocols use burn mechanics for real economic purposes. Ethereum's EIP-1559 burns a portion of every transaction fee, which has a material effect on ETH supply dynamics."
+          - id: a
+            label: "Burns permanently remove tokens to create scarcity, but fail when the token lacks real utility or demand"
+            correct: true
+            feedback: "Burns reduce supply, but supply reduction without genuine usage and demand just creates a shrinking pool of tokens nobody wants. Deflation works when utility persists."
+          - id: b
+            label: "Burns lock tokens in escrow for a set period and release them back into circulation at a later date to boost trading"
+            correct: false
+            feedback: "Burns permanently destroy tokens. What you are describing is more like a lockup or vesting mechanism, not a burn."
+        explanation: "Burn mechanics permanently remove tokens from circulation, creating deflationary pressure. When paired with growing demand, burns can support token value by tightening supply. However, deflation works when the underlying token has genuine utility. Projects that rely solely on burns without real usage end up with a shrinking supply of tokens that nobody has reason to hold, leading to declining activity and eventual abandonment."
+      - id: q3
+        prompt: "What is a token depreciation model, and how does it differ from a simple burn?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "Depreciation and burns are identical mechanisms with different names, used by different blockchain ecosystems"
+            correct: false
+            feedback: "They are distinct mechanisms. Burns permanently destroy specific tokens, while depreciation can involve gradual balance reduction, time-based decay, or usage-driven erosion that affects all holders continuously."
+          - id: c
+            label: "Depreciation models reduce token value or balances through rebasing, time-based decay, or usage-driven erosion"
+            correct: true
+            feedback: "Depreciation introduces ongoing, continuous change to token balances or effective value, while burns are one-time events that remove specific tokens. Depreciation models force a real-time view of ownership."
+          - id: a
+            label: "Depreciation occurs when a token loses its exchange listing, while burns happen as on-chain destruction events"
+            correct: false
+            feedback: "Token depreciation in this context refers to programmed value or balance reduction over time, not exchange delisting. Both depreciation and burns happen on-chain."
+          - id: d
+            label: "Depreciation means a token's metadata degrades over time, eventually making the token unreadable by wallet software"
+            correct: false
+            feedback: "Token metadata does not degrade. Depreciation refers to economic mechanics that reduce balances or value, not data corruption."
+        explanation: "Token depreciation models go beyond simple burns by introducing continuous, programmatic changes to token balances or value. Examples include elastic supply via rebasing (Ampleforth), where wallet balances algorithmically increase or decrease to target a price peg, time-based decay where tokens lose value the longer they are held, and usage-based erosion where interacting with a protocol consumes tokens that are not recirculated. Unlike burns, which are discrete events, depreciation creates an ongoing dynamic that shapes holder behavior in real time."
+      - id: q4
+        prompt: "A new protocol is designing its token supply model. Which approach best balances long-term sustainability?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "Mint a fixed number of tokens at launch with no supply mechanics and let the free market decide their value"
+            correct: false
+            feedback: "A static supply ignores the need to fund ongoing security, incentivize participation, and adapt to changing network conditions. Some level of supply mechanics is essential."
+          - id: a
+            label: "Maximize deflation by burning as many tokens as possible on each transaction to create scarcity and boost price"
+            correct: false
+            feedback: "Aggressive deflation without matching utility creates a death spiral. If the token shrinks faster than demand grows, liquidity dries up and the protocol becomes unusable."
+          - id: d
+            label: "Replicate Bitcoin's exact model by setting a 21-million hard cap with halving events, regardless of the protocol's needs"
+            correct: false
+            feedback: "Bitcoin's model works for Bitcoin because its security budget and usage patterns are unique. Blindly copying it ignores the specific needs of different protocol types, especially those requiring ongoing validator incentives or staking mechanics."
+          - id: c
+            label: "Align emissions with security, include burns tied to real usage, vest insiders, and ensure token utility"
+            correct: true
+            feedback: "This approach addresses the four pillars of sustainable supply design: security funding, demand-driven deflation, fair distribution, and genuine utility."
+        explanation: "The best supply designs balance multiple factors: emissions that sustain network security without excessive inflation, burn mechanics tied to real usage rather than artificial hype, transparent distribution with vesting schedules for insiders, and clear token utility that drives organic demand. No single model works for every protocol. The design must match the specific needs and incentive structures of the ecosystem it serves."
