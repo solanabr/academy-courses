@@ -16,19 +16,19 @@ blocks:
         multiSelect: false
         options:
           - id: a
-            label: "It stores the token's logo and description on-chain"
+            label: "It stores the token's logo, description, and other visual metadata directly on the Solana blockchain"
             correct: false
             feedback: "Metadata like name, symbol, and image are handled by the Token Metadata Program, not the Token Program itself."
           - id: d
-            label: "It converts the token into an NFT if the supply is set to one"
+            label: "It converts any token into an NFT when the supply is set to one unit during creation"
             correct: false
-            feedback: "While an NFT on Solana is technically a token with supply of one, the Token Program does not automatically classify tokens as NFTs. NFT behavior comes from metadata and standard conventions."
+            feedback: "While an NFT on Solana is technically a token with supply of one, the Token Program does not classify tokens as NFTs. NFT behavior comes from metadata and standard conventions."
           - id: b
-            label: "It governs the token's supply, transferability, and authority roles such as mint authority and freeze authority"
+            label: "It manages the token's supply, transfer rules, and authority roles like mint and freeze authority"
             correct: true
             feedback: "Correct. The Token Program is the core program that manages mint accounts, token accounts, supply, and authority permissions."
           - id: c
-            label: "It automatically lists the token on decentralized exchanges once minted"
+            label: "It lists the token on decentralized exchanges once the mint instruction is fully processed on-chain"
             correct: false
             feedback: "Listing on a DEX requires creating a liquidity pool, which is a separate step handled by exchange protocols like Raydium or Orca."
         explanation: "The Token Program is Solana's core program for fungible and non-fungible tokens. It manages the creation of mint accounts, defines supply limits, handles transfers between token accounts, and enforces authority roles like mint authority (who can create new tokens) and freeze authority (who can freeze accounts)."
@@ -37,19 +37,19 @@ blocks:
         multiSelect: false
         options:
           - id: d
-            label: "Tokens created via CLI are automatically more secure because they skip smart contracts"
+            label: "CLI-created tokens gain additional security by bypassing the complexity of deploying custom smart contracts"
             correct: false
             feedback: "CLI-created tokens still use the Token Program, which is itself a smart contract. Security depends on how authorities and parameters are configured, not on the creation method."
           - id: b
-            label: "No-code launchpads create tokens that cannot be traded on DEXes"
+            label: "No-code launchpads produce tokens that are incompatible with decentralized exchanges and trading pools"
             correct: false
-            feedback: "Launchpad tokens are standard SPL tokens and are fully tradeable. Many launchpads even set up initial liquidity automatically."
+            feedback: "Launchpad tokens are standard SPL tokens and are fully tradeable. Many launchpads even set up initial liquidity for the token."
           - id: c
-            label: "The CLI gives full control over every parameter, while launchpads abstract the technical details behind a form-based interface"
+            label: "The CLI exposes every parameter directly, while launchpads wrap them in a simplified interface"
             correct: true
             feedback: "Exactly. Both use the same Token Program underneath, but the CLI exposes every setting directly while launchpads simplify the process for non-technical users."
           - id: a
-            label: "CLI tokens are stored on a different blockchain than launchpad tokens"
+            label: "CLI tokens are stored on a separate blockchain from launchpad tokens, using a different consensus protocol"
             correct: false
             feedback: "Both methods create tokens on the same Solana blockchain using the same underlying Token Program."
         explanation: "The Solana CLI and no-code launchpads both create SPL tokens using the same on-chain Token Program. The difference is in the interface: the CLI gives developers granular control over every parameter (authorities, decimals, metadata), while launchpads wrap that complexity in a simple form. Under the hood, the resulting tokens are identical."
@@ -58,40 +58,40 @@ blocks:
         multiSelect: false
         options:
           - id: a
-            label: "It replaces the original Token Program entirely and all old tokens must migrate"
+            label: "It replaces the original Token Program and requires existing SPL tokens to migrate to the new standard"
             correct: false
             feedback: "Token-2022 is an additional program that runs alongside the original. Existing SPL tokens continue to work without any migration."
           - id: b
-            label: "It adds extensions like transfer fees, transfer hooks, confidential transfers, and whitelisting capabilities"
+            label: "It adds modular extensions including transfer fees, transfer hooks, confidential transfers, and whitelisting"
             correct: true
             feedback: "Correct. Token-2022 introduces a modular extension system that enables advanced features the original Token Program does not support."
           - id: c
-            label: "It only supports non-fungible tokens and cannot be used for fungible tokens"
+            label: "It is designed for non-fungible tokens and does not handle the creation of fungible tokens on Solana"
             correct: false
             feedback: "Token-2022 supports both fungible and non-fungible tokens, just like the original Token Program."
           - id: d
-            label: "It allows tokens to be used across multiple blockchains without a bridge"
+            label: "It allows tokens to be used across multiple blockchains without requiring a bridge or messaging protocol"
             correct: false
             feedback: "Cross-chain transfers still require bridges or messaging protocols. Token-2022 adds on-chain extensions within Solana, not cross-chain interoperability."
-        explanation: "Token-2022 is Solana's upgraded token standard that introduces a system of extensions. These include transfer fees (automatically collecting a fee on every transfer), transfer hooks (running custom logic when tokens move), confidential transfers (hiding amounts), and whitelisting (restricting who can hold or transfer the token). It runs alongside the original Token Program."
+        explanation: "Token-2022 is Solana's upgraded token standard that introduces a system of extensions. These include transfer fees (collecting a fee on every transfer), transfer hooks (running custom logic when tokens move), confidential transfers (hiding amounts), and whitelisting (restricting who can hold or transfer the token). It runs alongside the original Token Program."
       - id: q4
         prompt: "Which of the following correctly describes the three major categories of blockchain tokens?"
         multiSelect: false
         options:
           - id: d
-            label: "Public tokens, private tokens, and hybrid tokens"
+            label: "Public tokens, private tokens, and hybrid tokens, classified by their data visibility on the network"
             correct: false
-            feedback: "While some tokens have privacy features, the standard classification is based on fungibility and backing, not visibility."
+            feedback: "While some tokens have privacy features, the standard classification is based on fungibility and backing, not on data visibility levels."
           - id: b
-            label: "Fungible tokens, non-fungible tokens, and security or asset-backed tokens"
+            label: "Fungible tokens, non-fungible tokens, and security or asset-backed tokens that represent regulated instruments"
             correct: true
             feedback: "Correct. These three categories cover the full spectrum: interchangeable units of value, unique digital assets, and tokens representing real-world value or regulated instruments."
           - id: a
-            label: "Mining tokens, staking tokens, and bridge tokens"
+            label: "Mining tokens, staking tokens, and bridge tokens, categorized by the specific network function each one performs"
             correct: false
             feedback: "These describe specific functions some tokens perform, not the three broad categories used to classify all blockchain tokens."
           - id: c
-            label: "Bitcoin tokens, Ethereum tokens, and Solana tokens"
+            label: "Bitcoin tokens, Ethereum tokens, and Solana tokens, organized by which blockchain network hosts them"
             correct: false
             feedback: "These are blockchain networks, not token categories. Each network can host tokens of multiple types."
         explanation: "Blockchain tokens are generally classified into three categories. Fungible tokens are interchangeable units (currencies, governance tokens, stablecoins). Non-fungible tokens represent unique assets (art, collectibles, gaming items). Security and asset-backed tokens represent real-world value like equities, treasury instruments, or tokenized real estate, often subject to regulatory requirements."

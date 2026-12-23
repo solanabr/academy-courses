@@ -16,19 +16,19 @@ blocks:
         multiSelect: false
         options:
           - id: b
-            label: "CLMMs let liquidity providers choose a specific price range, concentrating capital where trades actually happen"
+            label: "CLMMs let liquidity providers focus capital on a specific price range where trading volume is concentrated"
             correct: true
             feedback: "Correct. By focusing liquidity on a defined range instead of spreading it across all prices, LPs earn more fees per dollar deployed and traders experience less slippage."
           - id: d
-            label: "CLMMs use a central order book to match buyers and sellers instead of a pricing formula"
+            label: "CLMMs replace the automated pricing formula with a central order book matching buyers and sellers"
             correct: false
             feedback: "CLMMs still use an automated pricing formula. Order books are a separate mechanism. CLMMs refine the AMM model, they do not replace it."
           - id: c
-            label: "CLMMs remove the need for token pairs and allow single-asset liquidity deposits"
+            label: "CLMMs remove the requirement for paired token deposits and let providers supply a single asset to any liquidity pool"
             correct: false
             feedback: "CLMMs still require token pairs. While some configurations allow single-sided deposits at extreme ranges, the core mechanism uses two assets."
           - id: a
-            label: "CLMMs eliminate impermanent loss entirely for all liquidity providers"
+            label: "CLMMs remove impermanent loss from the equation, so concentrated positions carry no rebalancing risk"
             correct: false
             feedback: "CLMMs do not eliminate impermanent loss. In fact, concentrated positions can experience higher impermanent loss if prices move outside the selected range."
         explanation: "Traditional AMMs spread liquidity across the entire price range from zero to infinity, leaving most capital idle. CLMMs let LPs define a specific range where their capital is active, concentrating liquidity where trading actually happens. This improves capital efficiency, generates higher fee returns, and reduces slippage."
@@ -37,61 +37,61 @@ blocks:
         multiSelect: false
         options:
           - id: b
-            label: "The transaction fees charged by the protocol when you withdraw liquidity from a pool"
+            label: "The withdrawal fee a protocol charges when liquidity providers remove their position from a pool"
             correct: false
             feedback: "Withdrawal fees are separate from impermanent loss. Impermanent loss is a market-driven phenomenon based on price divergence between pooled assets."
           - id: d
-            label: "The decrease in APR that occurs when too many liquidity providers join the same pool"
+            label: "The drop in annual percentage rate that happens when too many providers deposit into the same pool"
             correct: false
             feedback: "APR dilution from increased liquidity is a real effect but is distinct from impermanent loss. Impermanent loss is specifically about the price ratio of the two tokens diverging."
           - id: c
-            label: "The permanent loss of tokens caused by a smart contract exploit in the liquidity pool"
+            label: "A permanent drain of tokens from the pool caused by a smart contract exploit that lets an attacker bypass pool accounting"
             correct: false
-            feedback: "Smart contract exploits cause actual, permanent loss. Impermanent loss is specifically about unrealized loss from price movement — it only locks in when you withdraw."
+            feedback: "Smart contract exploits cause actual, permanent loss. Impermanent loss is specifically about unrealized loss from price movement; it locks in only when you withdraw."
           - id: a
-            label: "The loss from the value of your LP position dropping below what you would have earned by simply holding the tokens"
+            label: "The gap between your LP position's value and what you would have earned by holding the tokens outside the pool"
             correct: true
             feedback: "Correct. Impermanent loss occurs when the price ratio of pooled tokens changes, causing your LP position to be worth less than if you had held the tokens separately."
-        explanation: "Impermanent loss happens when the price of tokens in your LP position shifts relative to when you entered. The pool's automated rebalancing leaves you with more of the cheaper token and less of the expensive one. It is called 'impermanent' because it only locks in when you withdraw — if prices return to their original ratio, the loss disappears."
+        explanation: "Impermanent loss happens when the price of tokens in your LP position shifts relative to when you entered. The pool's automated rebalancing leaves you with more of the cheaper token and less of the expensive one. It is called 'impermanent' because it locks in only when you withdraw; if prices return to their original ratio, the loss disappears."
       - id: q3
         prompt: "What role do market makers play in an order book trading system?"
         multiSelect: false
         options:
           - id: c
-            label: "They continuously place buy and sell orders to keep the market liquid and earn from the spread"
+            label: "They continuously post buy and sell orders on both sides of the book to keep the market liquid and profit from the bid-ask spread"
             correct: true
-            feedback: "Correct. Market makers profit from the small difference between their buy and sell prices (the spread) while ensuring other traders can always find a counterparty."
+            feedback: "Correct. Market makers profit from the small difference between their buy and sell prices (the spread) while ensuring other traders can find a counterparty."
           - id: a
-            label: "They validate transactions and add new blocks to the blockchain"
+            label: "They validate pending transactions and produce new blocks for the blockchain consensus layer"
             correct: false
             feedback: "Block validation is performed by validators, not market makers. Market makers provide liquidity on trading venues."
           - id: d
-            label: "They automatically convert all tokens to stablecoins during periods of high volatility"
+            label: "They convert volatile tokens into stablecoins during periods of high market turbulence to shield traders from losses"
             correct: false
-            feedback: "Market makers do not perform automatic conversions. They facilitate trading by providing liquidity, not by managing other users' positions."
+            feedback: "Market makers do not perform conversions on behalf of other users. They facilitate trading by providing liquidity, not by managing other users' positions."
           - id: b
-            label: "They set the official price of tokens by decree and prevent price changes"
+            label: "They set the official price of each listed token by decree and lock it so the market cannot move"
             correct: false
             feedback: "Market makers do not control prices. They provide buy and sell offers at competitive prices, and the market determines the final price through supply and demand."
-        explanation: "Market makers continuously place buy and sell orders on an exchange, ensuring there are always prices available for other traders. They profit from the bid-ask spread — the small difference between the price they buy at and the price they sell at. Without market makers, trading would be slower and more expensive."
+        explanation: "Market makers continuously place buy and sell orders on an exchange, ensuring there are prices available for other traders. They profit from the bid-ask spread, the small difference between the price they buy at and the price they sell at. Without market makers, trading would be slower and more expensive."
       - id: q4
         prompt: "How do Dynamic Liquidity Market Makers (DLMMs) differ from CLMMs?"
         multiSelect: false
         options:
           - id: c
-            label: "DLMMs completely eliminate the need for liquidity providers by using protocol-owned funds"
+            label: "DLMMs replace external liquidity providers with protocol-owned reserves funded through token emissions and treasury holdings"
             correct: false
             feedback: "DLMMs still require external liquidity providers. The innovation is in how that liquidity is structured and managed, not in who provides it."
           - id: b
-            label: "DLMMs only support stablecoin pairs while CLMMs work with all token types"
+            label: "DLMMs restrict pool creation to stablecoin pairs while CLMMs support deposits across all token types on the network"
             correct: false
             feedback: "DLMMs support a wide range of token pairs, not just stablecoins. The difference is in how liquidity is organized, not in the assets supported."
           - id: d
-            label: "DLMMs charge zero trading fees by subsidizing swaps through token emissions"
+            label: "DLMMs charge zero trading fees by subsidizing every swap through ongoing governance token emissions from the protocol"
             correct: false
             feedback: "DLMMs charge trading fees like other AMMs. Their innovation is in liquidity structure, not fee elimination."
           - id: a
-            label: "DLMMs organize liquidity into price bins that shift automatically with the market"
+            label: "DLMMs organize liquidity into discrete price bins that shift with the market, reducing the need for manual range adjustments"
             correct: true
             feedback: "Correct. DLMMs use predefined price bins instead of fixed ranges, allowing liquidity to follow price action in real time without constant manual intervention."
         explanation: "DLMMs, introduced on Solana by Meteora (adapted from Trader Joe's Liquidity Book), organize liquidity into discrete price bins rather than continuous ranges. These bins shift automatically with market price, reducing the need for manual range adjustments that CLMMs require. This minimizes slippage while keeping liquidity active."

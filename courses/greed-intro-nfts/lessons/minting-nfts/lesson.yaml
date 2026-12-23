@@ -16,19 +16,19 @@ blocks:
         multiSelect: false
         options:
           - id: a
-            label: "The image is compressed and stored directly inside the Solana blockchain"
+            label: "The image is compressed into a binary format and stored directly inside the Solana blockchain alongside the token account data"
             correct: false
             feedback: "Images are too large to store on-chain. Minting uploads the image to external storage and writes a pointer to the blockchain."
           - id: d
-            label: "A copy of the image is sent to every validator node on the Solana network"
+            label: "A full copy of the image file is broadcast to every validator node on Solana for redundancy"
             correct: false
             feedback: "Only the token data and metadata pointer are replicated across the network, not the image file itself."
           - id: c
-            label: "The creator's wallet is permanently locked until the NFT is sold on a marketplace"
+            label: "The creator's wallet is temporarily locked by the protocol until the NFT is sold on a marketplace"
             correct: false
             feedback: "Minting does not lock the creator's wallet. The wallet remains fully functional after the minting transaction."
           - id: b
-            label: "A token is created on-chain that links to metadata and an image stored on decentralized storage"
+            label: "A new token account is created on-chain, linked to metadata and an image stored on decentralized storage"
             correct: true
             feedback: "Correct. Minting writes a new token record to the blockchain, with a metadata pointer that leads to the image on Arweave or IPFS."
         explanation: "Minting creates a new on-chain token and connects it to a metadata JSON file stored on decentralized storage like Arweave. That JSON file contains the image URL, name, description, and attributes. The image itself never touches the blockchain."
@@ -37,40 +37,40 @@ blocks:
         multiSelect: false
         options:
           - id: d
-            label: "Entering a seed phrase on a website converts your wallet to read-only mode"
+            label: "Entering a seed phrase on a website switches the wallet into a restricted read-only mode that blocks all future transactions"
             correct: false
-            feedback: "Sharing your seed phrase gives full control of your wallet to whoever receives it. It does not make the wallet read-only — it does the opposite."
+            feedback: "Sharing your seed phrase gives full control of your wallet to whoever receives it. It does not make the wallet read-only, it does the opposite."
           - id: a
-            label: "Seed phrases expire after one use and would stop working for your wallet"
+            label: "Seed phrases expire after a single use and would permanently stop working as a recovery method for the original wallet"
             correct: false
             feedback: "Seed phrases do not expire. They are permanent recovery keys, which is precisely why giving them away is dangerous."
           - id: b
-            label: "Minting requires a hardware wallet and cannot use a browser extension"
+            label: "The minting process requires a physical hardware wallet and does not work with browser extensions"
             correct: false
             feedback: "Browser extension wallets like Phantom work perfectly for minting. The issue is not the wallet type but sharing your seed phrase."
           - id: c
-            label: "Legitimate platforms only need your wallet address and transaction signatures, never your seed phrase"
+            label: "Legitimate platforms need only your wallet address and a transaction signature, never the seed phrase"
             correct: true
             feedback: "Correct. A real minting tool connects to your wallet extension and requests only a signature. Asking for a seed phrase is a hallmark of a scam."
-        explanation: "Legitimate minting platforms connect to your wallet through its browser extension and request only transaction signatures. Your seed phrase is the master key to your wallet — any site that asks for it is attempting to steal your funds and assets."
+        explanation: "Legitimate minting platforms connect to your wallet through its browser extension and request only transaction signatures. Your seed phrase is the master key to your wallet; any site that asks for it is attempting to steal your funds and assets."
       - id: q3
         prompt: "What does the 'Is Mutable' toggle control when minting an NFT?"
         multiSelect: false
         options:
           - id: c
-            label: "Whether the NFT earns staking rewards while held in a wallet"
+            label: "Whether the NFT earns staking rewards from the network's proof-of-stake consensus while it is held in a wallet"
             correct: false
             feedback: "Standard NFTs do not earn staking rewards. Mutability has no connection to staking mechanics."
           - id: b
-            label: "Whether the token's metadata can be changed after the mint transaction"
+            label: "Whether the token's metadata can be changed by the update authority after minting"
             correct: true
             feedback: "Correct. A mutable NFT allows the update authority to change the name, description, image, or traits. An immutable one is permanently locked."
           - id: a
-            label: "Whether the NFT can be transferred to another wallet after creation"
+            label: "Whether the NFT can be transferred to another wallet once the initial mint transaction has been confirmed on-chain"
             correct: false
             feedback: "Transferability is a separate property. Mutability specifically controls whether the token's metadata can be edited after minting."
           - id: d
-            label: "Whether multiple copies of the NFT can be minted from one image"
+            label: "Whether the creator is allowed to mint additional edition copies of the same artwork from one metadata record later on"
             correct: false
             feedback: "Edition supply is controlled by the max supply setting, not the mutability toggle. These are independent choices."
-        explanation: "The mutability toggle determines whether the NFT's metadata — its name, description, image, and attributes — can be changed after minting. A mutable NFT lets the update authority make edits; an immutable one is frozen forever at the moment it was created."
+        explanation: "The mutability toggle determines whether the NFT's metadata, including name, description, image, and attributes, can be changed after minting. A mutable NFT lets the update authority make edits; an immutable one is frozen forever at the moment it was created."

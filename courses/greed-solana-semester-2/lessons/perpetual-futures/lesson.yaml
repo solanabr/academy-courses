@@ -16,19 +16,19 @@ blocks:
         multiSelect: false
         options:
           - id: a
-            label: "A fixed expiration date that forces settlement at the real market price"
+            label: "A fixed expiration date that forces open positions to settle against the spot price on a set date"
             correct: false
-            feedback: "Fixed expiration dates apply to traditional futures contracts. Perpetual futures never expire — they use a different mechanism."
+            feedback: "Fixed expiration dates apply to traditional futures contracts. Perpetual futures have no expiry, so they use a different mechanism."
           - id: d
-            label: "A central authority that manually adjusts the contract price to match spot"
+            label: "A central authority that monitors price deviation and adjusts the contract price to spot"
             correct: false
             feedback: "Perpetual futures are designed to work without central authorities. The funding rate is an automatic, market-driven mechanism."
           - id: b
-            label: "The funding rate, a recurring payment between longs and shorts based on price deviation"
+            label: "The funding rate, a periodic payment exchanged between longs and shorts based on price deviation"
             correct: true
             feedback: "Correct. When the perp trades above spot, longs pay shorts. When it trades below, shorts pay longs. This dynamic pushes the price back toward the real market."
           - id: c
-            label: "An on-chain governance vote that resets the contract price every 24 hours"
+            label: "An on-chain governance vote held every 24 hours where token holders decide whether to reset the contract price to spot"
             correct: false
             feedback: "Perpetual futures use automated market mechanisms, not governance votes, to maintain price alignment."
         explanation: "Since perpetual futures have no expiration date, they use a funding rate to stay aligned with spot price. If the perp price is above spot, longs pay a fee to shorts, incentivizing selling pressure. If the perp is below spot, shorts pay longs. This creates a continuous correction mechanism."
@@ -37,40 +37,40 @@ blocks:
         multiSelect: false
         options:
           - id: b
-            label: "Your position is liquidated because the 10% drop is amplified to a 100% loss on your collateral"
+            label: "Your position is completely liquidated because the 10% price drop is amplified to a 100% loss of your collateral"
             correct: true
             feedback: "Correct. At 10x leverage, every 1% price movement translates to a 10% change in your position value. A 10% drop wipes out 100% of your collateral."
           - id: d
-            label: "Nothing happens because leveraged positions are protected by insurance funds on the exchange"
+            label: "The exchange insurance fund absorbs the loss, so your collateral stays intact and your position stays open"
             correct: false
             feedback: "Insurance funds exist to cover bad debt after liquidation, not to protect positions from losses. Your collateral is fully at risk."
           - id: c
-            label: "The exchange automatically hedges your position with an equal short, eliminating any loss"
+            label: "The exchange opens a matching short position to hedge the exposure and eliminate the unrealized loss from your account"
             correct: false
-            feedback: "Exchanges do not automatically hedge user positions. Leverage amplifies both gains and losses — there is no built-in safety net."
+            feedback: "Exchanges do not hedge user positions on their behalf. Leverage amplifies both gains and losses, and there is no built-in safety net."
           - id: a
-            label: "You lose 10% of your collateral, the same as holding the asset without leverage"
+            label: "You lose exactly 10% of your posted collateral, the same percentage as holding the asset without any leverage at all"
             correct: false
             feedback: "With 10x leverage, a 10% move is amplified to 100%. The loss far exceeds a simple 10%."
-        explanation: "Leverage amplifies the effect of price movements on your collateral. With 10x leverage, a 1% price move translates to a 10% change in position value. A 10% adverse price move at 10x leverage means a 100% loss — your entire collateral is wiped out and your position is liquidated."
+        explanation: "Leverage amplifies the effect of price movements on your collateral. With 10x leverage, a 1% price move translates to a 10% change in position value. A 10% adverse price move at 10x leverage means a 100% loss: your entire collateral is wiped out and your position is liquidated."
       - id: q3
         prompt: "What is the main difference between peer-to-peer (order book) and pool-to-peer (oracle-based) perpetual exchanges?"
         multiSelect: false
         options:
           - id: c
-            label: "Oracle-based exchanges offer higher leverage limits but cannot trade any real cryptocurrency"
+            label: "Oracle-based exchanges provide higher leverage limits but are limited to synthetic exposure and do not trade real cryptocurrency"
             correct: false
             feedback: "Oracle-based exchanges often do offer high leverage, but they can and do trade real crypto assets. The liquidity pool holds actual tokens."
           - id: d
-            label: "Order book exchanges are only available during market hours while oracle-based pools trade at all times"
+            label: "Order book exchanges operate during fixed market hours while oracle-based liquidity pools remain open for trading at all times"
             correct: false
             feedback: "Both types of exchanges operate 24/7 in the crypto market. Trading hours are not a distinguishing feature."
           - id: b
-            label: "Order book exchanges are always decentralized while oracle-based exchanges are always centralized"
+            label: "Order book exchanges are decentralized in every implementation while oracle-based exchanges are centralized in every implementation"
             correct: false
             feedback: "Both models exist in both centralized and decentralized forms. Drift (order book) and Flash Trade (oracle-based) are both decentralized Solana protocols."
           - id: a
-            label: "Order book exchanges match traders directly; oracle-based exchanges trade against a liquidity pool priced by external data feeds"
+            label: "Order book exchanges match individual traders directly; oracle-based exchanges let users trade against a shared pool priced by external feeds"
             correct: true
             feedback: "Correct. Order books match individual buyers and sellers, while oracle-based pools let traders trade against a shared liquidity pool with pricing determined by oracles."
-        explanation: "Order book exchanges (like Drift or Hyperliquid) match individual buy and sell orders placed by traders — a peer-to-peer model. Oracle-based exchanges (like Flash Trade or Jupiter Perps) let traders trade against a shared liquidity pool, with an oracle providing the real-time price — a pool-to-peer model. Order books offer more flexibility; oracle pools are simpler and guarantee execution."
+        explanation: "Order book exchanges (like Drift or Hyperliquid) match individual buy and sell orders placed by traders, a peer-to-peer model. Oracle-based exchanges (like Flash Trade or Jupiter Perps) let traders trade against a shared liquidity pool, with an oracle providing the real-time price, a pool-to-peer model. Order books offer more flexibility; oracle pools are simpler and guarantee execution."

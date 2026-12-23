@@ -16,19 +16,19 @@ blocks:
         multiSelect: false
         options:
           - id: a
-            label: "The bridge burns SOL on Solana and creates new native SOL on Ethereum."
+            label: "The bridge burns SOL on Solana and creates new native SOL tokens directly on the Ethereum chain."
             correct: false
             feedback: "SOL cannot exist natively on Ethereum. Bridges do not create native tokens on a foreign chain; they mint a wrapped representation backed by the locked originals."
           - id: d
-            label: "The bridge converts SOL into USDC on Solana, sends the USDC to Ethereum, and converts it back to SOL."
+            label: "The bridge converts SOL into USDC on Solana, sends the USDC to Ethereum, then converts it back to SOL."
             correct: false
             feedback: "While some aggregators route through stablecoins for efficiency, this describes a swap-and-bridge flow, not how a bridge itself operates at the protocol level."
           - id: b
-            label: "The bridge locks SOL in a smart contract on Solana, then mints a wrapped SOL token on Ethereum that represents the locked asset."
+            label: "The bridge locks SOL on Solana and mints a wrapped SOL token on Ethereum."
             correct: true
             feedback: "Correct. The original tokens are held in custody on the source chain while a wrapped version is issued on the destination chain, maintaining a one-to-one backing."
           - id: c
-            label: "The bridge directly transfers SOL across both chains using a shared validator set, with no locking or minting involved."
+            label: "The bridge directly transfers SOL across both chains using a shared validator set, with no locking or minting."
             correct: false
             feedback: "Blockchains do not share state directly. A bridge must lock or escrow assets on one side and issue a representation on the other to move value across chains."
         explanation: "Bridges work by locking the original asset in a smart contract on the source chain and minting an equivalent wrapped token on the destination chain. To return, the wrapped token is burned and the originals are released. This lock-mint-burn-release cycle is the core mechanism behind protocols like Wormhole and deBridge."
@@ -37,19 +37,19 @@ blocks:
         multiSelect: false
         options:
           - id: b
-            label: "Liquidity for the same asset is split across multiple chains and wrapped versions, reducing depth in any single pool."
+            label: "Liquidity for the same asset is split across multiple chains and wrapped variants, reducing depth."
             correct: true
             feedback: "Correct. When the same token exists as native, Wormhole-wrapped, deBridge-wrapped, and other variants across several chains, each pool holds only a fraction of total available liquidity."
           - id: c
-            label: "Bridges intentionally break liquidity into small pieces to reduce the impact of a single exploit."
+            label: "Bridges intentionally break liquidity into small isolated pieces to reduce the blast radius of a single exploit."
             correct: false
             feedback: "Fragmentation is an unintended consequence of multichain expansion, not a deliberate security design. It actually introduces its own risks by creating thin pools that are more susceptible to slippage."
           - id: a
-            label: "All liquidity is concentrated on a single chain, leaving other chains without any trading pools."
+            label: "Liquidity is concentrated on a single chain, leaving other chains without trading pools."
             correct: false
             feedback: "Fragmentation is the opposite of concentration. The problem arises precisely because liquidity is scattered across many chains rather than pooled in one place."
           - id: d
-            label: "Users are unable to provide liquidity on any chain other than Ethereum due to protocol restrictions."
+            label: "Users face restrictions that limit liquidity provision to Ethereum, with other chains excluded."
             correct: false
             feedback: "Liquidity provision is available across many chains. Fragmentation is about the dispersion of that liquidity, not a restriction on where it can be deployed."
         explanation: "In a multichain world, the same underlying asset can exist in several wrapped forms across different blockchains. Each chain and each bridge variant maintains its own liquidity pools, so total available depth for any given market is spread thin rather than concentrated. This fragmentation increases slippage and makes price discovery less efficient."
@@ -58,11 +58,11 @@ blocks:
         multiSelect: false
         options:
           - id: a
-            label: "A flaw in the constant-product AMM formula that allowed infinite minting of wrapped tokens."
+            label: "A flaw in the constant-product AMM formula that allowed the attacker to mint an infinite supply of wrapped tokens."
             correct: false
             feedback: "The Ronin exploit was not an AMM vulnerability. It targeted the bridge's validator infrastructure, not a trading mechanism."
           - id: d
-            label: "A smart-contract reentrancy bug in the bridge's deposit function on the Ethereum side."
+            label: "A smart-contract reentrancy bug in the bridge's deposit function on the Ethereum side of the bridge."
             correct: false
             feedback: "While reentrancy is a known smart-contract risk, the Ronin hack specifically exploited compromised validator keys, not a code-level vulnerability in the contract logic."
           - id: c
@@ -70,7 +70,7 @@ blocks:
             correct: true
             feedback: "Correct. Attackers gained control of enough validator keys to authorize fraudulent withdrawals from the bridge contract, draining the locked assets that backed all wrapped tokens."
           - id: b
-            label: "A phishing attack that tricked end users into approving malicious token transfers."
+            label: "A phishing attack that tricked end users into approving unlimited malicious token transfer allowances."
             correct: false
             feedback: "The attack targeted the bridge's validator key infrastructure, not individual user approvals. It was a systemic compromise, not a user-level phishing campaign."
         explanation: "The Ronin Bridge hack demonstrated that bridges act as high-value custodial vaults. When attackers compromised a majority of the bridge's validator keys, they could sign fraudulent messages authorizing withdrawals of the locked assets. This highlights that bridge security depends heavily on the integrity of its validator or guardian set, not just its smart-contract code."
@@ -83,7 +83,7 @@ blocks:
             correct: true
             feedback: "Correct. Messaging layers enable cross-chain communication at a general level, allowing protocols to coordinate governance votes, trigger strategies, or synchronize state across chains, beyond simple asset transfers."
           - id: d
-            label: "They only work between EVM-compatible chains and cannot communicate with Solana."
+            label: "They operate exclusively between EVM-compatible chains and do not support communication with Solana."
             correct: false
             feedback: "Protocols like Wormhole and LayerZero support Solana alongside EVM chains. Cross-chain messaging is not limited to EVM compatibility."
           - id: c
@@ -91,7 +91,7 @@ blocks:
             correct: false
             feedback: "Messaging layers are not simply faster bridges. Their core distinction is generality: they transmit messages and instructions, not just token-transfer operations."
           - id: b
-            label: "They eliminate all security risks associated with moving assets between blockchains."
+            label: "They resolve the security risks of moving assets between separate blockchains."
             correct: false
             feedback: "Messaging layers introduce their own trust assumptions around relayers and oracles. They reduce some forms of fragmentation but do not eliminate cross-chain security risks."
         explanation: "Traditional bridges focus on moving token value by locking assets on one chain and minting representations on another. Messaging layers like LayerZero, Axelar, and Chainlink CCIP operate at a more general level, transmitting arbitrary data and instructions between chains. This enables cross-chain governance, coordinated execution of strategies, and richer composability, though it also introduces additional complexity and trust assumptions."

@@ -16,19 +16,19 @@ blocks:
         multiSelect: false
         options:
           - id: a
-            label: "By using an algorithm that automatically mints or burns tokens based on market demand"
+            label: "By running an algorithm that adjusts the token supply through automated minting and burning based on real-time market demand"
             correct: false
             feedback: "That describes algorithmic stablecoins, not fiat-collateralized ones. USDC and USDT maintain their peg through direct reserve backing."
           - id: b
-            label: "By holding equivalent fiat reserves and allowing direct 1:1 redemption of tokens for dollars"
+            label: "By holding equivalent fiat reserves and allowing holders to redeem tokens for dollars at a 1:1 rate"
             correct: true
             feedback: "Correct. Fiat-backed stablecoins like USDC hold dollars (or equivalent liquid assets) in reserve, and issuers allow holders to redeem tokens for the underlying currency."
           - id: d
-            label: "By pegging the token price to the gold standard through commodity-backed reserves"
+            label: "By pegging the token price to the gold standard through commodity-backed reserves in custodial vaults"
             correct: false
             feedback: "Gold-backed tokens like PAXG are commodity-backed stablecoins. USDC and USDT are backed by fiat currency and liquid assets like U.S. Treasuries."
           - id: c
-            label: "By requiring over-collateralization with crypto assets locked in smart contracts"
+            label: "By requiring over-collateralization with crypto assets locked in on-chain smart contracts as collateral"
             correct: false
             feedback: "That describes crypto-collateralized stablecoins like USDS (formerly DAI). Fiat-backed coins hold traditional currency reserves instead."
         explanation: "Fiat-collateralized stablecoins maintain their peg through direct 1:1 backing: for every token in circulation, the issuer holds an equivalent amount of fiat currency or approved liquid assets in reserve. Users can redeem tokens for the underlying currency, which anchors the market price to the peg."
@@ -37,19 +37,19 @@ blocks:
         multiSelect: false
         options:
           - id: d
-            label: "The balance between maximum supply cap, inflation rate, and burn mechanism"
+            label: "The tension between choosing a maximum supply cap, setting an inflation rate, and designing a token burn mechanism"
             correct: false
             feedback: "These are tokenomics parameters common to many tokens, not the specific trilemma that defines stablecoin design tradeoffs."
           - id: c
-            label: "The tradeoff between transaction speed, low fees, and regulatory compliance"
+            label: "The challenge of simultaneously achieving fast transaction speeds, low network fees, and full regulatory compliance"
             correct: false
             feedback: "While these are real considerations, the stablecoin trilemma specifically refers to stability, decentralization, and capital efficiency."
           - id: a
-            label: "The tradeoff between stability, decentralization, and capital efficiency"
+            label: "The tradeoff between peg stability, decentralization, and capital efficiency"
             correct: true
             feedback: "Correct. No stablecoin can perfectly maximize all three. Fiat-backed coins sacrifice decentralization for stability; algorithmic coins sacrifice stability for capital efficiency."
           - id: b
-            label: "The choice between supporting Ethereum, Solana, or Bitcoin as the settlement chain"
+            label: "The decision of whether to deploy on Ethereum, Solana, or Bitcoin as the primary settlement and issuance chain"
             correct: false
             feedback: "Chain selection is a deployment decision, not a fundamental design tradeoff. The trilemma describes structural properties of the stablecoin itself."
         explanation: "The stablecoin trilemma states that a stablecoin cannot perfectly achieve stability, decentralization, and capital efficiency simultaneously. Fiat-backed coins like USDC achieve stability and capital efficiency but sacrifice decentralization. Crypto-collateralized coins like USDS prioritize decentralization but require over-collateralization. Algorithmic coins aim for capital efficiency and decentralization but struggle with stability."
@@ -58,32 +58,32 @@ blocks:
         multiSelect: false
         options:
           - id: b
-            label: "Because its purely algorithmic peg mechanism failed under extreme market stress, causing over $60 billion in losses"
+            label: "Because its purely algorithmic peg mechanism completely failed under extreme market stress, triggering a death spiral that caused over $60 billion in losses"
             correct: true
             feedback: "Correct. UST relied on algorithmic supply adjustments and its sister token LUNA to maintain its peg. When confidence collapsed, the mechanism spiraled and both tokens lost nearly all value."
           - id: d
-            label: "Because the U.S. government froze all UST reserves as part of a regulatory action"
+            label: "Because U.S. regulators froze all UST reserves as part of an enforcement action against the Terra protocol team"
             correct: false
             feedback: "UST had no fiat reserves to freeze. It was an algorithmic stablecoin that collapsed due to its own design limitations, not regulatory intervention."
           - id: a
-            label: "Because UST's reserves were held in an unsecured bank that was later shut down by regulators"
+            label: "Because UST's fiat reserves were deposited in an unsecured bank that regulators later shut down for compliance failures"
             correct: false
-            feedback: "UST was an algorithmic stablecoin — it did not rely on bank-held reserves. Its collapse was caused by its algorithmic mechanism failing under extreme market stress."
+            feedback: "UST was an algorithmic stablecoin, so it did not rely on bank-held reserves. Its collapse was caused by its algorithmic mechanism failing under extreme market stress."
           - id: c
-            label: "Because a hacker exploited a smart contract bug to mint unlimited UST tokens"
+            label: "Because a hacker exploited a smart contract vulnerability in the Terra protocol to mint unlimited UST tokens"
             correct: false
             feedback: "The UST collapse was not caused by a smart contract exploit. It was a failure of the algorithmic peg mechanism itself under severe market conditions."
-        explanation: "TerraUSD (UST) used an algorithmic mechanism tied to its sister token LUNA to maintain its dollar peg through supply adjustments. During extreme market stress in May 2022, confidence evaporated, the mechanism entered a death spiral, and both tokens lost nearly all value — resulting in over $60 billion in losses and demonstrating that mathematical models alone cannot guarantee stability."
+        explanation: "TerraUSD (UST) used an algorithmic mechanism tied to its sister token LUNA to maintain its dollar peg through supply adjustments. During extreme market stress in May 2022, confidence evaporated, the mechanism entered a death spiral, and both tokens lost nearly all value, resulting in over $60 billion in losses and demonstrating that mathematical models alone cannot guarantee stability."
       - id: q4
         prompt: "What makes stablecoins particularly valuable for people in countries with high local currency inflation?"
         multiSelect: false
         options:
           - id: d
-            label: "They convert local currency to gold automatically through commodity-backed reserves"
+            label: "They convert local fiat currency into gold exposure through commodity-backed reserves managed by regulated custodians"
             correct: false
             feedback: "Most stablecoins are dollar-pegged, not gold-backed. Users must actively choose commodity-backed tokens like PAXG for gold exposure."
           - id: c
-            label: "They are immune to all forms of financial regulation in emerging markets"
+            label: "They are exempt from financial regulations in emerging markets, allowing unrestricted cross-border transfers at all times"
             correct: false
             feedback: "Stablecoins are subject to regulations that vary by jurisdiction. They offer access to stable value, not immunity from laws."
           - id: b
@@ -91,7 +91,7 @@ blocks:
             correct: true
             feedback: "Correct. Stablecoins let anyone hold and transact in dollar-pegged value using just a crypto wallet, bypassing the barriers of traditional banking infrastructure."
           - id: a
-            label: "Stablecoins automatically generate interest that outpaces local inflation rates"
+            label: "They passively generate yield that outpaces local inflation rates as soon as a user holds a balance in their wallet"
             correct: false
-            feedback: "Stablecoins do not automatically generate interest. Users must actively deploy them in DeFi protocols to earn yield."
-        explanation: "In countries with high inflation, local currencies can lose purchasing power rapidly. Dollar-pegged stablecoins like USDC and USDT give people access to stable-value digital dollars using nothing more than a crypto wallet — no U.S. bank account or traditional financial infrastructure required."
+            feedback: "Stablecoins do not generate yield by themselves. Users must actively deploy them in DeFi protocols to earn returns."
+        explanation: "In countries with high inflation, local currencies can lose purchasing power rapidly. Dollar-pegged stablecoins like USDC and USDT give people access to stable-value digital dollars using nothing more than a crypto wallet, with no U.S. bank account or traditional financial infrastructure required."

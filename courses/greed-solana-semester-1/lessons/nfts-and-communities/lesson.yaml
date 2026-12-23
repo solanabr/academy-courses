@@ -16,40 +16,40 @@ blocks:
         multiSelect: false
         options:
           - id: c
-            label: "It was the first smart contract deployed on Ethereum that enabled programmable token transfers"
+            label: "It was the first smart contract deployed on Ethereum that enabled programmable token transfers between wallets"
             correct: false
             feedback: "Quantum predated Ethereum and was minted on Namecoin. Smart contracts on Ethereum came later in 2015."
           - id: d
-            label: "It was the first decentralized exchange that allowed peer-to-peer trading of digital collectibles"
+            label: "It was the first decentralized exchange platform that allowed peer-to-peer trading of digital art on-chain"
             correct: false
             feedback: "Quantum was a single artwork, not an exchange. It demonstrated unique digital ownership, not trading infrastructure."
           - id: a
-            label: "It was the first cryptocurrency to use proof-of-stake consensus for block validation"
+            label: "It was the first cryptocurrency project to adopt proof-of-stake consensus as its block validation mechanism"
             correct: false
             feedback: "Quantum was a piece of digital artwork, not a consensus mechanism. Its significance lies in being the first non-fungible token."
           - id: b
-            label: "It is widely recognized as the first non-fungible token, created to give artists control over their digital work"
+            label: "It is widely recognized as the first non-fungible token, created to give artists verifiable ownership and control over digital work"
             correct: true
             feedback: "Correct. Created by Anil Dash and Kevin McCoy, Quantum pioneered the concept of unique, verifiable digital ownership on a blockchain."
-        explanation: "Quantum was minted on Namecoin at block 174923 by Anil Dash and Kevin McCoy in 2014. It was created to ensure that artists could earn from and maintain control over their digital work -- the foundational idea behind all NFTs."
+        explanation: "Quantum was minted on Namecoin at block 174923 by Anil Dash and Kevin McCoy in 2014. It was created to ensure that artists could earn from and maintain control over their digital work, the foundational idea behind all NFTs."
       - id: q2
         prompt: "Beyond digital art, which of the following is a real-world use case for NFTs?"
         multiSelect: false
         options:
           - id: d
-            label: "Guaranteeing a fixed annual return on investment through built-in smart contract yields"
+            label: "Guaranteeing holders a fixed annual return on investment through yield logic built directly into the NFT's smart contract code"
             correct: false
             feedback: "NFTs do not inherently generate yield. Any yield associated with NFTs comes from separate DeFi mechanisms, not the NFT itself."
           - id: a
-            label: "Replacing all existing fiat currencies with non-fungible digital tokens"
+            label: "Replacing existing fiat currencies worldwide with non-fungible digital tokens that each carry a unique serial number on-chain"
             correct: false
             feedback: "Currencies require fungibility. NFTs are non-fungible by definition and cannot serve as general-purpose currency."
           - id: c
-            label: "Automatically mining new cryptocurrency by holding NFTs in a compatible wallet"
+            label: "Mining new cryptocurrency units passively just by holding NFTs in a compatible wallet connected to a proof-of-work network"
             correct: false
             feedback: "NFTs do not mine cryptocurrency. Mining is a network consensus function unrelated to token ownership."
           - id: b
-            label: "Tokenizing real estate, allowing property ownership to be recorded and transferred on-chain"
+            label: "Tokenizing real estate so property ownership is recorded and transferred on-chain"
             correct: true
             feedback: "Correct. Companies like Propy have already conducted real estate transactions using NFTs to represent property ownership on the blockchain."
         explanation: "NFTs extend far beyond digital art. They can represent real estate ownership (Propy), in-game assets (Decentraland), music rights, event tickets, identity credentials, and virtually any unique asset that benefits from verifiable on-chain provenance."
@@ -58,19 +58,19 @@ blocks:
         multiSelect: false
         options:
           - id: b
-            label: "Protocol communities are always decentralized DAOs, while country-club communities are always centralized corporations"
+            label: "Protocol communities operate as decentralized DAOs in every instance, while country-club communities function as centralized entities"
             correct: false
             feedback: "Both types can be centralized or decentralized. The distinction is about purpose (building vs. membership benefits), not governance structure."
           - id: a
-            label: "Protocol communities build products and tools for the ecosystem, while country-club communities focus on membership benefits and shared treasury access"
+            label: "Protocol communities build products and tools for the broader ecosystem, while country-club communities center on exclusive member benefits"
             correct: true
             feedback: "Correct. Builder communities like Famous Fox Federation ship products for the broader ecosystem, while country-club models like BAYC offer exclusive member benefits."
           - id: d
-            label: "There is no meaningful difference between the two types of NFT communities"
+            label: "There is no meaningful difference between the two, since both kinds of NFT communities serve similar roles in the market"
             correct: false
             feedback: "The distinction is significant. Builder communities create lasting ecosystem value, while country-club communities focus on exclusive access and member perks."
           - id: c
-            label: "Protocol communities require coding experience to join, while country-club communities accept anyone with enough money"
+            label: "Protocol communities require coding experience to join and contribute, while country-club communities accept any holder regardless of skill"
             correct: false
             feedback: "Neither type requires coding experience. Both require holding the community's NFT, not specific technical skills."
         explanation: "Protocol/builder communities (like Famous Fox Federation) focus on shipping products and tools that benefit the broader ecosystem. Country-club communities (like BAYC) center on exclusive membership benefits derived from a shared treasury. Both models have value, but they serve fundamentally different purposes."

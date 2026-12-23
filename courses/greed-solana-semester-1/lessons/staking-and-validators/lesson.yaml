@@ -16,19 +16,19 @@ blocks:
         multiSelect: false
         options:
           - id: c
-            label: "Light nodes that store partial data and archive nodes that store everything"
+            label: "Light nodes that store partial data alongside archive nodes that keep a full copy of the entire ledger history from genesis"
             correct: false
             feedback: "While some blockchains distinguish light and archive nodes, Solana's primary distinction is between consensus validators and RPC nodes."
           - id: a
-            label: "Mining nodes and staking nodes that compete for block rewards"
+            label: "Mining nodes and staking nodes that compete for the right to produce blocks and earn network rewards"
             correct: false
             feedback: "Solana is a proof-of-stake chain and does not use mining. The two node types serve different roles in the network."
           - id: b
-            label: "Consensus validators that verify transactions and RPC nodes that serve data requests"
+            label: "Consensus validators that verify transactions and produce blocks, and RPC nodes that serve data requests from users and dApps"
             correct: true
             feedback: "Correct. Consensus validators participate in block production and voting, while RPC nodes handle queries from users and applications."
           - id: d
-            label: "Leader nodes that produce blocks and follower nodes that only observe"
+            label: "Leader nodes responsible for producing blocks, plus follower nodes that passively observe and relay data"
             correct: false
             feedback: "While the leader rotation is part of Solana's consensus, the fundamental node types are consensus validators and RPC nodes."
         explanation: "Solana has two main node types: consensus validators, which validate transactions, propose blocks, and participate in consensus, and RPC nodes, which respond to data requests from users and applications but do not vote."
@@ -37,19 +37,19 @@ blocks:
         multiSelect: false
         options:
           - id: d
-            label: "There is no meaningful difference; both methods produce identical outcomes for the staker"
+            label: "There is no meaningful difference; both methods produce identical outcomes and risk profiles for the staker in practice"
             correct: false
             feedback: "The methods differ significantly in liquidity, risk profile, and how the staked SOL can be used."
           - id: c
-            label: "Native staking requires running your own validator, while liquid staking delegates automatically"
+            label: "Native staking requires running your own validator hardware, while liquid staking pools handle delegation on your behalf"
             correct: false
             feedback: "Native staking does not require running a validator. You simply create a stake account and delegate to any validator you choose."
           - id: a
-            label: "Native staking locks SOL in a stake account, while liquid staking gives you a tradeable token representing your staked position"
+            label: "Native staking locks SOL in a stake account, while liquid staking returns a tradeable token you can use in DeFi"
             correct: true
             feedback: "Correct. Liquid staking tokens (LSTs) let you use your staked value in DeFi while still earning staking rewards."
           - id: b
-            label: "Native staking earns higher rewards because liquid staking pools charge a mandatory 10% fee"
+            label: "Native staking yields higher rewards because liquid staking pools subtract a fixed 10% management fee from every staker's earnings"
             correct: false
             feedback: "Fee structures vary by pool. The fundamental difference is liquidity: LSTs can be used in DeFi, while native stake accounts cannot."
         explanation: "Native staking creates a stake account delegated to a single validator. Liquid staking returns an SPL token (like mSOL or jitoSOL) that represents your share of a pool, which can still be traded or used in DeFi protocols while earning rewards."
@@ -58,19 +58,19 @@ blocks:
         multiSelect: false
         options:
           - id: a
-            label: "Picking the validator with the largest total stake to maximize security guarantees"
+            label: "Picking the validator with the largest total stake, since larger pools tend to provide better security for your delegation"
             correct: false
             feedback: "Delegating to the largest validators concentrates stake and weakens decentralization. Spreading stake matters for network health."
           - id: d
-            label: "Always selecting the validator with zero commission, since that guarantees the highest returns"
+            label: "Selecting whichever validator charges zero commission, because lower fees produce higher net returns for delegators"
             correct: false
             feedback: "Zero commission is attractive, but uptime, skip rate, and long-term reliability matter just as much for real yield."
           - id: c
-            label: "Evaluating uptime, commission rates, real yield, and alignment with decentralization goals"
+            label: "Evaluating uptime, commission rates, real yield, and how the choice affects network decentralization overall"
             correct: true
             feedback: "Correct. A well-informed delegation considers performance metrics, fees, actual returns, and the broader impact on network decentralization."
           - id: b
-            label: "Choosing the validator whose name sounds most professional or recognizable"
+            label: "Choosing the validator whose name sounds most professional or recognizable in the Solana community on social media"
             correct: false
             feedback: "Name recognition alone says nothing about performance, uptime, or commitment to the network."
         explanation: "Choosing a validator means evaluating performance (uptime, skip rate), commission rates, real yield (using tools like StakeView), and decentralization impact. Supporting validators outside the superminority helps keep the network healthy."
@@ -79,19 +79,19 @@ blocks:
         multiSelect: false
         options:
           - id: d
-            label: "It is permanently burned as a penalty for leaving the staking pool early"
+            label: "It is burned as a slashing penalty for leaving the staking pool before the lockup schedule expires"
             correct: false
-            feedback: "Solana does not burn staked SOL for unstaking. The only cost is the brief wait period until epoch change."
+            feedback: "Solana does not burn staked SOL for unstaking. The cost is limited to the brief wait period until the next epoch change."
           - id: c
-            label: "It becomes available for withdrawal after the current epoch ends, typically within about two days"
+            label: "It becomes available for withdrawal after the current epoch ends, which on Solana takes about two days from the unstake request"
             correct: true
             feedback: "Correct. Deactivation takes effect at the epoch boundary. Once the epoch changes, the SOL can be withdrawn."
           - id: b
-            label: "It remains locked for a fixed 30-day unbonding period before becoming withdrawable"
+            label: "It remains locked for a fixed 30-day unbonding window before the protocol allows you to withdraw it back to your wallet"
             correct: false
             feedback: "Solana does not use a fixed 30-day unbonding period. The wait is until the next epoch change, roughly two days."
           - id: a
-            label: "It is immediately available in your wallet once you confirm the unstake transaction"
+            label: "It is returned to your wallet balance right away as soon as you confirm and submit the unstake transaction on-chain"
             correct: false
             feedback: "Unstaking on Solana is not instant. There is a cooldown period tied to the epoch boundary."
         explanation: "When you unstake SOL on Solana, the deactivation happens at the next epoch boundary (roughly every two days). After the epoch changes, the SOL becomes available for withdrawal with no slashing penalty."

@@ -16,19 +16,19 @@ blocks:
         multiSelect: false
         options:
           - id: c
-            label: "Register a token name and symbol on a central Solana registry"
+            label: "Register a token name and symbol on a central Solana registry before creating the mint account on-chain"
             correct: false
             feedback: "There is no central registry for token names on Solana. Metadata such as name and symbol are attached to the mint account after creation, either through Metaplex or tools like BlastCtrl."
           - id: b
-            label: "Install the Solana CLI, create a wallet keypair, and fund it with SOL"
+            label: "Install the Solana CLI, create a wallet keypair, and fund it with SOL for transaction fees and rent"
             correct: true
             feedback: "Correct. The Solana CLI provides the spl-token commands, the keypair acts as your identity and signing authority, and SOL covers the transaction fees and rent for the accounts you will create."
           - id: d
-            label: "Write an Anchor program and compile it with the build server"
+            label: "Write an Anchor program from scratch, then compile and deploy it on a build server before minting tokens"
             correct: false
             feedback: "An Anchor program is needed for custom on-chain logic, but creating a standard SPL token only requires the existing Token Program and the spl-token CLI tools."
           - id: a
-            label: "Deploy a smart contract that defines the token logic"
+            label: "Deploy a smart contract that defines the token logic and handles its transfer rules on Solana"
             correct: false
             feedback: "On Solana, you do not deploy your own smart contract to create a fungible token. The Token Program already exists on-chain and handles minting, transfers, and authorities for all SPL tokens."
         explanation: "Creating an SPL token via the CLI requires three prerequisites: the Solana CLI toolchain installed on your machine, a keypair that serves as your wallet and signing authority, and enough SOL to pay for transaction fees and account rent. The Token Program itself is already deployed on Solana and does not need to be written or compiled."
@@ -37,19 +37,19 @@ blocks:
         multiSelect: false
         options:
           - id: a
-            label: "An ATA is the mint account itself, and it stores both the token definition and your balance in one place"
+            label: "An ATA is the mint account itself, storing both the token definition and your balance in one unified account"
             correct: false
             feedback: "The mint account and token accounts are separate. The mint defines the token (supply, decimals, authorities), while an ATA holds a specific wallet's balance for that mint."
           - id: b
-            label: "An ATA is a deterministic per-wallet, per-mint account that holds your token balance, and tokens cannot be credited to a wallet that lacks one"
+            label: "An ATA is a deterministic per-wallet, per-mint account that holds your token balance and must exist before minting"
             correct: true
             feedback: "Correct. Unlike SOL, which lives directly in a wallet, SPL tokens require a dedicated token account for each mint. The ATA is derived deterministically from the wallet address and the mint address, so every wallet has exactly one canonical account per token."
           - id: d
-            label: "An ATA is optional and only needed if you want to send tokens to another wallet, not to hold them yourself"
+            label: "An ATA is optional and needed in outgoing transfers to other wallets but is not required for holding tokens in your own account"
             correct: false
             feedback: "You need an ATA even to hold tokens in your own wallet. Without one, the mint instruction has nowhere to credit the newly minted tokens."
           - id: c
-            label: "An ATA is a temporary escrow that holds tokens during a transfer and is closed automatically afterward"
+            label: "An ATA is a temporary escrow that holds tokens during a transfer and is closed once the transaction finishes"
             correct: false
             feedback: "ATAs are persistent accounts, not temporary escrow. They remain open and hold your balance until you explicitly close them."
         explanation: "On Solana, wallets do not hold SPL tokens directly. Each token balance lives in a separate token account tied to a specific mint. The Associated Token Account is the standard, deterministic address derived from your wallet and the mint, ensuring one canonical account per wallet per token. You must create this account before any tokens can be minted or transferred to you."
@@ -58,19 +58,19 @@ blocks:
         multiSelect: false
         options:
           - id: c
-            label: "No one can ever mint additional tokens, permanently fixing the supply at its current amount"
+            label: "No one can ever mint additional tokens, permanently fixing the supply at its current amount for all future holders"
             correct: true
             feedback: "Correct. Once mint authority is revoked, it cannot be restored. The current supply becomes the permanent maximum, which is why this step is considered a trust signal to token holders."
           - id: a
-            label: "The existing token supply is burned and the mint account is closed permanently"
+            label: "The existing token supply is burned and the mint account is closed, removing the token from circulation"
             correct: false
-            feedback: "Revoking mint authority does not affect existing tokens or close the mint account. It only removes the ability to create new tokens."
+            feedback: "Revoking mint authority does not affect existing tokens or close the mint account. It removes the ability to create new tokens."
           - id: d
-            label: "Ownership of the mint transfers to the Solana Foundation, which manages supply going forward"
+            label: "Ownership of the mint transfers to the Solana Foundation, which then manages supply on behalf of holders"
             correct: false
             feedback: "Revoking mint authority sets it to null. No entity, including the Solana Foundation, gains control. The supply is simply locked."
           - id: b
-            label: "The token becomes transferable on decentralized exchanges for the first time"
+            label: "The token becomes transferable on decentralized exchanges for the first time, enabling public trading activity"
             correct: false
             feedback: "SPL tokens are transferable by default as soon as they are minted. Revoking mint authority has no effect on transferability."
         explanation: "Revoking mint authority permanently removes the ability to create new tokens. The supply at the moment of revocation becomes the fixed maximum. This action is irreversible and is an important trust signal because it guarantees that no one, including the original creator, can inflate the supply later. Similarly, revoking freeze authority ensures no one can freeze token accounts."
@@ -79,19 +79,19 @@ blocks:
         multiSelect: false
         options:
           - id: a
-            label: "They use a completely different token creation mechanism that bypasses the Token Program entirely"
+            label: "They use a different creation mechanism that bypasses the Token Program and builds tokens through a custom contract"
             correct: false
             feedback: "All SPL tokens, whether created through a launchpad or the CLI, are managed by the same on-chain Token Program. Launchpads do not bypass it."
           - id: b
-            label: "They execute the same underlying instructions (create mint, create ATA, mint tokens, set authorities) but wrap them in a user-friendly interface"
+            label: "They run the same on-chain instructions but wrap them in a user-friendly form-based interface"
             correct: true
             feedback: "Correct. Behind every launchpad form is the same sequence of on-chain instructions you performed manually. The launchpad abstracts the CLI steps into buttons and fields, but the blockchain operations are identical."
           - id: c
-            label: "They create tokens on a separate sidechain and then bridge them to Solana mainnet"
+            label: "They create tokens on a separate sidechain and then bridge them back to Solana mainnet after the mint completes"
             correct: false
             feedback: "Launchpads create tokens directly on Solana mainnet (or devnet) using the native Token Program. No sidechain or bridge is involved."
           - id: d
-            label: "They only create token metadata and logos, while the actual minting still requires CLI commands"
+            label: "They handle metadata and logo creation for the token, while the actual minting step still requires CLI commands"
             correct: false
             feedback: "Launchpads handle the full flow: mint creation, supply minting, metadata, and often initial liquidity. They do not leave the minting step to the user."
         explanation: "No-code launchpads are user-friendly wrappers around the same on-chain instructions you executed via the CLI. When you press mint on pump.fun or any other launchpad, it constructs and sends the same create-token, create-account, and mint transactions. Understanding the CLI workflow means you know exactly what those platforms do under the hood, and you can operate independently if a platform is unavailable or lacks an option you need."

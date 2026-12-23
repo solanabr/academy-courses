@@ -16,40 +16,40 @@ blocks:
         multiSelect: false
         options:
           - id: a
-            label: "Buying and holding tokens long-term, waiting for their price to increase"
+            label: "Buying and holding tokens long-term in a personal wallet, waiting for their market price to increase."
             correct: false
             feedback: "That is a buy-and-hold investment strategy, not yield farming. Yield farming involves actively deploying capital into protocols to earn fees, rewards, or interest."
           - id: d
-            label: "Earning tokens by completing social media tasks for DeFi projects"
+            label: "Earning tokens by completing social media tasks and promotional campaigns for DeFi projects."
             correct: false
             feedback: "Social tasks and airdrops are marketing mechanisms, not yield farming. Yield farming requires actually supplying capital to DeFi protocols."
           - id: b
-            label: "Moving capital across DeFi protocols to earn fees, rewards, or interest by providing liquidity or lending"
+            label: "Deploying capital into DeFi protocols to earn fees, rewards, or interest."
             correct: true
             feedback: "Correct. Yield farming is the practice of deploying tokens into liquidity pools, lending markets, or vaults to generate returns beyond simple price appreciation."
           - id: c
-            label: "Mining new tokens by running blockchain validator hardware"
+            label: "Mining new tokens by running validator hardware and securing blockchain consensus."
             correct: false
             feedback: "Running a validator is staking or mining, depending on the consensus mechanism. Yield farming specifically involves deploying capital into DeFi protocols, not operating infrastructure."
-        explanation: "Yield farming is the practice of deploying capital into DeFi protocols — liquidity pools, lending markets, or automated vaults — to earn returns. It gained traction in the summer of 2020 when Compound introduced COMP token rewards. On Solana, yield farming often takes the form of automated vault strategies that move capital across protocols to optimize returns."
+        explanation: "Yield farming is the practice of deploying capital into DeFi protocols, including liquidity pools, lending markets, and automated vaults, to earn returns. It gained traction in the summer of 2020 when Compound introduced COMP token rewards. On Solana, yield farming often takes the form of automated vault strategies that move capital across protocols to optimize returns."
       - id: q2
         prompt: "What is the primary cause of slippage when executing a trade on a DEX?"
         multiSelect: false
         options:
           - id: b
-            label: "The DEX charging a hidden fee on top of the displayed price"
+            label: "The DEX applying a hidden fee on top of the displayed price, quietly raising the final cost of each swap."
             correct: false
             feedback: "DEX fees are displayed separately and are not slippage. Slippage is the difference between the expected price and the actual execution price, driven by liquidity conditions."
           - id: c
-            label: "Limited liquidity depth in the pool relative to the trade size, causing the price to move during execution"
+            label: "Limited pool liquidity relative to the trade size, which causes the price to shift during execution."
             correct: true
             feedback: "Correct. When a pool has limited liquidity and you place a large trade, each unit of the trade executes at a progressively worse price, resulting in slippage."
           - id: a
-            label: "Network congestion causing transactions to arrive late"
+            label: "Network congestion causing transactions to settle late and at an unfavorable price point."
             correct: false
             feedback: "Network congestion can contribute to slippage by delaying confirmation, but the primary cause is the relationship between trade size and available liquidity depth in the pool."
           - id: d
-            label: "The blockchain rounding token amounts to whole numbers"
+            label: "The blockchain rounding token balances to whole numbers during the final settlement step."
             correct: false
             feedback: "Token amounts use high-precision decimals and rounding is negligible. Slippage comes from the pool's price curve shifting as liquidity is consumed during the trade."
         explanation: "Slippage is the difference between the price you expect when initiating a trade and the price you actually receive. It is primarily driven by the depth of liquidity in the pool relative to your trade size. In pools with shallow liquidity, even modest trades can cause significant price movement. DEXes like Raydium let you set a slippage tolerance to cancel trades that move too far from your expected price."
@@ -58,40 +58,40 @@ blocks:
         multiSelect: false
         options:
           - id: c
-            label: "Price impact measures how your specific trade moves the pool price due to its size, while slippage includes broader market movement during execution"
+            label: "Price impact measures how your trade moves the pool price, while slippage accounts for broader market movement."
             correct: true
             feedback: "Correct. Price impact is the deterministic effect your trade has on the pool price based on the constant product formula. Slippage also accounts for external factors like market volatility and other trades landing before yours."
           - id: d
-            label: "Price impact only applies to limit orders, while slippage only applies to market orders"
+            label: "Price impact applies to trades executed against AMM pools regardless of order type, while slippage applies to market orders."
             correct: false
             feedback: "Price impact applies to any trade executed against an AMM pool, regardless of order type. It is about the mechanical effect of your trade on the pool's pricing curve."
           - id: b
-            label: "Slippage is caused by the protocol's fee, while price impact is caused by oracle delays"
+            label: "Slippage is caused by the protocol's fee structure, while price impact is caused by oracle data delivery delays."
             correct: false
             feedback: "Neither definition is correct. Protocol fees are separate from slippage, and oracle delays do not define price impact. Price impact comes from your trade's size relative to pool liquidity."
           - id: a
-            label: "They are the same thing — both refer to getting a worse price than expected"
+            label: "They refer to the same phenomenon: getting a worse execution price than what the interface originally quoted."
             correct: false
             feedback: "While both result in worse execution, they have different causes. Slippage includes external market movement, while price impact is specifically about how your own trade moves the pool price."
-        explanation: "Price impact and slippage are related but distinct. Price impact is deterministic: given the constant product formula (x * y = k), a larger trade relative to pool size moves the price more. If you trade $5,000 into a pool with only $10,000 of total liquidity, your trade alone shifts the price significantly. Slippage is broader — it includes price impact plus any external price movement that happens between when you submit the trade and when it executes."
+        explanation: "Price impact and slippage are related but distinct. Price impact is deterministic: given the constant product formula (x * y = k), a larger trade relative to pool size moves the price more. If you trade $5,000 into a pool with only $10,000 of total liquidity, your trade alone shifts the price significantly. Slippage is broader, as it includes price impact plus any external price movement that happens between when you submit the trade and when it executes."
       - id: q4
         prompt: "What causes impermanent loss for liquidity providers?"
         multiSelect: false
         options:
           - id: d
-            label: "Hackers exploiting a vulnerability in the smart contract and draining a portion of the pool"
+            label: "Hackers exploiting a vulnerability in the smart contract and draining a portion of the pool's reserves."
             correct: false
             feedback: "A smart contract exploit is a security risk, not impermanent loss. Impermanent loss is a normal, expected consequence of how AMMs maintain price balance through token rebalancing."
           - id: b
-            label: "The AMM automatically rebalancing the token ratio as prices change, causing the LP to hold less of the appreciating token than if they had simply held"
+            label: "The AMM rebalancing the token ratio as prices change, causing the LP to hold less of the appreciating token than if they had simply held."
             correct: true
             feedback: "Correct. As one token's price rises, the AMM sells it for the other token to maintain balance. The LP ends up with less of the token that went up, compared to just holding both tokens in a wallet."
           - id: c
-            label: "Inflation of the LP token supply, which dilutes each provider's share of the pool"
+            label: "Inflation of the LP token supply as new depositors enter the pool, diluting each provider's share over time."
             correct: false
             feedback: "LP token supply changes reflect deposits and withdrawals, not inflation. Impermanent loss is caused by the mechanical rebalancing the AMM performs as market prices shift."
           - id: a
-            label: "Protocol fees that are deducted from the liquidity provider's deposited tokens over time"
+            label: "Protocol fees that are deducted from the liquidity provider's deposited tokens and reduce their balance over time."
             correct: false
             feedback: "Fees are earned by LPs, not deducted from them. Impermanent loss comes from the AMM rebalancing the token ratio as prices change, not from fee deductions."
-        explanation: "Impermanent loss occurs because AMMs continuously rebalance the ratio of tokens in a pool to reflect the current market price. If you deposit 1 ETH and 2,000 USDC when ETH is at $2,000, and ETH rises to $4,000, the AMM sells ETH along the way to maintain balance. When you withdraw, you get roughly 0.707 ETH and 2,828 USDC — worth about $5,657. Had you simply held the original tokens, you would have $6,000. The difference is impermanent loss. It is called 'impermanent' because it reverses if prices return to the original ratio."
+        explanation: "Impermanent loss occurs because AMMs continuously rebalance the ratio of tokens in a pool to reflect the current market price. If you deposit 1 ETH and 2,000 USDC when ETH is at $2,000, and ETH rises to $4,000, the AMM sells ETH along the way to maintain balance. When you withdraw, you get roughly 0.707 ETH and 2,828 USDC, worth about $5,657. Had you simply held the original tokens, you would have $6,000. The difference is impermanent loss. It is called 'impermanent' because it reverses if prices return to the original ratio."

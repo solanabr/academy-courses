@@ -16,19 +16,19 @@ blocks:
         multiSelect: false
         options:
           - id: a
-            label: "The money moves directly from your digital wallet to theirs, peer-to-peer"
+            label: "The money moves directly from your digital wallet to their wallet in a true peer-to-peer transaction"
             correct: false
-            feedback: "Despite the peer-to-peer appearance, these services route every transaction through banks and payment processors behind the scenes."
+            feedback: "Despite the peer-to-peer appearance, these services route transactions through banks and payment processors behind the scenes."
           - id: c
-            label: "The service converts your money into a stablecoin, transfers it, then converts it back"
+            label: "The service converts your money into a stablecoin, routes it over a blockchain, then converts it back to cash"
             correct: false
-            feedback: "Traditional digital payment services do not use stablecoins or blockchain technology. They operate entirely on legacy banking infrastructure."
+            feedback: "Traditional digital payment services do not use stablecoins or blockchain technology. They operate on legacy banking infrastructure."
           - id: d
-            label: "Your money is held in an escrow account until the recipient withdraws it to their bank"
+            label: "Your money sits in a temporary escrow account until the recipient manually withdraws it to their bank"
             correct: false
             feedback: "While some services hold balances temporarily, the key point is that the entire flow depends on traditional banking infrastructure, not a new system."
           - id: b
-            label: "The service talks to your bank, your bank talks to their bank, and the money moves through traditional banking rails"
+            label: "Your bank sends the payment to their bank through traditional banking rails behind the app"
             correct: true
             feedback: "Correct. Digital wallets like Venmo and PayPal are interfaces for the existing financial system. The underlying rails, delays, and institutional dependencies are still there."
         explanation: "Digital wallets like Venmo, PayPal, and Apple Pay are user-friendly interfaces layered on top of the same banking infrastructure that has existed for decades. Every transaction still routes through banks and payment processors, inheriting their fees, delays, and geographic restrictions."
@@ -37,40 +37,40 @@ blocks:
         multiSelect: false
         options:
           - id: c
-            label: "With a bank, an institution controls access to your funds; with self-custody, you hold the keys and no intermediary can intervene"
+            label: "In banking, an institution controls your funds; in self-custody, you hold the keys with no middleman"
             correct: true
-            feedback: "Correct. Self-custody means no institution holds your funds, can freeze your account, or can deny you access. You control the keys, and that control is absolute in both directions — no one can help you if you lose them."
+            feedback: "Correct. Self-custody means no institution holds your funds, can freeze your account, or can deny you access. You control the keys, and that control works in both directions: no one can help you if you lose them."
           - id: d
-            label: "Bank accounts use centralized servers while crypto wallets use decentralized ones"
+            label: "Banks use centralized servers managed by the institution, while crypto wallets rely on decentralized network infrastructure"
             correct: false
             feedback: "While the infrastructure differs, the core philosophical shift is about custody: who controls access to your money, not where the servers are."
           - id: a
-            label: "Bank accounts earn interest while crypto wallets do not"
+            label: "Banks pay interest on deposits, while crypto wallets produce no built-in yield on their own"
             correct: false
             feedback: "Some DeFi protocols offer yield on crypto holdings. The fundamental difference is about custody and control, not interest rates."
           - id: b
-            label: "Bank accounts are insured by the government while crypto wallets have no insurance"
+            label: "Banks carry government deposit insurance for account holders, while crypto wallets provide no comparable safety net"
             correct: false
             feedback: "While insurance is a practical difference, it is not the core philosophical shift. The deeper change is about who holds custody of your funds."
         explanation: "The deepest difference is custody. A bank retains significant power over your deposits — it can freeze accounts, impose limits, or even collapse. A self-custody wallet puts you in absolute control: no institution can touch your funds, but no one can recover them for you either. Self-custody is freedom and responsibility in equal measure."
       - id: q3
-        prompt: "In traditional finance, trust is centralized — you trust the bank, the regulator, and the insurer. Where does trust live in a crypto wallet system?"
+        prompt: "In traditional finance, trust is centralized: you trust the bank, the regulator, and the insurer. Where does trust live in a crypto wallet system?"
         multiSelect: false
         options:
           - id: d
-            label: "Trust lives with the miners and validators who can reverse fraudulent transactions"
+            label: "Trust lives with the miners and validators who process transactions and can reverse ones they consider fraudulent"
             correct: false
-            feedback: "Validators secure the network but cannot reverse transactions at will. The trust model is broader — it includes the consensus mechanism, the code, and the user."
+            feedback: "Validators secure the network but do not reverse transactions at will. The trust model is broader: it includes the consensus mechanism, the code, and the user."
           - id: c
-            label: "Trust is distributed: you trust the consensus mechanism, the smart contract code, and yourself to manage your keys"
+            label: "You trust the consensus mechanism, the smart contract code, and your own ability to secure your keys"
             correct: true
             feedback: "Correct. In crypto, trust is spread across the network's consensus, the code that executes transactions, and your own ability to secure your keys. Each element can fail, but the risk sits with the individual rather than with institutions."
           - id: b
-            label: "Trust lives with the wallet provider who built the app"
+            label: "Trust lives with the wallet provider who built the application, since they maintain the code you rely on"
             correct: false
-            feedback: "With a non-custodial wallet, the provider does not hold your keys. You are trusting the network, the code, and yourself — not the app maker."
+            feedback: "With a non-custodial wallet, the provider does not hold your keys. You are trusting the network, the code, and yourself, not the app maker."
           - id: a
-            label: "Trust is eliminated entirely because the code is trustless"
+            label: "Trust is not needed in this model because blockchain code is designed to operate without requiring it from users"
             correct: false
-            feedback: "No system is truly trustless. Crypto shifts where trust lives — it does not remove the need for it."
+            feedback: "No system is truly trustless. Crypto shifts where trust lives; it does not remove the need for it."
         explanation: "Crypto does not eliminate trust; it redistributes it. Instead of trusting a chain of institutions (bank, regulator, insurer), you trust the network's consensus mechanism to validate transactions honestly, the smart contract code to execute as written, and yourself to manage your keys. Neither model is perfect — centralized trust can fail through corruption or collapse, and distributed trust can be exploited through code vulnerabilities or user error."

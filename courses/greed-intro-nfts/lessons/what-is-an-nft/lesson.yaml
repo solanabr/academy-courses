@@ -16,40 +16,40 @@ blocks:
         multiSelect: false
         options:
           - id: d
-            label: "The token cannot be transferred between different wallets"
+            label: "The token is locked to a single wallet and the protocol prevents any transfer to another address"
             correct: false
             feedback: "NFTs are transferable. Non-fungible refers to uniqueness, not to restrictions on movement between wallets."
           - id: c
-            label: "The token is backed by a physical asset stored in a vault"
+            label: "The token is backed by a physical asset stored in a secure vault and redeemable on demand"
             correct: false
             feedback: "Some tokens reference physical assets, but that describes asset-backing, not fungibility. Non-fungibility refers to uniqueness."
           - id: b
-            label: "Each token is unique and cannot be swapped equally for another"
+            label: "Each token is unique and not interchangeable one-for-one with any other token"
             correct: true
             feedback: "Correct. Non-fungible means each token carries its own identity, metadata, and ownership history."
           - id: a
-            label: "The token can be divided into smaller fractions for trading"
+            label: "The token can be divided into smaller decimal fractions and traded in partial amounts on exchanges"
             correct: false
             feedback: "Divisibility is a property of fungible tokens. Non-fungible tokens are distinct whole units that cannot be interchanged one-for-one."
-        explanation: "Non-fungible means each token is one of a kind. Unlike fungible tokens such as SOL or USDC, where any unit is identical to another, each NFT has its own on-chain identifier, ownership record, and metadata."
+        explanation: "Non-fungible means each token is one of a kind. Unlike fungible tokens such as SOL or USDC, where any unit is identical to another, each NFT has a distinct on-chain identifier, ownership record, and metadata."
       - id: q2
         prompt: "What problem did NFTs originally set out to solve?"
         multiSelect: false
         options:
           - id: c
-            label: "Proving ownership of digital work so creators could control and earn from it"
+            label: "Proving verifiable ownership of digital work so creators could control distribution and earn royalties"
             correct: true
             feedback: "Correct. Kevin McCoy and Anil Dash built the first NFT prototype specifically to give artists verifiable ownership of their digital creations."
           - id: a
-            label: "Reducing the cost of blockchain transaction fees"
+            label: "Reducing blockchain transaction fees by batching multiple transfers into one on-chain record"
             correct: false
             feedback: "Transaction fees are a network concern, not an ownership concern. NFTs were created to prove who owns a specific digital item."
           - id: b
-            label: "Replacing centralized social media platforms"
+            label: "Replacing centralized social media platforms with decentralized content networks where token holders govern moderation policies"
             correct: false
             feedback: "While NFTs can interact with social platforms, they were invented to solve digital ownership, not to replace social media."
           - id: d
-            label: "Encrypting private messages between blockchain users"
+            label: "Encrypting private messages between blockchain users so that communication stays hidden"
             correct: false
             feedback: "Encrypted messaging is a separate technology. NFTs address provable ownership, not communication privacy."
         explanation: "NFTs were invented to solve the digital ownership problem. Before NFTs, there was no reliable way to prove who owned a specific digital file. The first prototype in 2014 aimed to give creators verifiable ownership and a path to earn from their work."
@@ -58,19 +58,19 @@ blocks:
         multiSelect: false
         options:
           - id: d
-            label: "Generating staking rewards for token holders each epoch"
+            label: "Generating staking rewards for fungible token holders during each validator epoch on a proof-of-stake chain"
             correct: false
             feedback: "Staking rewards come from the network's consensus mechanism for fungible tokens, not from non-fungible token ownership."
           - id: c
-            label: "Automatically increasing a blockchain's transaction throughput"
+            label: "Increasing a blockchain's transaction throughput by compressing block data and reducing latency"
             correct: false
             feedback: "Network throughput depends on the blockchain's architecture and consensus design, not on NFTs."
           - id: a
-            label: "Mining new cryptocurrency coins on a proof-of-work network"
+            label: "Mining new cryptocurrency coins by contributing computational power to a proof-of-work consensus protocol"
             correct: false
             feedback: "Mining is a consensus mechanism for securing blockchains, not a use case for NFTs."
           - id: b
-            label: "Tokenizing property deeds to transfer real estate ownership on-chain"
+            label: "Tokenizing property deeds so that real estate ownership can be verified and transferred on-chain"
             correct: true
             feedback: "Correct. Projects like Propy have used NFTs to represent property deeds, enabling legally recognized real estate transfers on-chain."
         explanation: "NFTs extend far beyond digital art. Tokenized real estate, in-game assets, music royalty shares, identity domains like .sol, and authentication certificates for luxury goods are all working applications of NFT technology."
@@ -79,19 +79,19 @@ blocks:
         multiSelect: false
         options:
           - id: b
-            label: "They prevent anyone from reselling the NFT without creator approval"
+            label: "They block any resale of the NFT until the original creator grants explicit approval for the transfer"
             correct: false
             feedback: "Most NFTs can be freely resold. Royalties are a revenue mechanism, not a resale restriction."
           - id: a
-            label: "They automatically send a percentage of each secondary sale back to the creator"
+            label: "They encode a percentage so that each secondary-market sale sends a share of the proceeds back to the creator"
             correct: true
             feedback: "Correct. A royalty percentage is encoded in the smart contract and can pay the creator on every resale."
           - id: d
-            label: "They require the buyer to pay a subscription fee to the creator"
+            label: "They require the buyer to pay a recurring subscription fee to the creator after purchasing the token"
             correct: false
             feedback: "NFT royalties are triggered by resales, not by recurring subscription charges."
           - id: c
-            label: "They store the creator's bank account details for direct deposit"
+            label: "They store the creator's traditional bank account details on-chain so marketplaces can send direct deposits"
             correct: false
             feedback: "Blockchain royalties are paid to wallet addresses, not bank accounts. No traditional banking details are stored on-chain."
         explanation: "NFT smart contracts can encode a royalty percentage that sends a share of every secondary sale back to the original creator's wallet. This mechanism exists on-chain, though enforcement depends on whether marketplaces honor it."

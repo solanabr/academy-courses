@@ -16,40 +16,40 @@ blocks:
         multiSelect: false
         options:
           - id: b
-            label: "The process of combining multiple blockchains into a single network"
+            label: "The process of combining multiple independent blockchains into a single unified network with shared state."
             correct: false
             feedback: "That describes cross-chain interoperability, not composability. Composability refers to protocols on the same chain plugging into one another."
           - id: a
-            label: "The ability of one protocol to interact with and build on top of another protocol permissionlessly"
+            label: "One protocol calling another's smart contract functions without needing permission."
             correct: true
             feedback: "Correct. Composability means protocols can call each other's smart contracts without special permission, allowing them to stack like building blocks."
           - id: d
-            label: "A security standard that all DeFi protocols must follow to get listed on exchanges"
+            label: "A security certification standard that DeFi protocols follow before they can be listed on major exchanges."
             correct: false
             feedback: "There is no universal listing standard called composability. The term refers to the ability of protocols to permissionlessly integrate with each other."
           - id: c
-            label: "A governance mechanism that lets token holders vote on protocol upgrades"
+            label: "A governance mechanism that lets token holders propose and vote on upcoming protocol upgrades on-chain."
             correct: false
             feedback: "That describes DAO governance. Composability is about how protocols interact technically, not about how decisions are made."
-        explanation: "Composability is the ability of DeFi protocols to interact with one another on-chain without requiring permission. Because smart contracts expose standardized functions, any protocol can call another's deposit, swap, or borrow functions directly. This is why DeFi is often compared to building with Lego blocks — each protocol is a reusable piece that can be stacked and combined."
+        explanation: "Composability is the ability of DeFi protocols to interact with one another on-chain without requiring permission. Because smart contracts expose standardized functions, any protocol can call another's deposit, swap, or borrow functions directly. This is why DeFi is often compared to building with Lego blocks, where each protocol is a reusable piece that can be stacked and combined."
       - id: q2
         prompt: "Which of the following is an example of simple composability?"
         multiSelect: false
         options:
           - id: d
-            label: "A user swaps SOL for USDC on a single DEX"
+            label: "A user swaps SOL for USDC on a single decentralized exchange without involving any other protocol or service."
             correct: false
             feedback: "A single swap on one DEX uses just one protocol. Composability involves multiple protocols interacting, where the output of one feeds into another."
           - id: c
-            label: "A user bridges tokens from Solana to Ethereum and back"
+            label: "A user bridges tokens from Solana to Ethereum using cross-chain infrastructure and then bridges them back."
             correct: false
             feedback: "Bridging involves cross-chain infrastructure, not on-chain composability between protocols on the same chain."
           - id: a
-            label: "A user manually transfers tokens between two wallets on the same chain"
+            label: "A user manually transfers tokens between two wallets on the same chain without interacting with any protocol."
             correct: false
             feedback: "A wallet-to-wallet transfer is a basic transaction, not composability. Composability involves one protocol's output feeding into another protocol."
           - id: b
-            label: "A user deposits USDC into a lending protocol, receives a yield-bearing token, and uses that token as collateral in another protocol"
+            label: "A user deposits into a lending protocol, receives a yield-bearing receipt, and stakes it as collateral elsewhere."
             correct: true
             feedback: "Correct. The output of one protocol (the yield-bearing token) becomes the input of another, which is the core pattern of composability."
         explanation: "Simple composability follows a straightforward chain: Protocol A produces an output token, and Protocol B accepts it as an input. Depositing USDC into a lending protocol like Kamino yields a receipt token, and that token can then be used as collateral or deposited into yet another protocol. Each step builds on the last."
@@ -58,40 +58,40 @@ blocks:
         multiSelect: false
         options:
           - id: a
-            label: "A centralized server that batches user requests and sends them together"
+            label: "A centralized server that batches user requests and routes them to the blockchain as a single ordered payload."
             correct: false
             feedback: "Atomic execution comes from the blockchain runtime, not from a centralized server. The key is that smart contracts can call other smart contracts within one transaction."
           - id: d
-            label: "Layer-2 rollups that compress multiple transactions into one"
+            label: "Layer-2 rollups that compress multiple independent transactions into a single on-chain settlement batch."
             correct: false
-            feedback: "Layer-2 rollups batch transactions for scalability, but that is different from atomic composability. Atomic execution means multiple protocol interactions happen within one on-chain transaction — all succeed or all fail together."
+            feedback: "Layer-2 rollups batch transactions for scalability, but that is different from atomic composability. Atomic execution means multiple protocol interactions happen within one on-chain transaction, so they all succeed or all fail together."
           - id: c
-            label: "Oracle networks that synchronize data across all protocols simultaneously"
+            label: "Oracle networks that synchronize external price data across participating protocols in real time."
             correct: false
             feedback: "Oracles provide external data to smart contracts, but they do not enable atomic execution. Atomicity comes from multiple contract calls being bundled into one transaction."
           - id: b
-            label: "Smart contracts that expose standardized functions, allowing any contract to call another within the same transaction"
+            label: "Smart contracts with public entry points that other programs can invoke within a single transaction."
             correct: true
             feedback: "Correct. Because smart contracts expose functions like deposit(), swap(), and borrow(), other contracts can invoke them in sequence within a single atomic transaction."
-        explanation: "Smart contracts on Solana and other blockchains expose standardized functions that any other smart contract can call. This allows a single transaction to bundle multiple actions — deposit into a pool, stake the LP token, claim rewards, and reinvest — all atomically. If any step fails, the entire transaction reverts, eliminating intermediate risk between steps."
+        explanation: "Smart contracts on Solana and other blockchains expose standardized functions that any other smart contract can call. This allows a single transaction to bundle multiple actions, such as depositing into a pool, staking the LP token, claiming rewards, and reinvesting, all atomically. If any step fails, the entire transaction reverts, eliminating intermediate risk between steps."
       - id: q4
         prompt: "What is the primary risk that composability introduces to DeFi?"
         multiSelect: false
         options:
           - id: d
-            label: "Protocols can steal tokens from each other because they have unrestricted access"
+            label: "Protocols stealing tokens from each other by exploiting unrestricted cross-contract access."
             correct: false
             feedback: "Composability does not grant unrestricted access to funds. Protocols interact through defined smart contract functions with their own permissions. The risk is shared dependency, not direct theft between protocols."
           - id: a
-            label: "Higher gas fees because composable transactions require more computation"
+            label: "Higher gas fees because composable transactions require more computational steps per call."
             correct: false
             feedback: "While composable transactions can cost more in fees, that is a cost consideration, not the primary systemic risk. The real danger is cascading failures across dependent protocols."
           - id: c
-            label: "Cascading failures — if a base protocol fails, every protocol built on top of it is affected"
+            label: "Cascading failures: when a base protocol fails, every protocol built on top of it is affected."
             correct: true
             feedback: "Correct. When protocols depend on each other, a vulnerability or failure in one layer can ripple through the entire stack. Trusting a vault means trusting every protocol it interacts with."
           - id: b
-            label: "Slower transaction speeds because protocols must wait for each other"
+            label: "Slower transaction speeds because protocols need to wait for each other to settle."
             correct: false
             feedback: "Composable actions happen atomically within a single transaction, so there is no waiting between protocols. The core risk is dependency, not speed."
-        explanation: "Composability creates dependency chains. When a vault deposits into a liquidity pool, which relies on an oracle for pricing, which uses a token standard for compatibility — a failure at any layer can cascade upward. If the oracle feeds bad data, the pool misprices, the vault loses value, and every user of that vault is affected. Understanding composability means understanding where risk lives in the stack."
+        explanation: "Composability creates dependency chains. When a vault deposits into a liquidity pool, which relies on an oracle for pricing, which uses a token standard for compatibility, a failure at any layer can cascade upward. If the oracle feeds bad data, the pool misprices, the vault loses value, and every user of that vault is affected. Understanding composability means understanding where risk lives in the stack."
