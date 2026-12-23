@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-inverse); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:600px;height:560px;bottom:-320px;right:-200px;border-radius:50% 38% 62% 44% / 48% 56% 50% 58%;background:#008b4c;opacity:0.45;"></div>
+  <div style="position:absolute;width:500px;height:480px;left:-200px;top:80px;border-radius:44% 52% 48% 56% / 58% 46% 54% 42%;background:#306c40;opacity:0.45;"></div>
+  <div style="position:absolute;width:300px;height:300px;top:-160px;right:300px;border-radius:50%;background:#ffd23f;opacity:0.12;"></div>
+</div>
+<div class="viz">
+<style>
+  .banner-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .banner-eyebrow {
+    font-family: var(--font-display);
+    font-stretch: var(--display-stretch);
+    font-weight: var(--weight-bold);
+    font-size: 22px;
+    letter-spacing: var(--tracking-caps);
+    text-transform: uppercase;
+    color: var(--stbr-yellow);
+  }
+  .banner-title {
+    font-family: var(--font-display);
+    font-stretch: var(--display-stretch);
+    font-weight: var(--weight-black);
+    font-size: 96px;
+    line-height: 1.0;
+    letter-spacing: var(--tracking-tight);
+    color: var(--text-on-dark);
+    margin: 0;
+  }
+  .banner-subtitle {
+    font-family: var(--font-body);
+    font-weight: var(--weight-regular);
+    font-size: var(--text-xl);
+    line-height: var(--leading-normal);
+    color: var(--stbr-ink-300);
+    max-width: 720px;
+    margin-top: 8px;
+  }
+  .banner-pills {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+  }
+  .banner-pill {
+    font-family: var(--font-display);
+    font-stretch: var(--display-stretch);
+    font-weight: var(--weight-semibold);
+    font-size: var(--text-sm);
+    letter-spacing: var(--tracking-wide);
+    text-transform: uppercase;
+    color: var(--text-on-dark);
+    border: var(--border-thin) solid rgba(245,232,202,0.2);
+    border-radius: var(--radius-pill);
+    padding: 8px 20px;
+  }
+  .banner-accent-line {
+    width: 80px;
+    height: 4px;
+    background: var(--stbr-yellow);
+    border-radius: var(--radius-pill);
+    margin-top: 4px;
+  }
+</style>
+  <div class="banner-layout">
+    <div class="banner-eyebrow">GREED Academy</div>
+    <div class="banner-accent-line"></div>
+    <h1 class="banner-title">Introduction<br>to DeFi</h1>
+    <div class="banner-subtitle">Decentralized finance from liquidity pools to cross-chain bridges</div>
+    <div class="banner-pills">
+      <span class="banner-pill">6 Lessons</span>
+      <span class="banner-pill">Beginner</span>
+      <span class="banner-pill">Solana</span>
+    </div>
+  </div>
+</div>
+</body></html>

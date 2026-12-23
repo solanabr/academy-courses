@@ -272,7 +272,7 @@ async function shot(browser, html, out, quality) {
 
 (async () => {
   const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined });
-  await shot(browser, BANNER, path.join(COURSE, "assets/banner.webp"), 90);
+  await shot(browser, BANNER, path.join(COURSE, "visual-src/legacy/banner.webp"), 90);
   for (const [i, [slug, title, sub, items]] of CARDS.entries()) {
     await shot(browser, card(i + 1, title, sub, items), path.join(COURSE, `lessons/${slug}/assets/card-aula-${i + 1}.webp`), 90);
   }
