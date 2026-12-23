@@ -35,7 +35,7 @@ Both can result in total loss for participants, but only one involves deliberate
 
 The GREED Academy's own origin story illustrates these dynamics. The original GREED token was created with no purpose, no whitepaper, and no roadmap -- deliberately. Despite having zero substance, participants rushed to interact with it, signing transactions on unknown websites and granting permissions to unreviewed contracts. The experiment proved that FOMO can completely override basic security awareness.
 
-In the NFT space, projects like Astrals leveraged celebrity association to generate hype without delivering a viable product. Jungle Cats rode the "Tiger King" wave to pump interest in a collection that collapsed once the novelty faded. These patterns repeat across tokens, NFTs, and even entire Layer 1 blockchains.
+In the NFT space, Astrals is a well-known example of celebrity hype. Shaquille O'Neal promoted the Solana collection, and buyers later brought a class action. He settled for $11 million without admitting wrongdoing, and a court approved the settlement in April 2025. A famous name is not evidence that a project will last. Hype patterns repeat across tokens, NFTs, and even entire Layer 1 blockchains.
 
 ## Protecting Yourself
 

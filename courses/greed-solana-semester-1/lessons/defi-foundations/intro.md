@@ -29,7 +29,7 @@ The DeFi ecosystem contains several categories of protocols, each serving a dist
 - **Decentralized Exchanges (DEXs)** -- Platforms for trading tokens without centralized intermediaries. AMM-based DEXs like Raydium and Orca use liquidity pools, while order-book DEXs like OpenBook match buyers and sellers directly.
 - **Lending and Borrowing** -- Protocols like Kamino and Save (formerly Solend) let you deposit assets to earn interest or borrow against collateral.
 - **Yield Farming and Aggregation** -- Platforms like Lulo aggregate yield across multiple protocols to optimize returns.
-- **Liquid Staking** -- Covered in the previous lesson: protocols that issue tradeable tokens representing staked SOL.
+- **Liquid Staking** -- Covered in the Staking and Validators lesson: protocols that issue tradeable tokens representing staked SOL.
 - **Derivatives and Prediction Markets** -- Platforms for trading futures, options, and event outcomes.
 
 ## DeFi on Solana
@@ -37,7 +37,7 @@ The DeFi ecosystem contains several categories of protocols, each serving a dist
 Solana's high speed and low fees make it an attractive chain for DeFi. Key protocols include:
 
 - **Jupiter** -- The leading DEX aggregator, routing swaps across multiple platforms for the best rates.
-- **Raydium** -- A major DEX combining AMM and order-book features.
+- **Raydium** -- A major DEX built on liquidity pools. It also offers perpetuals.
 - **Orca** -- A user-friendly DEX popular with newcomers.
 - **Kamino Finance** -- Automated yield optimization for liquidity providers.
 - **Marinade Finance** -- Liquid staking with mSOL, usable across DeFi while earning staking rewards.

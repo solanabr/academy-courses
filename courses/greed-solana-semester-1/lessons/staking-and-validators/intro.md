@@ -23,7 +23,7 @@ Validators earn revenue in three ways: commission on inflation rewards distribut
 
 There are two main ways to stake on Solana:
 
-**Native Staking** is the straightforward approach. You create a stake account, delegate it to a validator, and earn rewards that auto-compound at the end of each epoch (about 26 hours in December 2026). Your wallet owns the stake account directly, and you can split, merge, or redelegate it at any time. Native staking carries minimal risk -- the worst that happens is lower rewards if your validator underperforms.
+**Native Staking** is the straightforward approach. You create a stake account, delegate it to a validator, and earn rewards that auto-compound at the end of each epoch (about 26 hours in December 2026). Your wallet owns the stake account directly, and you can split it, merge it, or move it to another validator. To move it, you deactivate the stake, wait for the epoch to end, and then delegate again. Native staking carries minimal risk -- the worst that happens is lower rewards if your validator underperforms.
 
 ![Native staking vs liquid staking comparison](assets/v02-staking-types.webp)
 

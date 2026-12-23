@@ -31,7 +31,7 @@ blocks:
             label: "The bridge directly transfers SOL across both chains using a shared validator set, with no locking or minting."
             correct: false
             feedback: "Blockchains do not share state directly. A bridge must lock or escrow assets on one side and issue a representation on the other to move value across chains."
-        explanation: "Bridges work by locking the original asset in a smart contract on the source chain and minting an equivalent wrapped token on the destination chain. To return, the wrapped token is burned and the originals are released. This lock-mint-burn-release cycle is the core mechanism behind protocols like Wormhole and deBridge."
+        explanation: "A lock-and-mint bridge works by locking the original asset in a smart contract on the source chain and minting an equivalent wrapped token on the destination chain. To return, the wrapped token is burned and the originals are released. This lock-mint-burn-release cycle is the classic bridge design. Some newer bridges use solvers or liquidity pools instead."
       - id: q2
         prompt: "What does liquidity fragmentation mean in a multichain DeFi context?"
         multiSelect: false

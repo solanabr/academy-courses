@@ -16,7 +16,7 @@ Before starting, make sure you have the following:
 
 - A computer that can run a terminal (macOS, Linux, or Windows with WSL)
 - Basic familiarity with navigating directories using commands like `cd` and `ls`
-- A small amount of SOL to cover transaction fees (around 0.01 SOL is sufficient)
+- About 0.03 SOL. This covers transaction fees, rent for the new accounts, and the 0.01 SOL that Metaplex charges when you add metadata in Step 7 (figures from December 2026)
 - A stable internet connection
 - An understanding that every step below runs on mainnet: it spends real SOL, and the actions are final
 
@@ -64,7 +64,7 @@ You can verify the result with `spl-token accounts`, which lists all token accou
 
 The on-chain mint account stores only the technical parameters: supply, decimals, and authorities. Human-readable information like the token's name, symbol, description, and logo image are stored as metadata.
 
-Tools like BlastCtrl provide a web interface where you enter your mint address and fill in the metadata fields: name, symbol, description, external URL, and an image. Connect the wallet that holds the mint authority, which is the keypair from Step 2. The tool writes this metadata to the chain, and wallets and explorers can then display your token with its proper branding instead of a raw address.
+Tools like BlastCtrl provide a web interface where you enter your mint address and fill in the metadata fields: name, symbol, description, external URL, and an image. Connect the wallet that holds the mint authority, which is the keypair from Step 2. If you need to import that keypair, do it only inside your wallet app. Never paste a private key or seed phrase into a website. The tool writes this metadata to the chain, and wallets and explorers can then display your token with its proper branding instead of a raw address.
 
 Do this before you touch the authorities in Step 8. Creating metadata needs the mint authority, so a token whose mint authority is already revoked can no longer get a name or a logo.
 

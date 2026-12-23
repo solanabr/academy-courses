@@ -46,7 +46,7 @@ Understanding the progression from AMMs to CLMMs to DLMMs helps you choose the r
 
 ## DeFi vs Traditional Banking
 
-The yield difference between DeFi and traditional banking is striking. A typical savings account at a traditional bank offers 0.01% to 0.50% annual interest. DeFi lending protocols like Aave and Kamino regularly offer 5% to 10% or more in APY, and liquidity provision on active pools can yield even higher.
+DeFi often pays more than a basic savings account. A typical savings account at a traditional bank offers 0.01% to 0.50% annual interest. In December 2026, the main stablecoin pools on Aave, a large lending protocol, paid about 3% to 4% a year. Other pools pay more, usually with more risk. These rates move every day, so check the current rate before you deposit.
 
 Why the gap? Traditional banks carry enormous overhead: physical branches, employees, regulatory compliance, and a chain of intermediaries that each takes a cut. DeFi protocols are lean smart contracts. They connect depositors directly to the economic activity generating returns, with no middlemen skimming from the spread. Part of the gap also pays for risk: a bank deposit is usually insured, and a DeFi deposit is not.
 
@@ -58,4 +58,4 @@ Beyond yield, DeFi offers transparency -- you can verify every transaction on-ch
 - **Standard AMMs** are simple and passive but capital inefficient, spreading liquidity from zero to infinity.
 - **CLMMs** (Raydium, Orca) let LPs concentrate capital in specific price ranges for higher fee earnings, at the cost of active management.
 - **DLMMs** (Meteora on Solana) place liquidity in price bins and raise fees when the market is volatile. You still have to rebalance when the price leaves your bins.
-- DeFi can offer significantly higher yields than traditional banking by eliminating intermediary overhead, but these higher returns carry risks that bank deposits do not.
+- DeFi can offer higher yields than a basic savings account by eliminating intermediary overhead, but these higher returns carry risks that bank deposits do not.

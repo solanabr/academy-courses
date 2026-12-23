@@ -6,7 +6,7 @@ Cross-chain DeFi refers to the protocols and infrastructure that let users move 
 
 ## How Bridges Work
 
-Bridges are the most common cross-chain infrastructure. Their core mechanism follows a lock-mint-burn-release cycle.
+Bridges are the most common cross-chain infrastructure. The classic design follows a lock-mint-burn-release cycle.
 
 ![Bridge mechanics flowchart showing lock, mint, burn, and release steps](assets/v01-bridge-mechanics.webp)
 
@@ -23,9 +23,9 @@ Bridges are the most common cross-chain infrastructure. Their core mechanism fol
 2. The bridge confirms the burn event.
 3. The original tokens are released from the lock contract on Chain A.
 
-Prominent bridge protocols include Wormhole, deBridge, Stargate, and Synapse. Each uses a different validator design, but the fundamental lock-and-mint model is shared.
+Prominent bridge protocols include Wormhole, deBridge, Stargate, and Synapse. Each uses a different design, and not all of them lock and mint. On deBridge, for example, independent solvers can pay you the asset on the destination chain, so no wrapped token is created.
 
-The critical point is custody: the bridge smart contract holds the original tokens that back every wrapped version. If that contract is compromised or its validator set is corrupted, the wrapped tokens lose their backing entirely.
+With lock-and-mint, the critical point is custody: the bridge smart contract holds the original tokens that back every wrapped version. If that contract is compromised or its validator set is corrupted, the wrapped tokens lose their backing entirely.
 
 ## Messaging Layers
 
@@ -69,7 +69,7 @@ This is powerful for user experience but introduces layered dependencies. Each s
 
 ## Key Takeaways
 
-- **Bridges use a lock-mint-burn-release cycle** to move assets between chains, with the bridge contract acting as custodian of the original tokens.
+- **Many bridges use a lock-mint-burn-release cycle** to move assets between chains, with the bridge contract acting as custodian of the original tokens.
 - **Messaging layers** like LayerZero and Axelar transmit arbitrary data, enabling cross-chain governance and coordinated strategies beyond simple token transfers.
 - **Liquidity fragmentation** is an inherent consequence of multichain expansion: the same asset split across chains and wrapped versions means thinner pools everywhere.
 - **Security risk scales with custody.** Bridges hold large pools of locked value, making them high-priority targets. The Ronin hack is a case study in what happens when validator keys are compromised.

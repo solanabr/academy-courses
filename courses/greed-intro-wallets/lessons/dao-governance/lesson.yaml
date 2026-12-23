@@ -20,9 +20,9 @@ blocks:
             correct: false
             feedback: "Voting uses the wallet's existing private key to sign the vote transaction. No special voting key is generated."
           - id: b
-            label: "The wallet proves token ownership through a cryptographic signature, and the governance token balance always determines the voting weight."
+            label: "The wallet proves token ownership through a cryptographic signature, and the governance token balance usually determines the voting weight."
             correct: true
-            feedback: "Correct. The wallet signs a transaction that records the vote on-chain, and the voting weight is proportional to the governance tokens held."
+            feedback: "Correct. The wallet signs a transaction that records the vote on-chain, and in most DAOs the voting weight is proportional to the governance tokens held. Some DAOs use NFT votes or quadratic voting instead."
           - id: c
             label: "The wallet sends the governance tokens to the DAO treasury as a deposit before the user is allowed to cast a vote."
             correct: false

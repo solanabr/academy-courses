@@ -33,7 +33,7 @@ blocks:
             feedback: "Correct. Phishing sites disguise malicious approval requests as harmless actions like claiming airdrops. Once signed, the attacker can drain the approved tokens."
         explanation: "Phishing is the most common attack vector in crypto. Attackers create fake websites that mimic real projects and trick users into signing transactions that grant unlimited token approvals. The signed transaction is final and irreversible. Legitimate projects never ask you to claim anything through Discord DMs."
       - id: q2
-        prompt: "Three months ago, a user approved a DeFi protocol to spend their USDC. They have not interacted with that protocol since. Today the protocol's smart contract is exploited by an attacker. What is the user's risk?"
+        prompt: "Three months ago, a user gave a DeFi protocol an unlimited approval to spend their USDC. They have not interacted with that protocol since. Today the protocol's smart contract is exploited by an attacker. What is the user's risk?"
         multiSelect: false
         options:
           - id: d

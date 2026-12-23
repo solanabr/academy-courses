@@ -18,7 +18,7 @@ blocks:
           - id: b
             label: "It cryptographically signs a challenge message with your private key, proving you control the associated on-chain address."
             correct: true
-            feedback: "Correct. Every time you connect to a dApp, your wallet signs a challenge message. The signature proves ownership of the address without revealing the private key."
+            feedback: "Correct. When a dApp asks you to sign in, your wallet signs a challenge message. The signature proves ownership of the address without revealing the private key. Connecting on its own only shares your public address."
           - id: c
             label: "It transmits a copy of your seed phrase to the dApp so the application can verify your account ownership."
             correct: false
