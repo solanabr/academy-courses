@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+
+  .compare-row {
+    display: flex;
+    gap: 40px;
+    margin-top: 32px;
+  }
+  .compare-card {
+    flex: 1;
+    border: var(--border-bold) solid var(--border-strong);
+    border-radius: var(--radius-xl);
+    padding: 36px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .card-mutable {
+    background: rgba(0,139,76,0.08);
+    border-color: var(--stbr-emerald);
+  }
+  .card-immutable {
+    background: rgba(255,210,63,0.10);
+    border-color: var(--stbr-yellow-700);
+  }
+  .card-header {
+    font-family: var(--font-display);
+    font-stretch: var(--display-stretch);
+    font-weight: var(--weight-extrabold);
+    font-size: var(--text-2xl);
+    color: var(--text-primary);
+    text-align: center;
+    padding-bottom: 12px;
+    border-bottom: var(--border-hair) solid var(--border-subtle);
+  }
+  .card-section-label {
+    font-family: var(--font-display);
+    font-stretch: var(--display-stretch);
+    font-weight: var(--weight-bold);
+    font-size: var(--text-sm);
+    letter-spacing: var(--tracking-caps);
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .label-benefits { color: var(--stbr-emerald); }
+  .label-risks { color: var(--status-danger); }
+  .card-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .card-list li {
+    font-family: var(--font-body);
+    font-size: var(--text-lg);
+    color: var(--text-secondary);
+    padding-left: 24px;
+    position: relative;
+    line-height: 1.4;
+  }
+  .card-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+  }
+  .benefits-list li::before { background: var(--stbr-emerald); }
+  .risks-list li::before { background: var(--status-danger); }
+  .vs-badge {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--surface-inverse);
+    color: var(--text-on-dark);
+    font-family: var(--font-display);
+    font-stretch: var(--display-stretch);
+    font-weight: var(--weight-black);
+    font-size: var(--text-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+  }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:500px;height:460px;bottom:-270px;right:-250px;border-radius:52% 44% 56% 48% / 46% 58% 42% 54%;background:#306c40;opacity:0.5;"></div>
+  <div style="position:absolute;width:420px;height:440px;left:-230px;top:140px;border-radius:48% 54% 46% 52% / 56% 42% 58% 44%;background:#008b4c;opacity:0.5;"></div>
+</div>
+<div class="viz">
+  <div class="stbr-eyebrow">TOKEN SECURITY</div>
+  <h2 class="viz-title">Mutable vs Immutable</h2>
+  <div class="compare-row">
+    <div class="compare-card card-mutable">
+      <div class="card-header">Mutable</div>
+      <div>
+        <div class="card-section-label label-benefits">Benefits</div>
+        <ul class="card-list benefits-list">
+          <li>Upgradable logic post-deploy</li>
+          <li>Bugs and exploits can be fixed</li>
+          <li>Flexible feature evolution</li>
+        </ul>
+      </div>
+      <div>
+        <div class="card-section-label label-risks">Risks</div>
+        <ul class="card-list risks-list">
+          <li>Larger attack surface</li>
+          <li>Rug-pull potential via upgrades</li>
+          <li>Requires trust in authority holder</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="compare-card card-immutable">
+      <div class="card-header">Immutable</div>
+      <div>
+        <div class="card-section-label label-benefits">Benefits</div>
+        <ul class="card-list benefits-list">
+          <li>Trustless and verifiable</li>
+          <li>Predictable behavior forever</li>
+          <li>No centralized control risk</li>
+        </ul>
+      </div>
+      <div>
+        <div class="card-section-label label-risks">Risks</div>
+        <ul class="card-list risks-list">
+          <li>Bugs are permanent</li>
+          <li>No path for improvements</li>
+          <li>Cannot respond to exploits</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="vs-badge">VS</div>
+</div>
+</body></html>

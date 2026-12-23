@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:540px;height:460px;bottom:-300px;right:-240px;border-radius:54% 40% 58% 46% / 50% 60% 48% 54%;background:#306c40;opacity:0.5;"></div>
+  <div style="position:absolute;width:380px;height:400px;left:-200px;top:200px;border-radius:46% 52% 56% 44% / 60% 48% 56% 42%;background:#008b4c;opacity:0.5;"></div>
+</div>
+<div class="viz">
+<style>
+  .threat-grid { display: flex; gap: 24px; margin-top: 12px; }
+  .threat-col { flex: 1 1 0; display: flex; flex-direction: column; gap: 0; }
+  .threat-card { background: var(--surface-card); border: 3px solid var(--stbr-dark);
+                 border-radius: var(--radius-xl); overflow: hidden; }
+  .threat-head { padding: 14px 22px; display: flex; align-items: center; gap: 12px; }
+  .threat-head-danger { background: #c0392b; }
+  .threat-head-warn { background: var(--stbr-yellow); }
+  .threat-head-stealth { background: var(--surface-inverse); }
+  .threat-num { font-family: var(--font-display); font-weight: 900; font-size: 14px;
+                letter-spacing: 0.1em; padding: 4px 10px; border-radius: var(--radius-pill); }
+  .num-danger { background: rgba(255,255,255,0.2); color: var(--stbr-cream); }
+  .num-warn { background: var(--stbr-dark); color: var(--stbr-yellow); }
+  .num-stealth { background: rgba(255,255,255,0.15); color: var(--stbr-cream); }
+  .threat-name { font-family: var(--font-display); font-weight: 800; font-size: 20px; }
+  .name-light { color: var(--stbr-cream); }
+  .name-dark { color: var(--stbr-dark); }
+  .threat-body { padding: 20px 22px; display: flex; flex-direction: column; gap: 14px; }
+  .thr-row { display: flex; gap: 10px; align-items: baseline; font-family: var(--font-body); font-size: 14px; }
+  .thr-label { font-weight: 800; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;
+               flex: 0 0 72px; color: var(--stbr-green); }
+  .thr-text { color: var(--text-primary); line-height: 1.45; }
+  .arrow-down { display: flex; justify-content: center; padding: 6px 0; }
+  .arrow-down svg { display: block; }
+  .defense-card { background: var(--stbr-emerald); border: 3px solid var(--stbr-dark);
+                  border-radius: var(--radius-xl); padding: 16px 22px;
+                  display: flex; align-items: center; gap: 14px; }
+  .def-shield { font-family: var(--font-display); font-weight: 900; font-size: 22px;
+                color: var(--stbr-cream); background: rgba(255,255,255,0.15);
+                padding: 8px 14px; border-radius: var(--radius-lg); }
+  .def-text { font-family: var(--font-body); font-weight: 700; font-size: 14.5px;
+              color: var(--stbr-cream); line-height: 1.4; }
+</style>
+  <div class="stbr-eyebrow">know the threats</div>
+  <h2 class="viz-title">common attack vectors &amp; defenses</h2>
+  <div class="threat-grid">
+    <!-- Phishing -->
+    <div class="threat-col">
+      <div class="threat-card">
+        <div class="threat-head threat-head-danger">
+          <span class="threat-num num-danger">01</span>
+          <span class="threat-name name-light">Phishing</span>
+        </div>
+        <div class="threat-body">
+          <div class="thr-row"><span class="thr-label">HOW</span><span class="thr-text">Fake sites, cloned dApps, and scam DMs trick you into signing a malicious transaction</span></div>
+          <div class="thr-row"><span class="thr-label">IMPACT</span><span class="thr-text">Full wallet drain in a single signature</span></div>
+        </div>
+      </div>
+      <div class="arrow-down"><svg width="24" height="32" viewBox="0 0 24 32"><line x1="12" y1="0" x2="12" y2="22" stroke="var(--stbr-dark)" stroke-width="2.5"/><polygon points="4,22 12,32 20,22" fill="var(--stbr-dark)"/></svg></div>
+      <div class="defense-card">
+        <span class="def-shield">DEF</span>
+        <span class="def-text">Bookmark official URLs. Simulate every signature with Blowfish or Fire.</span>
+      </div>
+    </div>
+    <!-- Approval Drains -->
+    <div class="threat-col">
+      <div class="threat-card">
+        <div class="threat-head threat-head-warn">
+          <span class="threat-num num-warn">02</span>
+          <span class="threat-name name-dark">Approval Drains</span>
+        </div>
+        <div class="threat-body">
+          <div class="thr-row"><span class="thr-label">HOW</span><span class="thr-text">Old token approvals stay active forever; a compromised protocol uses them months later</span></div>
+          <div class="thr-row"><span class="thr-label">IMPACT</span><span class="thr-text">Every approved token drained without further interaction</span></div>
+        </div>
+      </div>
+      <div class="arrow-down"><svg width="24" height="32" viewBox="0 0 24 32"><line x1="12" y1="0" x2="12" y2="22" stroke="var(--stbr-dark)" stroke-width="2.5"/><polygon points="4,22 12,32 20,22" fill="var(--stbr-dark)"/></svg></div>
+      <div class="defense-card">
+        <span class="def-shield">DEF</span>
+        <span class="def-text">Audit approvals with Revoke.cash. Revoke what you no longer use.</span>
+      </div>
+    </div>
+    <!-- Clipboard Hijacking -->
+    <div class="threat-col">
+      <div class="threat-card">
+        <div class="threat-head threat-head-stealth">
+          <span class="threat-num num-stealth">03</span>
+          <span class="threat-name name-light">Clipboard Hijack</span>
+        </div>
+        <div class="threat-body">
+          <div class="thr-row"><span class="thr-label">HOW</span><span class="thr-text">Malware swaps pasted wallet addresses with attacker's address sharing first/last characters</span></div>
+          <div class="thr-row"><span class="thr-label">IMPACT</span><span class="thr-text">Funds sent to attacker instead of intended recipient</span></div>
+        </div>
+      </div>
+      <div class="arrow-down"><svg width="24" height="32" viewBox="0 0 24 32"><line x1="12" y1="0" x2="12" y2="22" stroke="var(--stbr-dark)" stroke-width="2.5"/><polygon points="4,22 12,32 20,22" fill="var(--stbr-dark)"/></svg></div>
+      <div class="defense-card">
+        <span class="def-shield">DEF</span>
+        <span class="def-text">Verify the full address. Use QR codes or address books when possible.</span>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

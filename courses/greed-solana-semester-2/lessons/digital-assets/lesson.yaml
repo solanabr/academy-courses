@@ -1,0 +1,76 @@
+id: lesson-gs2-digital-assets
+slug: digital-assets
+title: "Digital Assets"
+skills:
+  - solana-fundamentals
+  - token-metadata
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What problem did the Metaplex Token Metadata Program solve for NFTs on Solana?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "It replaced the SPL Token Program with a faster alternative for minting tokens"
+            correct: false
+            feedback: "Metaplex did not replace SPL Token. It added a companion program that attaches metadata to existing SPL tokens."
+          - id: b
+            label: "It allowed NFTs to be minted without paying any transaction fees on Solana"
+            correct: false
+            feedback: "Transaction fees are a network-level feature. Metaplex improved metadata capabilities, not fee structures."
+          - id: d
+            label: "It enabled cross-chain transfers of NFTs between Solana and Ethereum"
+            correct: false
+            feedback: "Cross-chain transfers require bridge infrastructure. Metaplex focuses on asset creation and metadata on Solana."
+          - id: c
+            label: "It attached rich metadata like names, images, and creator information to SPL tokens"
+            correct: true
+            feedback: "Correct. The SPL Token Program had no native metadata support, so Metaplex filled the gap by associating structured metadata with mint accounts."
+        explanation: "The SPL Token Program was intentionally minimal and lacked support for metadata like names, images, or creators. Metaplex built the Token Metadata Program to fill this gap, associating structured metadata with mint accounts. Today, over 99% of NFTs on Solana use Metaplex."
+      - id: q2
+        prompt: "What is the main architectural difference between Metaplex Core and the traditional NFT model on Solana?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "Core replaces the SPL Token Program entirely and uses a new token standard"
+            correct: false
+            feedback: "Core is a Metaplex-specific standard for digital assets. The SPL Token Program continues to function independently."
+          - id: b
+            label: "Core stores all NFT data off-chain to reduce Solana storage costs completely"
+            correct: false
+            feedback: "Core still uses on-chain accounts. Its efficiency comes from consolidating multiple accounts into one, not from moving everything off-chain."
+          - id: a
+            label: "Core uses a single-account model per asset instead of multiple separate accounts"
+            correct: true
+            feedback: "Correct. Traditional NFTs required separate mint, metadata, and edition accounts. Core consolidates everything into a single account, reducing cost and complexity."
+          - id: d
+            label: "Core requires all NFTs to be part of a verified collection before they can be minted"
+            correct: false
+            feedback: "Core does not mandate collections. Its plugin architecture allows optional features like collections, royalties, and freeze delegates."
+        explanation: "The traditional Solana NFT model required multiple on-chain accounts per asset — mint, metadata, edition, and sometimes more. Metaplex Core consolidates these into a single account with a plugin-based architecture, dramatically lowering rent costs and simplifying development."
+      - id: q3
+        prompt: "What distinguishes a token's utility value from its speculative value?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "Speculative tokens are illegal in most jurisdictions while utility tokens are fully regulated"
+            correct: false
+            feedback: "Regulatory classification depends on jurisdiction and specific token characteristics, not on a simple utility-versus-speculation distinction."
+          - id: a
+            label: "Utility value comes from functional use cases; speculative value comes from market demand"
+            correct: true
+            feedback: "Correct. Utility is driven by what the token does (pay fees, vote, access services), while speculation is driven by expectations of future demand."
+          - id: b
+            label: "Utility tokens are always more expensive than speculative tokens on the open market"
+            correct: false
+            feedback: "Price is determined by market dynamics, not by whether a token's value is utility-based or speculative. Meme tokens can trade at high valuations despite minimal utility."
+          - id: d
+            label: "Utility value only applies to fungible tokens and speculative value only applies to NFTs"
+            correct: false
+            feedback: "Both fungible tokens and NFTs can derive value from utility, speculation, or both. The distinction is not tied to token type."
+        explanation: "Utility value is driven by the functional role a token plays — paying transaction fees, voting in governance, or unlocking access to services. Speculative value is driven by market expectations that others will want the token more in the future. Most tokens derive value from both."

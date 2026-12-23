@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:460px;height:440px;bottom:-260px;left:-200px;border-radius:48% 52% 54% 46% / 50% 50% 50% 50%;background:var(--stbr-emerald);opacity:0.42;"></div>
+  <div style="position:absolute;width:380px;height:360px;right:-180px;top:-200px;border-radius:52% 48% 46% 54% / 48% 52% 48% 52%;background:var(--stbr-green);opacity:0.38;"></div>
+</div>
+<div class="viz">
+<style>
+  .layers { display: flex; flex-direction: column; gap: 16px; margin-top: 24px; }
+  .layer { display: flex; align-items: center; gap: 24px; padding: 20px 28px;
+           border-radius: var(--radius-xl); }
+  .l0 { background: var(--stbr-dark); }
+  .l1 { background: var(--stbr-emerald); }
+  .l2 { background: var(--stbr-yellow); }
+  .bridge-layer { background: var(--surface-card); border: 2px dashed var(--stbr-emerald); }
+  .layer-label { font-family: var(--font-display); font-stretch: var(--display-stretch);
+                 font-weight: var(--weight-black); font-size: var(--text-xl);
+                 min-width: 100px; }
+  .l0 .layer-label, .l1 .layer-label { color: var(--stbr-cream); }
+  .l2 .layer-label { color: var(--stbr-dark); }
+  .bridge-layer .layer-label { color: var(--stbr-emerald); }
+  .layer-desc { font-family: var(--font-body); font-size: var(--text-md); flex: 1; }
+  .l0 .layer-desc, .l1 .layer-desc { color: rgba(245,232,202,0.8); }
+  .l2 .layer-desc { color: var(--stbr-dark); opacity: 0.8; }
+  .bridge-layer .layer-desc { color: var(--text-secondary); }
+  .layer-examples { display: flex; gap: 8px; flex-wrap: wrap; }
+  .lex { padding: 4px 12px; border-radius: var(--radius-pill);
+         font-family: var(--font-body); font-size: var(--text-xs);
+         font-weight: var(--weight-medium); }
+  .l0 .lex { background: rgba(245,232,202,0.12); color: var(--stbr-cream); }
+  .l1 .lex { background: rgba(245,232,202,0.15); color: var(--stbr-cream); }
+  .l2 .lex { background: rgba(27,35,29,0.1); color: var(--stbr-dark); }
+  .bridge-layer .lex { background: rgba(0,139,76,0.1); color: var(--stbr-emerald); }
+</style>
+  <div class="stbr-eyebrow">CROSS-CHAIN &amp; BRIDGING</div>
+  <h2 class="viz-title">The Blockchain Interoperability Stack</h2>
+  <div class="layers">
+    <div class="layer bridge-layer">
+      <span class="layer-label">Bridges</span>
+      <span class="layer-desc">Connect separate ecosystems for asset and data transfer</span>
+      <div class="layer-examples">
+        <span class="lex">Wormhole</span>
+        <span class="lex">LayerZero</span>
+        <span class="lex">deBridge</span>
+      </div>
+    </div>
+    <div class="layer l2">
+      <span class="layer-label">Layer 2</span>
+      <span class="layer-desc">Scaling solutions that settle back to L1</span>
+      <div class="layer-examples">
+        <span class="lex">Optimism</span>
+        <span class="lex">Arbitrum</span>
+        <span class="lex">zkSync</span>
+      </div>
+    </div>
+    <div class="layer l1">
+      <span class="layer-label">Layer 1</span>
+      <span class="layer-desc">The base blockchain — consensus and settlement</span>
+      <div class="layer-examples">
+        <span class="lex">Solana (SVM)</span>
+        <span class="lex">Ethereum (EVM)</span>
+        <span class="lex">Bitcoin</span>
+      </div>
+    </div>
+    <div class="layer l0">
+      <span class="layer-label">Layer 0</span>
+      <span class="layer-desc">Shared infrastructure connecting blockchains</span>
+      <div class="layer-examples">
+        <span class="lex">Cosmos</span>
+        <span class="lex">Polkadot</span>
+        <span class="lex">Celestia</span>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

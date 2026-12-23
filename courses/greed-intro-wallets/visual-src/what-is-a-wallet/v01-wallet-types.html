@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:490px;height:440px;bottom:-260px;left:-280px;border-radius:54% 42% 60% 46% / 50% 58% 48% 54%;background:#306c40;opacity:0.5;"></div>
+  <div style="position:absolute;width:420px;height:400px;right:-240px;top:100px;border-radius:48% 52% 56% 44% / 60% 50% 54% 46%;background:#008b4c;opacity:0.5;"></div>
+</div>
+<div class="viz">
+<style>
+  .matrix { display: grid; grid-template-columns: 140px 1fr 1fr; grid-template-rows: auto auto auto;
+            gap: 0; margin-top: 12px; }
+  .corner { }
+  .col-head { font-family: var(--font-display); font-stretch: var(--display-stretch);
+              font-weight: var(--weight-extrabold); font-size: 20px; text-align: center;
+              padding: 16px 24px; color: var(--text-on-dark); background: var(--surface-inverse);
+              text-transform: uppercase; letter-spacing: 0.08em; }
+  .col-head:nth-child(2) { border-radius: var(--radius-lg) 0 0 0; }
+  .col-head:nth-child(3) { border-radius: 0 var(--radius-lg) 0 0; }
+  .row-head { font-family: var(--font-display); font-stretch: var(--display-stretch);
+              font-weight: var(--weight-extrabold); font-size: 18px; writing-mode: horizontal-tb;
+              display: flex; align-items: center; justify-content: center; padding: 20px 16px;
+              color: var(--text-on-dark); background: var(--surface-inverse);
+              text-transform: uppercase; letter-spacing: 0.08em; }
+  .row-head.first { border-radius: 0; }
+  .row-head.last { border-radius: 0 0 0 var(--radius-lg); }
+  .cell { background: var(--surface-card); border: 2px solid var(--border-subtle);
+          padding: 28px 30px; display: flex; flex-direction: column; gap: 10px; }
+  .cell.bl { border-radius: 0; }
+  .cell.br { border-radius: 0 0 var(--radius-lg) 0; }
+  .cell-title { font-family: var(--font-display); font-stretch: var(--display-stretch);
+                font-weight: var(--weight-bold); font-size: 22px; color: var(--text-primary); }
+  .cell-examples { font-family: var(--font-body); font-weight: var(--weight-semibold);
+                   font-size: 15px; color: var(--stbr-emerald); }
+  .cell-desc { font-family: var(--font-body); font-weight: var(--weight-regular);
+               font-size: 14px; color: var(--text-secondary); line-height: 1.5; }
+  .cell-tag { display: inline-block; font-family: var(--font-body); font-weight: 700;
+              font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;
+              padding: 5px 14px; border-radius: var(--radius-pill); }
+  .tag-green { background: rgba(0,139,76,0.1); color: var(--stbr-emerald); }
+  .tag-yellow { background: rgba(255,210,63,0.2); color: var(--stbr-dark); }
+  .tag-red { background: rgba(192,57,43,0.1); color: var(--status-danger); }
+</style>
+  <div class="stbr-eyebrow">wallet comparison</div>
+  <h2 class="viz-title">hot vs cold &times; custodial vs non-custodial</h2>
+  <div class="matrix">
+    <div class="corner"></div>
+    <div class="col-head">custodial</div>
+    <div class="col-head">non-custodial</div>
+
+    <div class="row-head first">Hot</div>
+    <div class="cell">
+      <div class="cell-title">Exchange Wallets</div>
+      <div class="cell-examples">Coinbase &middot; Binance &middot; Kraken</div>
+      <div class="cell-desc">Third party holds keys. Password recovery available. Funds depend on the exchange's security and solvency.</div>
+      <div><span class="cell-tag tag-yellow">convenient</span></div>
+    </div>
+    <div class="cell">
+      <div class="cell-title">Browser &amp; Mobile Wallets</div>
+      <div class="cell-examples">Phantom &middot; Solflare &middot; MetaMask</div>
+      <div class="cell-desc">You hold the keys. Always online for fast dApp interaction. The standard for active DeFi and governance use.</div>
+      <div><span class="cell-tag tag-green">sovereign</span></div>
+    </div>
+
+    <div class="row-head last">Cold</div>
+    <div class="cell bl">
+      <div class="cell-title">Institutional Custody</div>
+      <div class="cell-examples">Fireblocks &middot; BitGo &middot; Anchorage</div>
+      <div class="cell-desc">Offline storage managed by a regulated custodian. Used by funds, treasuries, and enterprises.</div>
+      <div><span class="cell-tag tag-yellow">managed</span></div>
+    </div>
+    <div class="cell br">
+      <div class="cell-title">Hardware Wallets</div>
+      <div class="cell-examples">Ledger &middot; Trezor &middot; Keystone</div>
+      <div class="cell-desc">Keys never touch the internet. Every transaction requires physical device confirmation. Best for long-term storage.</div>
+      <div><span class="cell-tag tag-green">most secure</span></div>
+    </div>
+  </div>
+</div>
+</body></html>

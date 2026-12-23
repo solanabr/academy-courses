@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:500px;height:450px;bottom:-260px;right:-200px;border-radius:48% 52% 58% 42% / 55% 45% 55% 45%;background:#008b4c;opacity:0.5;"></div>
+  <div style="position:absolute;width:420px;height:400px;left:-220px;top:80px;border-radius:52% 48% 42% 58% / 45% 55% 45% 55%;background:#306c40;opacity:0.5;"></div>
+</div>
+<div class="viz">
+<style>
+  .arch-layout {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 20px;
+  }
+  .arch-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  .arch-box {
+    border: var(--border-bold) solid var(--border-strong);
+    border-radius: var(--radius-xl);
+    padding: 24px 32px;
+    background: var(--surface-card);
+    text-align: center;
+    min-width: 260px;
+  }
+  .arch-box-title {
+    font-family: var(--font-display);
+    font-stretch: var(--display-stretch);
+    font-weight: var(--weight-bold);
+    font-size: var(--text-xl);
+    color: var(--text-primary);
+    margin-bottom: 10px;
+  }
+  .arch-box-fields {
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+    line-height: 1.8;
+    text-align: left;
+  }
+  .arch-box.mint-box {
+    border-color: var(--stbr-emerald);
+    min-width: 320px;
+  }
+  .arch-box.mint-box .arch-box-title {
+    color: var(--stbr-emerald);
+  }
+  .arch-box.wallet-box {
+    border-color: var(--stbr-dark);
+  }
+  .arch-box.ata-box {
+    border-color: var(--stbr-green);
+  }
+  .arch-box.ata-box .arch-box-title {
+    color: var(--stbr-green);
+  }
+  .arch-arrow {
+    display: flex;
+    align-items: center;
+    gap: 0;
+  }
+  .arch-arrow-line {
+    width: 60px;
+    height: 2px;
+    background: var(--stbr-emerald);
+  }
+  .arch-arrow-head {
+    width: 0;
+    height: 0;
+    border-top: 7px solid transparent;
+    border-bottom: 7px solid transparent;
+    border-left: 10px solid var(--stbr-emerald);
+  }
+  .arch-arrow-label {
+    font-family: var(--font-body);
+    font-size: var(--text-xs);
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-wide);
+    white-space: nowrap;
+    margin-top: -26px;
+    text-align: center;
+  }
+  .arch-arrow-vert {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+  .arch-arrow-vert-line {
+    width: 2px;
+    height: 32px;
+    background: var(--stbr-emerald);
+  }
+  .arch-arrow-vert-head {
+    width: 0;
+    height: 0;
+    border-left: 7px solid transparent;
+    border-right: 7px solid transparent;
+    border-top: 10px solid var(--stbr-emerald);
+  }
+  .auth-row {
+    display: flex;
+    gap: 32px;
+    justify-content: center;
+    margin-top: 24px;
+  }
+  .auth-badge {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    background: var(--surface-inverse);
+    color: var(--text-on-dark);
+    border-radius: var(--radius-pill);
+    font-family: var(--font-display);
+    font-stretch: var(--display-stretch);
+    font-weight: var(--weight-semibold);
+    font-size: var(--text-sm);
+  }
+  .auth-badge-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .auth-badge-dot.mint-dot { background: var(--stbr-yellow); }
+  .auth-badge-dot.freeze-dot { background: var(--status-danger); }
+  .legend-row {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    margin-top: 20px;
+  }
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+  }
+  .legend-swatch {
+    width: 14px;
+    height: 14px;
+    border-radius: var(--radius-xs);
+    flex-shrink: 0;
+  }
+</style>
+  <div class="stbr-eyebrow">MINT YOUR FIRST TOKEN</div>
+  <h2 class="viz-title">Token Account Architecture</h2>
+
+  <div class="arch-layout">
+    <div class="arch-col">
+      <div class="arch-box wallet-box">
+        <div class="arch-box-title">Wallet (Keypair)</div>
+        <div class="arch-box-fields">
+          address: 7xK...q3F<br>
+          SOL balance: 0.5<br>
+          signs transactions
+        </div>
+      </div>
+    </div>
+
+    <div class="arch-col" style="padding-top: 28px;">
+      <div class="arch-arrow">
+        <div style="text-align:center;">
+          <div class="arch-arrow-label">owns</div>
+          <div style="display:flex;align-items:center;">
+            <div class="arch-arrow-line"></div>
+            <div class="arch-arrow-head"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="arch-col">
+      <div class="arch-box ata-box">
+        <div class="arch-box-title">Associated Token Account</div>
+        <div class="arch-box-fields">
+          derived from: wallet + mint<br>
+          balance: 1,000 tokens<br>
+          owner: wallet address
+        </div>
+      </div>
+    </div>
+
+    <div class="arch-col" style="padding-top: 28px;">
+      <div class="arch-arrow">
+        <div style="text-align:center;">
+          <div class="arch-arrow-label">linked to</div>
+          <div style="display:flex;align-items:center;">
+            <div class="arch-arrow-line"></div>
+            <div class="arch-arrow-head"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="arch-col">
+      <div class="arch-box mint-box">
+        <div class="arch-box-title">Mint Account</div>
+        <div class="arch-box-fields">
+          supply: 1,000<br>
+          decimals: 9<br>
+          mint_authority: nullable<br>
+          freeze_authority: nullable
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="auth-row">
+    <div class="auth-badge">
+      <div class="auth-badge-dot mint-dot"></div>
+      Mint Authority &rarr; can mint new tokens to any ATA
+    </div>
+    <div class="auth-badge">
+      <div class="auth-badge-dot freeze-dot"></div>
+      Freeze Authority &rarr; can freeze or thaw any ATA
+    </div>
+  </div>
+
+  <div class="legend-row">
+    <div class="legend-item">
+      <div class="legend-swatch" style="background: var(--stbr-dark);"></div>
+      Wallet (system account)
+    </div>
+    <div class="legend-item">
+      <div class="legend-swatch" style="background: var(--stbr-green);"></div>
+      Token Account (per wallet, per mint)
+    </div>
+    <div class="legend-item">
+      <div class="legend-swatch" style="background: var(--stbr-emerald);"></div>
+      Mint Account (defines the token)
+    </div>
+  </div>
+</div>
+</body></html>

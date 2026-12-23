@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:500px;height:460px;bottom:-270px;right:-250px;border-radius:52% 44% 56% 48% / 50% 58% 46% 54%;background:#306c40;opacity:0.5;"></div>
+  <div style="position:absolute;width:420px;height:400px;left:-230px;top:140px;border-radius:44% 50% 60% 48% / 56% 46% 58% 50%;background:#008b4c;opacity:0.5;"></div>
+</div>
+<div class="viz">
+<style>
+  .dist-grid { display: flex; gap: 24px; margin-top: 32px; }
+  .dist-segment { flex: 1; border-radius: var(--radius-lg); overflow: hidden; border: var(--border-hair) solid var(--border-subtle); display: flex; flex-direction: column; }
+  .dist-bar { padding: 20px 24px; color: var(--text-on-dark); display: flex; flex-direction: column; justify-content: flex-end; }
+  .dist-bar-label { font-family: var(--font-display); font-stretch: var(--display-stretch); font-weight: var(--weight-extrabold); font-size: var(--text-3xl); line-height: 1.1; }
+  .dist-bar-name { font-family: var(--font-display); font-stretch: var(--display-stretch); font-weight: var(--weight-bold); font-size: var(--text-lg); margin-top: 6px; letter-spacing: var(--tracking-wide); text-transform: uppercase; }
+  .dist-body { background: var(--surface-card); padding: 20px 24px; flex: 1; }
+  .dist-body p { font-family: var(--font-body); font-size: var(--text-sm); color: var(--text-secondary); margin: 0; line-height: 1.55; }
+  .dist-example { font-family: var(--font-mono); font-size: var(--text-xs); color: var(--text-muted); margin-top: 10px; display: block; }
+  .seg-community .dist-bar { background: var(--stbr-emerald); min-height: 180px; }
+  .seg-ecosystem .dist-bar { background: var(--stbr-green); min-height: 155px; }
+  .seg-team .dist-bar { background: var(--stbr-dark); min-height: 125px; }
+  .seg-investors .dist-bar { background: var(--stbr-green-700); min-height: 105px; }
+  .seg-liquidity .dist-bar { background: var(--stbr-emerald-700); min-height: 90px; }
+</style>
+  <div class="stbr-eyebrow">TOKENOMICS</div>
+  <h2 class="viz-title">Typical Token Distribution Model</h2>
+  <div class="dist-grid">
+    <div class="dist-segment seg-community">
+      <div class="dist-bar">
+        <span class="dist-bar-label">25-30%</span>
+        <span class="dist-bar-name">Community</span>
+      </div>
+      <div class="dist-body">
+        <p>Airdrops, grants, and rewards for early users and contributors.</p>
+        <span class="dist-example">UNI airdrop, JUP claims</span>
+      </div>
+    </div>
+    <div class="dist-segment seg-ecosystem">
+      <div class="dist-bar">
+        <span class="dist-bar-label">20-25%</span>
+        <span class="dist-bar-name">Ecosystem</span>
+      </div>
+      <div class="dist-body">
+        <p>Treasury and development fund for protocol growth and partnerships.</p>
+        <span class="dist-example">DAO treasuries, grants</span>
+      </div>
+    </div>
+    <div class="dist-segment seg-team">
+      <div class="dist-bar">
+        <span class="dist-bar-label">15-20%</span>
+        <span class="dist-bar-name">Team</span>
+      </div>
+      <div class="dist-body">
+        <p>Core team allocations, typically vested over 2-4 years with a cliff.</p>
+        <span class="dist-example">Vesting schedules, cliffs</span>
+      </div>
+    </div>
+    <div class="dist-segment seg-investors">
+      <div class="dist-bar">
+        <span class="dist-bar-label">10-15%</span>
+        <span class="dist-bar-name">Investors</span>
+      </div>
+      <div class="dist-body">
+        <p>Seed, private, and public sale rounds with progressive unlock schedules.</p>
+        <span class="dist-example">Seed, Series A, IDO</span>
+      </div>
+    </div>
+    <div class="dist-segment seg-liquidity">
+      <div class="dist-bar">
+        <span class="dist-bar-label">10-15%</span>
+        <span class="dist-bar-name">Liquidity</span>
+      </div>
+      <div class="dist-body">
+        <p>Initial DEX liquidity, market making, and exchange listings.</p>
+        <span class="dist-example">Raydium, Orca pools</span>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

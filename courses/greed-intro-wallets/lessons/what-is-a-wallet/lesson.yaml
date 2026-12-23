@@ -1,0 +1,97 @@
+id: lesson-giw-what-is-a-wallet
+slug: what-is-a-wallet
+title: "What Is a Crypto Wallet?"
+skills:
+  - keypairs-wallets
+  - solana-fundamentals
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What does a crypto wallet actually store?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "A copy of the entire blockchain ledger"
+            correct: false
+            feedback: "Full nodes store the ledger. A wallet only needs your keys and a connection to the network."
+          - id: d
+            label: "Your bank account credentials for crypto exchanges"
+            correct: false
+            feedback: "A non-custodial wallet has no connection to bank accounts or exchange credentials."
+          - id: a
+            label: "Your tokens and NFTs directly"
+            correct: false
+            feedback: "Tokens and NFTs live on the blockchain itself, not inside your wallet."
+          - id: b
+            label: "The cryptographic keys that prove ownership of on-chain assets"
+            correct: true
+            feedback: "Correct. A wallet manages your private and public keys, which are your proof of ownership over assets that live on the blockchain."
+        explanation: "A crypto wallet stores the cryptographic keys — your public key (address) and private key (or seed phrase) — that prove you control specific assets on the blockchain. The assets themselves always live on-chain."
+      - id: q2
+        prompt: "What is the main tradeoff between hot wallets and cold wallets?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "Hot wallets support more blockchains than cold wallets"
+            correct: false
+            feedback: "Both hot and cold wallets can support multiple blockchains. The difference is about connectivity, not chain support."
+          - id: a
+            label: "Hot wallets are free while cold wallets require a subscription"
+            correct: false
+            feedback: "Cold wallets are a one-time hardware purchase, not a subscription. Many hot wallets are also free."
+          - id: c
+            label: "Hot wallets offer convenience but more exposure; cold wallets offer stronger security but less convenience"
+            correct: true
+            feedback: "Correct. Hot wallets are always online, making them fast for daily use but a bigger target. Cold wallets store keys offline, making them harder to compromise but slower to use."
+          - id: d
+            label: "Hot wallets can only hold small amounts while cold wallets have no balance limits"
+            correct: false
+            feedback: "There is no technical limit on how much either type can hold. The recommendation to keep smaller amounts in hot wallets is a security practice, not a protocol rule."
+        explanation: "Hot wallets (like Phantom or MetaMask) stay connected to the internet for fast daily transactions but are exposed to online threats. Cold wallets (like Ledger or Trezor) keep keys offline for stronger security but require physical confirmation for every transaction."
+      - id: q3
+        prompt: "A friend tells you they use a custodial wallet on a major exchange because it feels safer. What is the core risk they may be overlooking?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "The exchange holds the private keys, so a hack, freeze, or bankruptcy could lock them out of their funds"
+            correct: true
+            feedback: "Correct. When a third party holds your keys, your funds depend on that party's security, solvency, and policies. The FTX collapse demonstrated this risk in practice."
+          - id: c
+            label: "Custodial wallets cannot interact with decentralized applications"
+            correct: false
+            feedback: "While custodial wallets limit dApp interaction, the core risk is about who controls the keys and therefore the funds."
+          - id: a
+            label: "Custodial wallets charge higher transaction fees than non-custodial ones"
+            correct: false
+            feedback: "Fee structures vary, but fees are not the core risk of custodial wallets."
+          - id: d
+            label: "Custodial wallets do not support staking or earning yield"
+            correct: false
+            feedback: "Many exchanges offer staking through custodial wallets. The fundamental risk is about key custody, not feature availability."
+        explanation: "With a custodial wallet, a third party (usually an exchange) holds your private keys. This means your funds are subject to that entity's security practices, regulatory decisions, and financial health. If the exchange is hacked, freezes accounts, or goes bankrupt, you may lose access to your assets."
+      - id: q4
+        prompt: "Which of the following is a safe way to store your seed phrase?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "Take a screenshot and save it to your phone's photo gallery"
+            correct: false
+            feedback: "Screenshots can be synced to cloud services or accessed by malware. Any digital copy is an attack surface."
+          - id: d
+            label: "Write it on paper and store it in a physically secure location like a safe"
+            correct: true
+            feedback: "Correct. Offline, physical storage in a secure location keeps your seed phrase away from digital attack surfaces entirely."
+          - id: b
+            label: "Save it in an encrypted note in your email drafts"
+            correct: false
+            feedback: "Email accounts are a common target for attackers. A compromised email means a compromised seed phrase."
+          - id: c
+            label: "Store it in a password manager alongside your other credentials"
+            correct: false
+            feedback: "While password managers are secure for most credentials, your seed phrase is a master key that should be kept offline and separate from digital systems."
+        explanation: "Your seed phrase is the master key to your wallet. It should never be stored digitally — not in screenshots, notes apps, emails, or cloud storage. Write it on paper and keep it in a physically secure location that only you can access."

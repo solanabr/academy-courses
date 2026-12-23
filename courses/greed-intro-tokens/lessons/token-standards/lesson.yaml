@@ -1,0 +1,97 @@
+id: lesson-git-token-standards
+slug: token-standards
+title: "Token Standards"
+skills:
+  - spl-tokens
+  - token-2022
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What does the ERC-20 standard define, and what is a well-known limitation it carries?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "ERC-20 defines a strict, fully enforced standard that guarantees every token behaves identically across all applications."
+            correct: false
+            feedback: "ERC-20 defines an interface but does not strictly enforce implementation details, which is precisely its limitation."
+          - id: d
+            label: "ERC-20 is a Solana-native standard that handles both fungible and non-fungible tokens in a single program."
+            correct: false
+            feedback: "ERC-20 is an Ethereum standard, not a Solana one. Solana uses the SPL Token Program."
+          - id: b
+            label: "ERC-20 defines the interface for fungible tokens (transfer, approve, balanceOf), but it leaves implementation details loose, causing compatibility issues across wallets and exchanges."
+            correct: true
+            feedback: "Correct. Some ERC-20 tokens return a boolean on transfer while others simply revert, which has caused widespread integration problems."
+          - id: a
+            label: "ERC-20 defines the interface for non-fungible tokens and its main limitation is the lack of transfer functions."
+            correct: false
+            feedback: "ERC-20 is for fungible tokens, not NFTs. Non-fungible tokens are covered by ERC-721."
+        explanation: "ERC-20 defines the standard interface for fungible tokens on Ethereum, including functions like transfer, approve, and balanceOf. However, it leaves room for variation in implementation details such as return values, which has caused widespread compatibility issues when integrating tokens into decentralized exchanges and wallets."
+      - id: q2
+        prompt: "How does Solana's SPL Token Program differ from Ethereum's approach to token creation?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "SPL tokens only support non-fungible tokens and cannot represent fungible assets like stablecoins."
+            correct: false
+            feedback: "SPL supports both fungible tokens (like USDC on Solana) and non-fungible tokens."
+          - id: b
+            label: "SPL tokens are managed by a single on-chain Token Program, where each token is an account derived from that program, rather than a separately deployed contract."
+            correct: true
+            feedback: "Correct. This shared-program architecture is a key architectural difference between Solana and Ethereum token systems."
+          - id: c
+            label: "SPL tokens cannot have metadata like name, symbol, or image attached to them."
+            correct: false
+            feedback: "SPL tokens can have metadata attached through the Token Metadata Program, originally built by Metaplex."
+          - id: a
+            label: "SPL tokens require developers to deploy a new smart contract for each token, just like ERC-20 on Ethereum."
+            correct: false
+            feedback: "On Ethereum each token is its own deployed contract. On Solana, all SPL tokens are accounts derived from a single shared Token Program."
+        explanation: "Unlike Ethereum where each token is an independent smart contract deployment, Solana's SPL Token Program is a single shared on-chain program. Every SPL token is an account derived from that program, with roles like Mint Authority and Freeze Authority governing its behavior. Metadata is handled separately by the Token Metadata Program."
+      - id: q3
+        prompt: "What powers does the Mint Authority hold over an SPL token, and why does it matter?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "The Mint Authority only controls metadata like the token name and image, not the supply."
+            correct: false
+            feedback: "Mint Authority controls the ability to issue new tokens. Metadata is managed by a separate Update Authority."
+          - id: c
+            label: "The Mint Authority is automatically revoked the moment a token is created on Solana."
+            correct: false
+            feedback: "Mint Authority is not automatically revoked. The creator must explicitly choose to revoke or transfer it."
+          - id: a
+            label: "The Mint Authority can only view the total supply of the token but cannot change it."
+            correct: false
+            feedback: "The Mint Authority has the power to create new tokens, not just view supply."
+          - id: b
+            label: "The Mint Authority can create new tokens at will. If this authority is never revoked after deployment, the creator retains the ability to inflate the supply indefinitely."
+            correct: true
+            feedback: "Correct. This is a critical trust consideration. Projects that revoke mint authority signal a commitment to a fixed or controlled supply."
+        explanation: "The Mint Authority on Solana is the account that can issue (mint) new tokens. If this authority is never revoked after the token is created, the holder retains the power to increase supply at any time. This has direct implications for trust and long-term token value. Responsible projects typically revoke mint authority once the initial supply is established."
+      - id: q4
+        prompt: "Why are compressed NFTs (cNFTs) on Solana significantly cheaper to mint than traditional NFTs?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "cNFTs are minted on a different blockchain that has lower fees than Solana."
+            correct: false
+            feedback: "cNFTs are native to Solana. The cost savings come from their data architecture, not from using a different chain."
+          - id: d
+            label: "cNFTs are cheaper because they use the ERC-1155 standard, which batches multiple tokens in one contract."
+            correct: false
+            feedback: "ERC-1155 is an Ethereum standard. Compressed NFTs on Solana use the Bubblegum program and Merkle tree compression."
+          - id: a
+            label: "cNFTs skip all metadata entirely, so there is nothing to store on-chain."
+            correct: false
+            feedback: "cNFTs do have metadata, but it is stored off-chain in a Merkle tree with only a compressed hash stored on-chain."
+          - id: c
+            label: "cNFTs store metadata off-chain in a Merkle tree and only write a compressed hash on-chain, drastically reducing the on-chain storage cost."
+            correct: true
+            feedback: "Correct. This approach allows millions of NFTs to be minted for fractions of a cent each."
+        explanation: "Compressed NFTs store their metadata off-chain in a Merkle tree structure and only commit a compressed hash to the Solana blockchain. This drastically reduces the on-chain storage needed per NFT, allowing millions of NFTs to be minted at extremely low cost. Because updates require rebuilding the Merkle tree, cNFTs are also effectively immutable in practice."

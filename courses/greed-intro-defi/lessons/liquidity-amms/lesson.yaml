@@ -1,0 +1,97 @@
+id: lesson-gid-liquidity-amms
+slug: liquidity-amms
+title: "Liquidity Pools and AMMs"
+skills:
+  - solana-fundamentals
+  - spl-tokens
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "How does a standard AMM like Uniswap V2 distribute liquidity across the price range?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "It spreads liquidity evenly across the entire price range from zero to infinity."
+            correct: true
+            feedback: "Correct. The constant product formula (x * y = k) distributes liquidity across all possible prices. Most of this capital sits idle because trading activity clusters around the current price."
+          - id: c
+            label: "It dynamically shifts liquidity to follow the current trading price in real time."
+            correct: false
+            feedback: "Dynamic repositioning describes DLMMs like Meteora, not standard AMMs. Standard AMMs are entirely passive in how they allocate liquidity."
+          - id: d
+            label: "It uses an order book where liquidity providers manually set their bid and ask prices."
+            correct: false
+            feedback: "Order books are the mechanism of centralized exchanges and some on-chain DEXs, but AMMs specifically replace order books with algorithmic pricing against pooled reserves."
+          - id: a
+            label: "It concentrates all liquidity at the current market price for maximum efficiency."
+            correct: false
+            feedback: "Concentrated liquidity is a feature of CLMMs, not standard AMMs. Standard AMMs spread liquidity uniformly."
+        explanation: "Standard AMMs use the constant product formula (x * y = k) which spreads liquidity across the entire price range from zero to infinity. While simple and passive, this means most deposited capital earns no fees because trades only happen near the current price. This capital inefficiency is the core problem that CLMMs and DLMMs were designed to solve."
+      - id: q2
+        prompt: "What is the primary advantage of Concentrated Liquidity Market Makers (CLMMs) over standard AMMs?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "CLMMs allow users to provide single-sided liquidity, depositing only one token instead of a pair."
+            correct: false
+            feedback: "While some edge cases allow single-sided deposits at range boundaries, the core advantage of CLMMs is capital concentration, not single-sided provision."
+          - id: c
+            label: "CLMMs require no management at all, automatically adjusting positions as the market moves."
+            correct: false
+            feedback: "CLMMs require active management. If the price moves outside the chosen range, the position stops earning fees and must be manually rebalanced. Automation is a DLMM feature."
+          - id: b
+            label: "CLMMs let liquidity providers focus their capital on a specific price range, earning higher fees per dollar deposited."
+            correct: true
+            feedback: "Correct. By concentrating capital where trading actually happens, LPs earn significantly more fees relative to the amount they deposited. This is the capital efficiency gain that Uniswap V3 introduced."
+          - id: a
+            label: "CLMMs eliminate impermanent loss entirely by locking the price within the chosen range."
+            correct: false
+            feedback: "CLMMs do not eliminate impermanent loss. In fact, concentrated positions can amplify it if the price moves outside the selected range, leaving the LP holding only one asset."
+        explanation: "CLMMs, first introduced by Uniswap V3 and adopted on Solana by Raydium and Orca, let LPs choose a specific price range for their liquidity. Because capital is concentrated where trading activity occurs, each dollar earns more fees than it would in a standard AMM. The trade-off is that LPs must actively monitor and rebalance their positions."
+      - id: q3
+        prompt: "What distinguishes Dynamic Liquidity Market Makers (DLMMs) like Meteora from CLMMs?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "DLMMs only work with stablecoin pairs and cannot support volatile token combinations."
+            correct: false
+            feedback: "DLMMs are designed to handle both stable and volatile pairs. Their dynamic adjustment is especially valuable for volatile assets where manual rebalancing would be burdensome."
+          - id: a
+            label: "DLMMs spread liquidity across the full price range like a standard AMM but charge dynamic fees."
+            correct: false
+            feedback: "DLMMs do not revert to full-range distribution. They still concentrate liquidity but add an automation layer that CLMMs lack."
+          - id: c
+            label: "DLMMs automatically adjust liquidity positions as the market price moves, reducing the need for manual rebalancing."
+            correct: true
+            feedback: "Correct. DLMMs like Meteora on Solana dynamically reposition liquidity to track the active trading range, keeping capital efficient without requiring LPs to constantly monitor and adjust."
+          - id: d
+            label: "DLMMs use an off-chain matching engine instead of on-chain smart contracts for faster execution."
+            correct: false
+            feedback: "DLMMs operate fully on-chain through smart contracts, just like AMMs and CLMMs. Their innovation is algorithmic repositioning, not off-chain execution."
+        explanation: "DLMMs, with Meteora on Solana being a prominent implementation, build on the CLMM concept by adding automated range management. Instead of requiring LPs to manually monitor and rebalance their positions, DLMMs dynamically adjust liquidity to follow the market price, keeping capital active and earning fees with minimal intervention."
+      - id: q4
+        prompt: "Why can DeFi protocols typically offer higher yields on deposited assets compared to traditional bank savings accounts?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "They operate without the overhead of branches, employees, and regulatory compliance costs, and depositors earn trading fees directly from market activity."
+            correct: true
+            feedback: "Correct. DeFi protocols are lean smart contracts that connect depositors directly to the economic activity generating returns. Without the operational overhead of traditional banks, a larger share of the value flows to liquidity providers."
+          - id: b
+            label: "DeFi protocols print new tokens to pay depositors, creating artificial yield that is not backed by real economic activity."
+            correct: false
+            feedback: "While some protocols use token incentives, the core yield from liquidity pools comes from real trading fees generated by actual swap volume."
+          - id: a
+            label: "DeFi protocols are insured by governments, so they can take on more risk and pass higher returns to depositors."
+            correct: false
+            feedback: "DeFi protocols are not government-insured. The higher yields come from the efficiency of the model, not from any safety guarantee."
+          - id: d
+            label: "DeFi yields are always higher because blockchain technology is inherently more profitable than traditional banking."
+            correct: false
+            feedback: "DeFi yields are not guaranteed to be higher. They fluctuate with trading volume and market conditions, and they come with risks like impermanent loss and smart contract vulnerabilities that bank deposits do not carry."
+        explanation: "Traditional banks offer savings rates of 0.01% to 0.50% because they carry massive operational overhead: branches, staff, compliance infrastructure. DeFi protocols operate as lean smart contracts, connecting depositors directly to trading fees and lending interest. Without intermediary costs, more of the generated value reaches the liquidity provider. However, higher yields come with higher risks including impermanent loss, smart contract bugs, and market volatility."

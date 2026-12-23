@@ -1,0 +1,97 @@
+id: lesson-gs1-dyor-project-research
+slug: dyor-project-research
+title: "DYOR: Researching Projects and Collections"
+skills:
+  - solana-fundamentals
+  - program-security
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "When analyzing a Solana token's holder distribution, what pattern should concern you most?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "The token creator's wallet holding exactly 0% of the supply after a fair launch"
+            correct: false
+            feedback: "Zero team allocation can mean the team has no long-term incentive. Some team allocation with vesting is often healthier than zero."
+          - id: b
+            label: "A few wallets holding the majority of supply, especially if they received tokens at launch with no vesting"
+            correct: true
+            feedback: "Correct. Heavy concentration in a few wallets with no lock-up means those holders can dump at any time, crashing the price for everyone else."
+          - id: d
+            label: "Multiple wallets holding between 1% and 5% of the total supply each"
+            correct: false
+            feedback: "This distribution pattern is relatively healthy. It suggests broad ownership without dangerous concentration."
+          - id: a
+            label: "A large number of small holders with no single wallet exceeding 2% of supply"
+            correct: false
+            feedback: "Widely distributed supply is a healthy sign. It means no single entity can easily crash the price."
+        explanation: "Concentrated ownership is one of the most dangerous patterns in token markets. If a few wallets hold the majority of supply with no vesting or lock-up, they can sell at any time and crash the price. Use on-chain explorers to check holder distribution before investing."
+      - id: q2
+        prompt: "How can you verify whether an NFT collection's trading volume is authentic?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "Compare the volume to the collection's social media follower count to see if they correlate"
+            correct: false
+            feedback: "Social media followers can be bought just as easily as volume can be faked. Correlation between fake metrics proves nothing."
+          - id: b
+            label: "Look at the total volume number and assume it is accurate if it exceeds a reasonable threshold"
+            correct: false
+            feedback: "High volume numbers can be entirely fabricated through wash trading. The number alone tells you nothing about authenticity."
+          - id: c
+            label: "Analyze the buyer/seller patterns on-chain: look for unique wallets, varied transaction sizes, and organic timing"
+            correct: true
+            feedback: "Correct. Genuine volume comes from many different wallets making varied-size transactions at natural intervals. Repetitive patterns between the same wallets indicate wash trading."
+          - id: a
+            label: "Check if the collection is listed on the most popular marketplace, since major platforms verify authenticity"
+            correct: false
+            feedback: "Being listed on a popular marketplace does not verify trading volume authenticity. Wash trading can happen on any platform."
+        explanation: "Authentic trading volume shows diverse buyer and seller wallets, varied transaction sizes, and organic timing patterns. Wash trading typically shows repetitive transactions between the same small set of wallets at regular intervals. On-chain explorers let you verify this directly."
+      - id: q3
+        prompt: "What makes a project's roadmap realistic rather than aspirational?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "It lists only high-level goals like 'global adoption' and 'ecosystem domination' without technical details"
+            correct: false
+            feedback: "Vague aspirational goals without technical specifics are a red flag. They compensate for the absence of real engineering work."
+          - id: a
+            label: "It promises to deliver revolutionary features across multiple blockchain networks within the first three months"
+            correct: false
+            feedback: "Overly ambitious short-term promises are a classic hype tactic. Realistic roadmaps acknowledge the time real development takes."
+          - id: c
+            label: "It has no specific dates because truly innovative projects cannot predict when breakthroughs will happen"
+            correct: false
+            feedback: "While exact dates can shift, a complete absence of timelines suggests the team has no concrete plan. Estimates with acknowledged uncertainty are healthy."
+          - id: b
+            label: "It includes concrete milestones with estimated timelines, acknowledges dependencies, and shows a track record of delivering on past commitments"
+            correct: true
+            feedback: "Correct. A realistic roadmap breaks work into achievable steps, provides time estimates, and ideally points to previous milestones the team has already delivered."
+        explanation: "Realistic roadmaps include specific milestones, estimated timelines, and clear dependencies. The best signal is a team that has already delivered on previous commitments -- past execution predicts future performance far better than promises do."
+      - id: q4
+        prompt: "What is the most reliable way to gauge a Solana project's community health?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "Count the total number of Discord members and Twitter followers"
+            correct: false
+            feedback: "Raw numbers are easily inflated with bots and purchased followers. They reveal nothing about genuine engagement."
+          - id: c
+            label: "Look at engagement quality: genuine discussions, developer responsiveness, organic growth patterns, and GitHub activity"
+            correct: true
+            feedback: "Correct. Real community health shows in the quality of conversations, the responsiveness of the team, the consistency of engagement over time, and ongoing development activity."
+          - id: d
+            label: "Review the project's token price chart to see if the community is buying consistently"
+            correct: false
+            feedback: "Price action reflects market speculation, not community health. A healthy community can exist alongside a declining token price."
+          - id: b
+            label: "Check whether the project's founder has been featured in mainstream media articles"
+            correct: false
+            feedback: "Media coverage can be purchased or earned through hype rather than substance. It does not indicate community health."
+        explanation: "Community health is measured by engagement quality, not quantity. Look for genuine discussions where real questions get thoughtful answers, consistent organic growth (not sudden spikes), regular development updates, and active GitHub repositories showing ongoing work."

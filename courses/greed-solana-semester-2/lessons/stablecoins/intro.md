@@ -1,0 +1,68 @@
+## Introduction
+
+This lesson on stablecoins is brought to you by Maurice, a long-time Solana builder, artist, and former Head of Growth at Lulo. Active in crypto since the early Bitcoin days, Maurice has helped grow some of Solana's most recognizable projects, including MonkeDAO and the Build With MonkeDAO Grant Program. In this lesson, he breaks down how stablecoins work, why they matter, and how they power the on-chain economy.
+
+Stablecoins — also known as digital dollars — represent one of the most significant innovations in blockchain technology. They solve the fundamental challenge of crypto volatility by pegging their value to a stable external asset, most commonly the U.S. dollar. The global stablecoin market has surpassed $250 billion in total capitalization, demonstrating their central role in the digital economy.
+
+## What Are Stablecoins?
+
+Stablecoins are cryptocurrencies designed to maintain a stable value by pegging their price to an external reference asset — the U.S. dollar, the Euro, gold, or other financial instruments. They provide consistent purchasing power in contrast to volatile assets like Bitcoin and SOL, making them ideal for everyday transactions, cross-border payments, and as a store of value.
+
+![Stablecoin types: fiat-backed, crypto-backed, commodity-backed, and algorithmic](assets/v01-stablecoin-types.webp)
+
+Stablecoins have become the bridge between traditional finance and DeFi. They let users participate in on-chain finance without exposure to crypto's extreme price volatility. Their stability comes from various collateralization mechanisms, each with different tradeoffs.
+
+## The Stablecoin Trilemma
+
+Every stablecoin issuer navigates a fundamental tradeoff called the **stablecoin trilemma**: the tension between **stability**, **decentralization**, and **capital efficiency**. No stablecoin can perfectly maximize all three:
+
+- **Fiat-backed** (USDC, USDT) — high stability and capital efficiency, but centralized around an issuer
+- **Crypto-collateralized** (USDS/DAI) — more decentralized, but requires over-collateralization (typically 150%+), reducing capital efficiency
+- **Algorithmic** (UST, USDe) — capital-efficient and potentially decentralized, but stability risk is highest
+
+## Types of Stablecoins
+
+### Fiat-Collateralized
+
+Fiat-backed stablecoins are backed by traditional currencies held in bank accounts and liquid instruments. For every token in circulation, the issuer holds an equivalent amount in reserve. Holders can redeem tokens for the underlying currency at a 1:1 ratio.
+
+The two dominant examples are **USDT** (Tether, ~$155 billion market cap) and **USDC** (Circle, ~$61 billion). Both are over-collateralized — Tether is the 19th largest holder of U.S. Treasuries globally. On Solana, USDC holds approximately 70% stablecoin market share.
+
+### Crypto-Collateralized
+
+Crypto-backed stablecoins use cryptocurrency deposited into smart contracts as collateral. Sky Protocol's **USDS** (formerly MakerDAO's DAI) requires users to deposit crypto at 150%+ collateralization ratios. The collateral can be verified in real-time on the blockchain — a transparency advantage over fiat-backed systems.
+
+### Commodity-Backed
+
+These stablecoins derive stability from physical assets, primarily gold. **PAXG** (Pax Gold) and **XAUT** (Tether Gold) represent ownership of specific gold bars stored in audited vaults. The combined commodity-backed market is approximately $1.1 billion.
+
+### Algorithmic
+
+Algorithmic stablecoins attempt to maintain stability through programmatic supply adjustments rather than traditional collateral. The collapse of **TerraUSD (UST)** in May 2022 — resulting in over $60 billion in losses — demonstrated that mathematical models alone cannot guarantee stability under extreme stress. Current algorithmic stablecoins like Ethena's USDe represent only about 1.4% of the market.
+
+## Where Are the Reserves?
+
+![How stablecoin reserves and redemption mechanisms work](assets/v02-stablecoin-reserves.webp)
+
+For fiat-backed stablecoins, reserves should be held in segregated accounts at regulated financial institutions. The proposed GENIUS Act mandates reserves in high-quality liquid assets with monthly independent attestations.
+
+For crypto-backed stablecoins like USDS, collateral is held in transparent smart contracts auditable in real-time. For commodity-backed tokens, physical backing is verified through third-party audits and unique serial number systems.
+
+## Stablecoins on Solana
+
+Solana hosts a diverse stablecoin ecosystem:
+
+- **USDC** — Circle's dollar stablecoin, the largest on Solana
+- **USDT** — Tether's dollar stablecoin, the largest globally
+- **PYUSD** — PayPal's regulated USD stablecoin
+- **USDS** — Sky Protocol's decentralized overcollateralized stablecoin
+- **EURC** — Circle's Euro-backed stablecoin
+- **BRZ** — Brazilian real-backed stablecoin for emerging markets
+
+## Key Takeaways
+
+- **Stablecoins** maintain a stable value by pegging to external assets, solving crypto's volatility problem.
+- The **stablecoin trilemma** means no coin perfectly achieves stability, decentralization, and capital efficiency.
+- **Fiat-backed stablecoins** (USDC, USDT) dominate with 95%+ market share due to their simplicity and regulatory compliance.
+- The **TerraUSD collapse** demonstrated the risks of purely algorithmic approaches.
+- Stablecoins are especially valuable in **emerging markets**, providing dollar-denominated access without traditional banking.

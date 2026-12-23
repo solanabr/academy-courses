@@ -1,0 +1,97 @@
+id: lesson-gid-advanced-liquidity
+slug: advanced-liquidity
+title: "Advanced Liquidity: From AMMs to CLMMs and DLMMs"
+skills:
+  - solana-fundamentals
+  - spl-tokens
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What is the main limitation of traditional AMMs like Uniswap V2 that concentrated liquidity models were designed to solve?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "Traditional AMMs spread liquidity across the entire price range from zero to infinity, leaving most capital inactive and earning no fees."
+            correct: true
+            feedback: "Correct. Because the constant-product formula distributes liquidity uniformly, the vast majority of deposited capital sits in price ranges where trading never occurs, resulting in poor capital efficiency."
+          - id: c
+            label: "Traditional AMMs require users to manually rebalance their positions every time the price moves."
+            correct: false
+            feedback: "Standard AMMs are actually fully passive -- they require no manual management. It is concentrated liquidity (CLMMs) that introduces the need for active position management."
+          - id: d
+            label: "Traditional AMMs charge higher fees than centralized exchanges, making them uncompetitive for traders."
+            correct: false
+            feedback: "AMM fee levels are set by pool parameters and are often competitive with centralized exchanges, especially on low-fee chains like Solana. The issue is capital efficiency for LPs, not fee competitiveness for traders."
+          - id: a
+            label: "Traditional AMMs cannot support stablecoin trading pairs."
+            correct: false
+            feedback: "Standard AMMs can and do support stablecoin pairs. The limitation is not about which assets they handle but about how efficiently they deploy capital across the price curve."
+        explanation: "The constant-product formula (x * y = k) used by traditional AMMs allocates liquidity uniformly from a price of zero to infinity. Since actual trading happens in a narrow band around the current market price, most deposited capital never participates in trades and earns no fees. This capital inefficiency is the core problem that concentrated and dynamic liquidity models address."
+      - id: q2
+        prompt: "An LP deposits SOL/USDC liquidity into a CLMM pool with a price range of $20 to $30. The price of SOL rises to $35. What happens to their position?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "The position automatically widens its range to follow the price, continuing to earn fees at $35."
+            correct: false
+            feedback: "CLMMs do not auto-adjust. The price range is fixed at the time of deposit. Automatic adjustment is a feature of DLMMs, not CLMMs."
+          - id: b
+            label: "The position is liquidated and the LP loses their deposited assets."
+            correct: false
+            feedback: "CLMM positions are not liquidated when price moves out of range. The assets remain in the pool but stop earning fees until the price returns or the LP manually repositions."
+          - id: c
+            label: "The position stops earning fees, the LP holds entirely USDC, and they must manually reposition to start earning again."
+            correct: true
+            feedback: "Correct. When the price moves above the upper bound of a CLMM range, the AMM has fully converted the position to the quote asset (USDC). The liquidity is inactive until the LP withdraws and creates a new position in a range that includes the current price."
+          - id: d
+            label: "The position continues earning fees at a reduced rate proportional to how far the price has moved beyond the range."
+            correct: false
+            feedback: "There is no reduced-rate earning outside the range. Once the price exits the defined bounds, the position earns zero fees. It is binary: in range or out of range."
+        explanation: "In a CLMM, liquidity is only active within the LP's chosen price range. When the market price moves above the upper bound, the position is fully converted to the quote asset and stops earning fees entirely. The LP must manually withdraw and reposition to resume earning. This active management requirement is the key trade-off CLMMs introduce in exchange for higher capital efficiency."
+      - id: q3
+        prompt: "How do DLMMs (Dynamic Liquidity Market Makers) like Meteora improve on the CLMM model?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "They spread liquidity across the full price range like traditional AMMs but with lower fees for traders."
+            correct: false
+            feedback: "DLMMs do not revert to full-range distribution. They maintain concentrated liquidity but automate the process of keeping it centered around the active trading price."
+          - id: b
+            label: "They automatically adjust liquidity ranges based on market conditions, reducing the need for manual rebalancing."
+            correct: true
+            feedback: "Correct. DLMMs dynamically reposition liquidity as the price moves, keeping capital active and earning fees without requiring the LP to manually monitor and adjust their position."
+          - id: a
+            label: "They eliminate impermanent loss entirely by using a fixed exchange rate between paired assets."
+            correct: false
+            feedback: "No liquidity model eliminates impermanent loss entirely. DLMMs reduce its impact through dynamic adjustment, but the fundamental trade-off of providing liquidity against a moving price still applies."
+          - id: d
+            label: "They restrict liquidity provision to whitelisted professional market makers for better execution."
+            correct: false
+            feedback: "DLMMs are permissionless, just like AMMs and CLMMs. Any user can provide liquidity. The improvement is in automated range management, not access control."
+        explanation: "CLMMs offer excellent capital efficiency but require LPs to actively manage their positions -- monitoring prices, withdrawing, and re-depositing in new ranges. DLMMs like Meteora on Solana automate this process by dynamically adjusting liquidity positions based on real-time market conditions. This keeps capital active and earning fees for longer periods while reducing the operational burden on liquidity providers."
+      - id: q4
+        prompt: "Which protocol pioneered the DLMM (Dynamic Liquidity Market Maker) model on Solana?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "Jupiter, through its aggregator routing engine."
+            correct: false
+            feedback: "Jupiter is a DEX aggregator that routes trades across multiple liquidity sources. It does not operate its own liquidity pools or implement the DLMM model."
+          - id: d
+            label: "Meteora, with its dynamic liquidity pools that automatically adjust positions."
+            correct: true
+            feedback: "Correct. Meteora is the prominent DLMM implementation on Solana, offering automated rebalancing mechanisms that dynamically adjust liquidity positions based on market demand."
+          - id: a
+            label: "Raydium, as an extension of its standard AMM pools."
+            correct: false
+            feedback: "Raydium offers both standard AMM and CLMM pools on Solana but did not pioneer the DLMM model. Its concentrated liquidity implementation follows the CLMM approach."
+          - id: c
+            label: "Orca, through its Whirlpool concentrated liquidity feature."
+            correct: false
+            feedback: "Orca Whirlpool is a CLMM implementation, not a DLMM. It offers concentrated liquidity with manual range selection, not the dynamic automated adjustment that defines DLMMs."
+        explanation: "Meteora pioneered the DLMM model on Solana, distinguishing itself from CLMM implementations like Raydium CLMM and Orca Whirlpool. While CLMMs require LPs to manually select and manage price ranges, Meteora's DLMM automatically adjusts liquidity positions, aiming to keep capital active and reduce the hands-on management that concentrated liquidity typically demands."

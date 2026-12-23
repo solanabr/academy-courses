@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:460px;height:500px;bottom:-280px;right:-240px;border-radius:48% 52% 56% 44% / 58% 42% 54% 50%;background:#306c40;opacity:0.5;"></div>
+  <div style="position:absolute;width:360px;height:400px;left:-180px;top:200px;border-radius:52% 48% 44% 56% / 46% 54% 50% 48%;background:#008b4c;opacity:0.45;"></div>
+  <div style="position:absolute;width:280px;height:280px;left:300px;top:-180px;border-radius:44% 56% 50% 50% / 52% 48% 52% 48%;background:#ffd23f;opacity:0.1;"></div>
+</div>
+<div class="viz">
+<style>
+  .flow-pipeline { display: flex; align-items: center; justify-content: center; gap: 14px;
+                   margin-top: 20px; flex-wrap: nowrap; }
+  .step { display: flex; flex-direction: column; align-items: center; gap: 8px;
+          min-width: 150px; max-width: 190px; }
+  .step-circle { width: 72px; height: 72px; border-radius: 50%; display: flex;
+                 align-items: center; justify-content: center;
+                 font-family: var(--font-display); font-weight: 900; font-size: 28px; }
+  .sc-yellow { background: var(--stbr-yellow); border: 3px solid var(--stbr-dark); color: var(--stbr-dark); }
+  .sc-dark { background: var(--surface-inverse); border: 3px solid var(--stbr-dark); color: var(--text-on-dark); }
+  .sc-green { background: var(--stbr-emerald); border: 3px solid var(--stbr-emerald-800); color: var(--text-on-brand); }
+  .step-label { font-family: var(--font-display); font-weight: 800; font-size: 15px;
+                color: var(--text-primary); text-align: center; line-height: 1.2; }
+  .step-desc { font-family: var(--font-body); font-weight: 500; font-size: 13px;
+               color: var(--text-secondary); text-align: center; line-height: 1.35; max-width: 170px; }
+  .flow-arrow { flex: 0 0 auto; }
+  .bottom-strip { margin-top: 32px; display: flex; gap: 16px; justify-content: center; }
+  .strip-card { background: var(--surface-card); border: 3px solid var(--stbr-dark);
+                border-radius: var(--radius-xl); padding: 16px 24px; flex: 0 1 320px;
+                text-align: center; }
+  .strip-card .sc-title { font-family: var(--font-display); font-weight: 800; font-size: 14px;
+                           color: var(--stbr-emerald); letter-spacing: 0.06em;
+                           text-transform: uppercase; margin-bottom: 6px; }
+  .strip-card .sc-body { font-family: var(--font-body); font-weight: 500; font-size: 14px;
+                          color: var(--text-secondary); line-height: 1.4; }
+</style>
+  <div class="stbr-eyebrow">on-chain governance</div>
+  <h2 class="viz-title">DAO governance flow &mdash; from token to execution</h2>
+  <div class="flow-pipeline">
+    <div class="step">
+      <div class="step-circle sc-yellow">1</div>
+      <div class="step-label">Token Holder</div>
+      <div class="step-desc">Wallet holds governance tokens that carry voting weight</div>
+    </div>
+    <svg class="flow-arrow" width="40" height="20" viewBox="0 0 40 20"><line x1="0" y1="10" x2="28" y2="10" stroke="#1B231D" stroke-width="2.5"/><polygon points="28,4 40,10 28,16" fill="#1B231D"/></svg>
+    <div class="step">
+      <div class="step-circle sc-dark">2</div>
+      <div class="step-label">Create Proposal</div>
+      <div class="step-desc">Submit a formal request for the DAO to take action</div>
+    </div>
+    <svg class="flow-arrow" width="40" height="20" viewBox="0 0 40 20"><line x1="0" y1="10" x2="28" y2="10" stroke="#1B231D" stroke-width="2.5"/><polygon points="28,4 40,10 28,16" fill="#1B231D"/></svg>
+    <div class="step">
+      <div class="step-circle sc-yellow">3</div>
+      <div class="step-label">Community Votes</div>
+      <div class="step-desc">Token holders vote Yes or No, weight scaled to holdings</div>
+    </div>
+    <svg class="flow-arrow" width="40" height="20" viewBox="0 0 40 20"><line x1="0" y1="10" x2="28" y2="10" stroke="#1B231D" stroke-width="2.5"/><polygon points="28,4 40,10 28,16" fill="#1B231D"/></svg>
+    <div class="step">
+      <div class="step-circle sc-dark">4</div>
+      <div class="step-label">Threshold Met</div>
+      <div class="step-desc">Proposal passes quorum and approval threshold</div>
+    </div>
+    <svg class="flow-arrow" width="40" height="20" viewBox="0 0 40 20"><line x1="0" y1="10" x2="28" y2="10" stroke="#008b4c" stroke-width="2.5"/><polygon points="28,4 40,10 28,16" fill="#008b4c"/></svg>
+    <div class="step">
+      <div class="step-circle sc-green">5</div>
+      <div class="step-label">Multi-Sig Executes</div>
+      <div class="step-desc">Squads signers co-sign the approved transaction</div>
+    </div>
+    <svg class="flow-arrow" width="40" height="20" viewBox="0 0 40 20"><line x1="0" y1="10" x2="28" y2="10" stroke="#008b4c" stroke-width="2.5"/><polygon points="28,4 40,10 28,16" fill="#008b4c"/></svg>
+    <div class="step">
+      <div class="step-circle sc-green">6</div>
+      <div class="step-label">On-Chain Action</div>
+      <div class="step-desc">Funds move, parameters change, or programs upgrade</div>
+    </div>
+  </div>
+  <div class="bottom-strip">
+    <div class="strip-card">
+      <div class="sc-title">Realms</div>
+      <div class="sc-body">Steps 1-4: deliberation and voting by token holders</div>
+    </div>
+    <div class="strip-card">
+      <div class="sc-title">Squads</div>
+      <div class="sc-body">Steps 5-6: multi-sig execution of approved actions</div>
+    </div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:380px;height:360px;bottom:-200px;left:-140px;border-radius:48% 52% 50% 50% / 50% 50% 50% 50%;background:var(--stbr-green);opacity:0.4;"></div>
+  <div style="position:absolute;width:300px;height:320px;right:-140px;top:-180px;border-radius:52% 48% 54% 46% / 46% 54% 46% 54%;background:var(--stbr-emerald);opacity:0.35;"></div>
+</div>
+<div class="viz">
+<style>
+  .tx-layout { display: flex; gap: 36px; margin-top: 24px; }
+  .tx-fields { flex: 0 0 420px; display: flex; flex-direction: column; gap: 12px; }
+  .tx-field { display: flex; align-items: center; gap: 14px; padding: 14px 18px;
+              background: var(--surface-card); border-radius: var(--radius-md);
+              border: var(--border-hair) solid var(--border-subtle); }
+  .tf-label { font-family: var(--font-display); font-stretch: var(--display-stretch);
+              font-weight: var(--weight-bold); font-size: var(--text-sm);
+              color: var(--text-primary); min-width: 140px; }
+  .tf-value { font-family: var(--font-mono); font-size: var(--text-xs);
+              color: var(--text-secondary); }
+  .tf-status { padding: 3px 10px; border-radius: var(--radius-pill);
+               background: var(--stbr-emerald); color: var(--stbr-cream);
+               font-family: var(--font-body); font-size: var(--text-xs);
+               font-weight: var(--weight-semibold); }
+  .tx-programs { flex: 1; background: var(--stbr-dark); border-radius: var(--radius-xl);
+                 padding: 28px 24px; color: var(--stbr-cream); }
+  .prog-title { font-family: var(--font-display); font-stretch: var(--display-stretch);
+                font-weight: var(--weight-bold); font-size: var(--text-lg);
+                color: var(--stbr-yellow); margin: 0 0 18px; }
+  .prog-chain { display: flex; flex-direction: column; gap: 10px; }
+  .prog-step { display: flex; gap: 12px; align-items: flex-start; }
+  .prog-dot { width: 28px; height: 28px; border-radius: 50%;
+              background: var(--stbr-emerald); display: flex; align-items: center;
+              justify-content: center; font-family: var(--font-display);
+              font-weight: var(--weight-bold); font-size: 12px;
+              color: var(--stbr-cream); flex-shrink: 0; margin-top: 2px; }
+  .prog-info { flex: 1; }
+  .prog-name { font-family: var(--font-body); font-weight: var(--weight-semibold);
+               font-size: var(--text-sm); color: var(--stbr-cream); margin: 0 0 2px; }
+  .prog-instr { font-family: var(--font-mono); font-size: var(--text-xs);
+                color: var(--stbr-ink-300); margin: 0; }
+  .prog-connector { width: 2px; height: 12px; background: rgba(245,232,202,0.15);
+                    margin-left: 13px; }
+</style>
+  <div class="stbr-eyebrow">ONCHAIN EXPLORERS</div>
+  <h2 class="viz-title">Anatomy of a Solana Transaction</h2>
+  <div class="tx-layout">
+    <div class="tx-fields">
+      <div class="tx-field">
+        <span class="tf-label">Status</span>
+        <span class="tf-status">Success</span>
+      </div>
+      <div class="tx-field">
+        <span class="tf-label">Signature</span>
+        <span class="tf-value">5Kz7...mR9x</span>
+      </div>
+      <div class="tx-field">
+        <span class="tf-label">Block</span>
+        <span class="tf-value">312,847,291</span>
+      </div>
+      <div class="tx-field">
+        <span class="tf-label">Fee</span>
+        <span class="tf-value">0.000005 SOL</span>
+      </div>
+      <div class="tx-field">
+        <span class="tf-label">Signer</span>
+        <span class="tf-value">7xKX...4pBn</span>
+      </div>
+      <div class="tx-field">
+        <span class="tf-label">Token Transfer</span>
+        <span class="tf-value">100 USDC &rarr; 0.65 SOL</span>
+      </div>
+    </div>
+    <div class="tx-programs">
+      <p class="prog-title">Program Interactions</p>
+      <div class="prog-chain">
+        <div class="prog-step">
+          <div class="prog-dot">1</div>
+          <div class="prog-info">
+            <p class="prog-name">Jupiter Aggregator</p>
+            <p class="prog-instr">route_swap()</p>
+          </div>
+        </div>
+        <div class="prog-connector"></div>
+        <div class="prog-step">
+          <div class="prog-dot">2</div>
+          <div class="prog-info">
+            <p class="prog-name">Raydium CLMM</p>
+            <p class="prog-instr">swap_v2()</p>
+          </div>
+        </div>
+        <div class="prog-connector"></div>
+        <div class="prog-step">
+          <div class="prog-dot">3</div>
+          <div class="prog-info">
+            <p class="prog-name">SPL Token Program</p>
+            <p class="prog-instr">transfer()</p>
+          </div>
+        </div>
+        <div class="prog-connector"></div>
+        <div class="prog-step">
+          <div class="prog-dot">4</div>
+          <div class="prog-info">
+            <p class="prog-name">System Program</p>
+            <p class="prog-instr">transfer() &mdash; SOL to signer</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

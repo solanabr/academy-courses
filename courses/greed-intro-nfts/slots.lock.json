@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "slots": {
+    "lesson-gin-what-is-an-nft": 0,
+    "lesson-gin-nft-mechanics": 1,
+    "lesson-gin-minting-nfts": 2,
+    "lesson-gin-nft-types": 3
+  },
+  "retired": [],
+  "next": 4
+}

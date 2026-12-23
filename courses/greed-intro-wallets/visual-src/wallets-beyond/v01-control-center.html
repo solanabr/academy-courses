@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:490px;height:440px;bottom:-260px;left:-260px;border-radius:48% 56% 44% 52% / 54% 46% 58% 50%;background:#306c40;opacity:0.5;"></div>
+  <div style="position:absolute;width:400px;height:420px;right:-200px;top:80px;border-radius:52% 44% 60% 48% / 46% 58% 44% 56%;background:#008b4c;opacity:0.5;"></div>
+</div>
+<div class="viz">
+<style>
+  .hub-layout { display: flex; align-items: center; justify-content: center; gap: 0; margin-top: 16px; position: relative; min-height: 520px; }
+  .hub-center { width: 200px; height: 200px; border-radius: 50%; background: var(--surface-inverse);
+                display: flex; align-items: center; justify-content: center; flex-direction: column;
+                position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 2; }
+  .hub-label { font-family: var(--font-display); font-weight: 900; font-size: 26px;
+               color: var(--stbr-cream); letter-spacing: 0.04em; }
+  .hub-sub { font-family: var(--font-body); font-weight: 600; font-size: 12px;
+             color: var(--stbr-ink-300); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 4px; }
+  .spoke-ring { position: relative; width: 700px; height: 520px; }
+  .spoke { position: absolute; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .spoke-node { width: 160px; padding: 18px 12px; background: var(--surface-card);
+                border: 3px solid var(--stbr-dark); border-radius: var(--radius-xl);
+                text-align: center; }
+  .spoke-icon { font-family: var(--font-display); font-weight: 900; font-size: 28px;
+                color: var(--stbr-emerald); margin-bottom: 4px; }
+  .spoke-title { font-family: var(--font-display); font-weight: 800; font-size: 16px;
+                 color: var(--text-primary); }
+  .spoke-desc { font-family: var(--font-body); font-weight: 500; font-size: 12px;
+                color: var(--text-secondary); margin-top: 4px; line-height: 1.4; }
+  .s-top { left: 50%; top: 0; transform: translateX(-50%); }
+  .s-top-right { right: 0; top: 72px; }
+  .s-bot-right { right: 0; bottom: 72px; }
+  .s-bottom { left: 50%; bottom: 0; transform: translateX(-50%); }
+  .s-top-left { left: 0; top: 72px; }
+  .s-bot-left { left: 0; bottom: 72px; }
+  .conn-lines { position: absolute; inset: 0; z-index: 1; }
+</style>
+  <div class="stbr-eyebrow">the modern wallet</div>
+  <h2 class="viz-title">your wallet is a control center</h2>
+  <div class="hub-layout">
+    <div class="spoke-ring">
+      <svg class="conn-lines" viewBox="0 0 700 520" fill="none">
+        <line x1="350" y1="260" x2="350" y2="100" stroke="var(--stbr-emerald)" stroke-width="2.5" stroke-dasharray="8 6" />
+        <line x1="350" y1="260" x2="610" y2="145" stroke="var(--stbr-emerald)" stroke-width="2.5" stroke-dasharray="8 6" />
+        <line x1="350" y1="260" x2="610" y2="375" stroke="var(--stbr-emerald)" stroke-width="2.5" stroke-dasharray="8 6" />
+        <line x1="350" y1="260" x2="350" y2="420" stroke="var(--stbr-emerald)" stroke-width="2.5" stroke-dasharray="8 6" />
+        <line x1="350" y1="260" x2="90" y2="145" stroke="var(--stbr-emerald)" stroke-width="2.5" stroke-dasharray="8 6" />
+      </svg>
+      <div class="hub-center">
+        <div class="hub-label">WALLET</div>
+        <div class="hub-sub">private key</div>
+      </div>
+      <div class="spoke s-top">
+        <div class="spoke-node">
+          <div class="spoke-icon">ID</div>
+          <div class="spoke-title">Identity</div>
+          <div class="spoke-desc">Sign in to any dApp with one address</div>
+        </div>
+      </div>
+      <div class="spoke s-top-right">
+        <div class="spoke-node">
+          <div class="spoke-icon">GOV</div>
+          <div class="spoke-title">Governance</div>
+          <div class="spoke-desc">Vote on proposals, delegate power</div>
+        </div>
+      </div>
+      <div class="spoke s-bot-right">
+        <div class="spoke-node">
+          <div class="spoke-icon">TX</div>
+          <div class="spoke-title">Tokens</div>
+          <div class="spoke-desc">Hold, send, swap, and stake assets</div>
+        </div>
+      </div>
+      <div class="spoke s-bottom">
+        <div class="spoke-node">
+          <div class="spoke-icon">dApp</div>
+          <div class="spoke-title">Applications</div>
+          <div class="spoke-desc">DeFi, NFTs, social, and more</div>
+        </div>
+      </div>
+      <div class="spoke s-top-left">
+        <div class="spoke-node">
+          <div class="spoke-icon">CRED</div>
+          <div class="spoke-title">Credentials</div>
+          <div class="spoke-desc">Portable reputation and proof of membership</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:460px;height:440px;bottom:-260px;left:-180px;border-radius:48% 52% 54% 46% / 50% 50% 50% 50%;background:var(--stbr-emerald);opacity:0.4;"></div>
+  <div style="position:absolute;width:380px;height:360px;right:-200px;top:-200px;border-radius:52% 48% 44% 56% / 46% 54% 46% 54%;background:var(--stbr-green);opacity:0.35;"></div>
+</div>
+<div class="viz">
+<style>
+  .decision { display: flex; flex-direction: column; gap: 24px; margin-top: 24px; }
+  .question-row { display: flex; gap: 24px; align-items: stretch; }
+  .q-box { background: var(--stbr-dark); color: var(--stbr-cream); border-radius: var(--radius-xl);
+           padding: 28px 32px; flex: 0 0 320px; display: flex; align-items: center; }
+  .q-text { font-family: var(--font-display); font-stretch: var(--display-stretch);
+            font-weight: var(--weight-bold); font-size: var(--text-xl);
+            line-height: var(--leading-snug); }
+  .answers { display: flex; gap: 16px; flex: 1; }
+  .answer { flex: 1; border-radius: var(--radius-lg); padding: 24px 20px;
+            border: var(--border-hair) solid var(--border-subtle); }
+  .answer-yes { background: rgba(0,139,76,0.08); border-color: var(--stbr-emerald); }
+  .answer-no { background: rgba(255,210,63,0.08); border-color: var(--stbr-yellow); }
+  .answer-tag { font-family: var(--font-display); font-stretch: var(--display-stretch);
+                font-weight: var(--weight-bold); font-size: var(--text-xs);
+                letter-spacing: var(--tracking-caps); text-transform: uppercase;
+                margin: 0 0 8px; }
+  .tag-yes { color: var(--stbr-emerald); }
+  .tag-no { color: var(--stbr-yellow-700); }
+  .answer-label { font-family: var(--font-display); font-stretch: var(--display-stretch);
+                  font-weight: var(--weight-bold); font-size: var(--text-lg);
+                  color: var(--text-primary); margin: 0 0 6px; }
+  .answer-desc { font-family: var(--font-body); font-size: var(--text-sm);
+                 color: var(--text-secondary); margin: 0; line-height: var(--leading-normal); }
+  .footnote { font-family: var(--font-body); font-size: var(--text-sm);
+              color: var(--text-muted); margin: 8px 0 0; padding-top: 16px;
+              border-top: var(--border-hair) solid var(--border-subtle); }
+</style>
+  <div class="stbr-eyebrow">THE FOUR TYPES OF NFT</div>
+  <h2 class="viz-title">Choosing the Right NFT Type</h2>
+  <div class="decision">
+    <div class="question-row">
+      <div class="q-box">
+        <p class="q-text">Should the asset be exactly the same forever?</p>
+      </div>
+      <div class="answers">
+        <div class="answer answer-yes">
+          <p class="answer-tag tag-yes">Yes &rarr; Immutable</p>
+          <p class="answer-label">Art, Credentials, Receipts</p>
+          <p class="answer-desc">Freeze the metadata at mint. Removes the creator from the equation. Buyers trust the asset, not the person.</p>
+        </div>
+        <div class="answer answer-no">
+          <p class="answer-tag tag-no">No &rarr; Mutable</p>
+          <p class="answer-label">Games, Reveals, Memberships</p>
+          <p class="answer-desc">Keep update authority. The asset evolves over time. Buyers trust you to use edit power responsibly.</p>
+        </div>
+      </div>
+    </div>
+    <div class="question-row">
+      <div class="q-box">
+        <p class="q-text">Should multiple identical copies exist?</p>
+      </div>
+      <div class="answers">
+        <div class="answer answer-yes">
+          <p class="answer-tag tag-yes">No &rarr; One-of-One</p>
+          <p class="answer-label">Unique, Singular Assets</p>
+          <p class="answer-desc">No duplicates, no editions. Each token is one of a kind with its own provenance history.</p>
+        </div>
+        <div class="answer answer-no">
+          <p class="answer-tag tag-no">Yes &rarr; Edition</p>
+          <p class="answer-label">Multiple Identical Copies</p>
+          <p class="answer-desc">Same artwork or asset minted N times. Each copy is individually owned but interchangeable.</p>
+        </div>
+      </div>
+    </div>
+    <p class="footnote">You can lock a mutable NFT later by revoking update authority, but you can never unlock an immutable one.</p>
+  </div>
+</div>
+</body></html>

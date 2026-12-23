@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:500px;height:450px;top:-260px;left:-220px;border-radius:58% 42% 50% 50% / 44% 56% 44% 56%;background:#306c40;opacity:0.5;"></div>
+  <div style="position:absolute;width:550px;height:500px;bottom:-310px;right:-240px;border-radius:45% 55% 48% 52% / 52% 48% 52% 48%;background:#008b4c;opacity:0.5;"></div>
+</div>
+<div class="viz">
+<style>
+  .panels {
+    display: flex;
+    gap: 28px;
+    margin-top: 24px;
+  }
+  .panel {
+    flex: 1;
+    background: var(--surface-card);
+    border: var(--border-thin) solid var(--border-subtle);
+    border-radius: var(--radius-xl);
+    padding: 28px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .panel-header {
+    font-family: var(--font-display);
+    font-stretch: var(--display-stretch);
+    font-weight: var(--weight-extrabold);
+    font-size: var(--text-xl);
+    color: var(--text-primary);
+    text-align: center;
+  }
+  .panel-sub {
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+    text-align: center;
+    line-height: var(--leading-snug);
+  }
+  .chart-area {
+    flex: 1;
+    min-height: 260px;
+    position: relative;
+    border-left: 2px solid var(--stbr-ink-300);
+    border-bottom: 2px solid var(--stbr-ink-300);
+    margin-top: 8px;
+  }
+  .axis-label-y {
+    position: absolute;
+    left: -8px;
+    top: 50%;
+    transform: translateX(-100%) rotate(-90deg);
+    transform-origin: right center;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--text-muted);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .axis-label-x {
+    position: absolute;
+    bottom: -22px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--text-muted);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+  /* AMM: flat bar across full width */
+  .amm-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 50px;
+    background: var(--stbr-emerald);
+    opacity: 0.7;
+    border-radius: 4px 4px 0 0;
+  }
+  .amm-label {
+    position: absolute;
+    bottom: 56px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: var(--font-body);
+    font-size: var(--text-xs);
+    font-weight: var(--weight-semibold);
+    color: var(--stbr-emerald);
+    white-space: nowrap;
+  }
+  .price-line {
+    position: absolute;
+    bottom: 0;
+    width: 2px;
+    background: var(--stbr-yellow);
+    top: 0;
+  }
+  .price-dot {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--stbr-yellow);
+    top: -5px;
+    left: -4px;
+  }
+  .price-tag {
+    position: absolute;
+    top: -24px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: var(--stbr-yellow-700);
+    font-weight: var(--weight-bold);
+    white-space: nowrap;
+  }
+  /* CLMM: tall concentrated bar in center range */
+  .clmm-bar {
+    position: absolute;
+    bottom: 0;
+    left: 30%;
+    width: 40%;
+    height: 180px;
+    background: var(--stbr-green);
+    opacity: 0.8;
+    border-radius: 4px 4px 0 0;
+  }
+  .clmm-label {
+    position: absolute;
+    bottom: 186px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: var(--font-body);
+    font-size: var(--text-xs);
+    font-weight: var(--weight-semibold);
+    color: var(--stbr-green);
+    white-space: nowrap;
+  }
+  .range-bracket {
+    position: absolute;
+    bottom: -14px;
+    left: 30%;
+    width: 40%;
+    border-bottom: 2px solid var(--stbr-green);
+    border-left: 2px solid var(--stbr-green);
+    border-right: 2px solid var(--stbr-green);
+    height: 8px;
+  }
+  .range-text {
+    position: absolute;
+    bottom: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    color: var(--stbr-green);
+    white-space: nowrap;
+  }
+  /* DLMM: bar that follows the price indicator */
+  .dlmm-bar {
+    position: absolute;
+    bottom: 0;
+    left: 35%;
+    width: 36%;
+    height: 170px;
+    background: var(--stbr-dark);
+    opacity: 0.75;
+    border-radius: 4px 4px 0 0;
+  }
+  .dlmm-arrow-left {
+    position: absolute;
+    bottom: 80px;
+    left: calc(35% - 32px);
+    font-family: var(--font-display);
+    font-size: 22px;
+    color: var(--stbr-dark);
+    opacity: 0.4;
+  }
+  .dlmm-arrow-right {
+    position: absolute;
+    bottom: 80px;
+    left: calc(71% + 8px);
+    font-family: var(--font-display);
+    font-size: 22px;
+    color: var(--stbr-dark);
+    opacity: 0.4;
+  }
+  .dlmm-label {
+    position: absolute;
+    bottom: 176px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: var(--font-body);
+    font-size: var(--text-xs);
+    font-weight: var(--weight-semibold);
+    color: var(--stbr-dark);
+    white-space: nowrap;
+  }
+  .traits {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: auto;
+  }
+  .trait {
+    background: var(--surface-paper);
+    border-radius: var(--radius-pill);
+    padding: 4px 12px;
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: var(--weight-medium);
+    color: var(--text-secondary);
+  }
+</style>
+  <div class="stbr-eyebrow">ADVANCED LIQUIDITY</div>
+  <h2 class="viz-title">AMM vs CLMM vs DLMM</h2>
+
+  <div class="panels">
+    <!-- Panel 1: AMM -->
+    <div class="panel">
+      <div class="panel-header">Standard AMM</div>
+      <div class="panel-sub">Uniswap V2, Raydium Legacy</div>
+      <div class="chart-area">
+        <div class="axis-label-y">Liquidity</div>
+        <div class="axis-label-x">Price</div>
+        <div class="amm-bar"></div>
+        <div class="amm-label">Capital spread across entire range</div>
+        <div class="price-line" style="left:50%;">
+          <div class="price-dot"></div>
+          <div class="price-tag">Current price</div>
+        </div>
+      </div>
+      <div class="traits">
+        <span class="trait">Passive</span>
+        <span class="trait">Simple</span>
+        <span class="trait">Low efficiency</span>
+      </div>
+    </div>
+
+    <!-- Panel 2: CLMM -->
+    <div class="panel">
+      <div class="panel-header">CLMM</div>
+      <div class="panel-sub">Uniswap V3, Raydium, Orca Whirlpool</div>
+      <div class="chart-area">
+        <div class="axis-label-y">Liquidity</div>
+        <div class="axis-label-x">Price</div>
+        <div class="clmm-bar"></div>
+        <div class="clmm-label">Concentrated in active range</div>
+        <div class="range-bracket">
+          <div class="range-text">User-defined range</div>
+        </div>
+        <div class="price-line" style="left:50%;">
+          <div class="price-dot"></div>
+          <div class="price-tag">Current price</div>
+        </div>
+      </div>
+      <div class="traits">
+        <span class="trait">Capital efficient</span>
+        <span class="trait">Manual management</span>
+      </div>
+    </div>
+
+    <!-- Panel 3: DLMM -->
+    <div class="panel">
+      <div class="panel-header">DLMM</div>
+      <div class="panel-sub">Meteora on Solana</div>
+      <div class="chart-area">
+        <div class="axis-label-y">Liquidity</div>
+        <div class="axis-label-x">Price</div>
+        <div class="dlmm-bar"></div>
+        <div class="dlmm-label">Dynamically adjusts with price</div>
+        <div class="dlmm-arrow-left">&#10094;</div>
+        <div class="dlmm-arrow-right">&#10095;</div>
+        <div class="price-line" style="left:53%;">
+          <div class="price-dot"></div>
+          <div class="price-tag">Price moves</div>
+        </div>
+      </div>
+      <div class="traits">
+        <span class="trait">Automated</span>
+        <span class="trait">High efficiency</span>
+        <span class="trait">Adaptive</span>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

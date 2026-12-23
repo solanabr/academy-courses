@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+
+  .checklist {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 40px;
+    margin-top: 28px;
+  }
+  .check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background: var(--surface-card);
+    border: var(--border-hair) solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: 20px 24px;
+  }
+  .check-icon {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--stbr-emerald);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+  }
+  .check-icon::after {
+    content: "";
+    display: block;
+    width: 10px;
+    height: 16px;
+    border-right: 3px solid var(--stbr-cream);
+    border-bottom: 3px solid var(--stbr-cream);
+    transform: rotate(45deg) translate(-1px, -1px);
+  }
+  .check-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .check-title {
+    font-family: var(--font-display);
+    font-stretch: var(--display-stretch);
+    font-weight: var(--weight-bold);
+    font-size: var(--text-lg);
+    color: var(--text-primary);
+    line-height: 1.2;
+  }
+  .check-desc {
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+    color: var(--text-muted);
+    line-height: 1.4;
+  }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:480px;height:500px;bottom:-290px;left:-260px;border-radius:55% 42% 50% 48% / 45% 60% 48% 52%;background:#306c40;opacity:0.5;"></div>
+  <div style="position:absolute;width:440px;height:420px;right:-220px;top:120px;border-radius:42% 56% 48% 52% / 58% 44% 56% 46%;background:#008b4c;opacity:0.5;"></div>
+</div>
+<div class="viz">
+  <div class="stbr-eyebrow">TOKEN SECURITY</div>
+  <h2 class="viz-title">Security Checklist</h2>
+  <div class="checklist">
+    <div class="check-item">
+      <div class="check-icon"></div>
+      <div class="check-text">
+        <div class="check-title">Check Mint Authority</div>
+        <div class="check-desc">Verify mint authority is revoked or controlled by a multisig</div>
+      </div>
+    </div>
+    <div class="check-item">
+      <div class="check-icon"></div>
+      <div class="check-text">
+        <div class="check-title">Verify Contract Immutability</div>
+        <div class="check-desc">Confirm the program is locked or upgrades require a timelock</div>
+      </div>
+    </div>
+    <div class="check-item">
+      <div class="check-icon"></div>
+      <div class="check-text">
+        <div class="check-title">Review Multisig Setup</div>
+        <div class="check-desc">Ensure no single wallet controls privileged operations</div>
+      </div>
+    </div>
+    <div class="check-item">
+      <div class="check-icon"></div>
+      <div class="check-text">
+        <div class="check-title">Audit Metadata Mutability</div>
+        <div class="check-desc">Check whether token metadata can be changed after mint</div>
+      </div>
+    </div>
+    <div class="check-item">
+      <div class="check-icon"></div>
+      <div class="check-text">
+        <div class="check-title">Look for Hidden Functions</div>
+        <div class="check-desc">Review contract code for backdoors, pause switches, or drain logic</div>
+      </div>
+    </div>
+    <div class="check-item">
+      <div class="check-icon"></div>
+      <div class="check-text">
+        <div class="check-title">Check Liquidity Locks</div>
+        <div class="check-desc">Verify that initial liquidity is locked and cannot be pulled instantly</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

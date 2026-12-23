@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:480px;height:460px;bottom:-280px;left:-200px;border-radius:54% 46% 48% 52% / 50% 50% 50% 50%;background:var(--stbr-green);opacity:0.4;"></div>
+  <div style="position:absolute;width:340px;height:360px;right:-160px;top:-200px;border-radius:46% 54% 52% 48% / 48% 52% 48% 52%;background:var(--stbr-emerald);opacity:0.35;"></div>
+</div>
+<div class="viz">
+<style>
+  .chains { display: flex; gap: 40px; margin-top: 24px; }
+  .chain-col { flex: 1; }
+  .chain-header { font-family: var(--font-display); font-stretch: var(--display-stretch);
+                  font-weight: var(--weight-extrabold); font-size: var(--text-xl);
+                  color: var(--text-primary); margin: 0 0 20px; padding-bottom: 12px;
+                  border-bottom: 2px solid var(--border-subtle); }
+  .std-card { background: var(--surface-card); border-radius: var(--radius-lg);
+              padding: 24px; border: var(--border-hair) solid var(--border-subtle);
+              margin-bottom: 16px; }
+  .std-card:last-child { margin-bottom: 0; }
+  .std-name { font-family: var(--font-display); font-stretch: var(--display-stretch);
+              font-weight: var(--weight-bold); font-size: var(--text-lg);
+              color: var(--text-primary); margin: 0 0 6px; }
+  .std-desc { font-family: var(--font-body); font-size: var(--text-sm);
+              color: var(--text-secondary); margin: 0; line-height: var(--leading-normal); }
+  .std-badge { display: inline-block; font-family: var(--font-display);
+               font-stretch: var(--display-stretch); font-weight: var(--weight-bold);
+               font-size: var(--text-xs); letter-spacing: var(--tracking-wide);
+               padding: 3px 10px; border-radius: var(--radius-sm); margin-bottom: 10px; }
+  .badge-eth { background: rgba(0,139,76,0.12); color: var(--stbr-emerald); }
+  .badge-sol { background: rgba(255,210,63,0.2); color: var(--stbr-yellow-700); }
+</style>
+  <div class="stbr-eyebrow">NFT MECHANICS</div>
+  <h2 class="viz-title">Token Standards Compared</h2>
+  <div class="chains">
+    <div class="chain-col">
+      <p class="chain-header">Ethereum</p>
+      <div class="std-card">
+        <div class="std-badge badge-eth">ERC-721</div>
+        <p class="std-name">Classic NFT Standard</p>
+        <p class="std-desc">One token per contract call. The original standard for unique, one-of-a-kind tokens.</p>
+      </div>
+      <div class="std-card">
+        <div class="std-badge badge-eth">ERC-1155</div>
+        <p class="std-name">Multi-Token Standard</p>
+        <p class="std-desc">Holds fungible and non-fungible tokens in one contract. Ideal for games with currency and items.</p>
+      </div>
+    </div>
+    <div class="chain-col">
+      <p class="chain-header">Solana</p>
+      <div class="std-card">
+        <div class="std-badge badge-sol">TOKEN METADATA</div>
+        <p class="std-name">Metaplex Original</p>
+        <p class="std-desc">The standard behind most Solana NFTs since 2021. Universal wallet and marketplace support.</p>
+      </div>
+      <div class="std-card">
+        <div class="std-badge badge-sol">METAPLEX CORE</div>
+        <p class="std-name">Next-Gen Standard</p>
+        <p class="std-desc">Single-account design cuts mint cost ~80% and enforces royalties at the program level.</p>
+      </div>
+      <div class="std-card">
+        <div class="std-badge badge-sol">cNFTs</div>
+        <p class="std-name">Compressed NFTs</p>
+        <p class="std-desc">Merkle-tree compression enables millions of mints at minimal cost. Powers airdrops and badges.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

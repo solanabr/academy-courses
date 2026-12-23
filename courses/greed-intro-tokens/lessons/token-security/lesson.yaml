@@ -1,0 +1,97 @@
+id: lesson-git-token-security
+slug: token-security
+title: "Token Security"
+skills:
+  - spl-tokens
+  - program-security
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What is the core tradeoff between mutable and immutable token contracts?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "Immutable contracts cost more gas to deploy, so most projects choose mutable contracts to save money."
+            correct: false
+            feedback: "Deployment cost is not the deciding factor. The choice is about governance, trust, and long-term maintainability rather than transaction fees."
+          - id: d
+            label: "Mutable and immutable contracts behave identically once deployed; the difference only matters during development."
+            correct: false
+            feedback: "The difference persists after deployment. A mutable contract can have its logic changed post-launch, which fundamentally affects how users interact with and trust the token."
+          - id: a
+            label: "Mutable contracts are always insecure, while immutable contracts are always safe."
+            correct: false
+            feedback: "Mutability is a design choice, not inherently insecure. Many legitimate protocols use mutable contracts with proper safeguards like timelocks and multisigs."
+          - id: b
+            label: "Mutable contracts allow upgrades and bug fixes but increase the attack surface, while immutable contracts are trustless and predictable but cannot be fixed once deployed."
+            correct: true
+            feedback: "This captures the fundamental tension: flexibility enables evolution but requires trust in the upgrade authority, while immutability removes that trust requirement but locks in any bugs forever."
+        explanation: "Mutable contracts give teams the power to fix bugs, add features, and respond to exploits, but that same power means they can also change the rules on users. Immutable contracts remove that risk entirely by locking the code, but any flaw discovered after deployment is permanent. The best approach depends on the project's maturity, governance model, and the specific risks involved."
+      - id: q2
+        prompt: "A new SPL token launches on Solana. The team says the token has a fixed supply of 1 billion. You check the on-chain data and find the mint authority has NOT been revoked. What does this mean?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "Nothing concerning. The mint authority is just a label and cannot actually create new tokens after the initial mint."
+            correct: false
+            feedback: "The mint authority is not just a label. It is an on-chain permission that grants the holder the ability to mint additional tokens at any time."
+          - id: b
+            label: "The team can mint additional tokens at any time, potentially diluting holders and breaking the stated fixed supply."
+            correct: true
+            feedback: "An unrevoked mint authority means the holder retains full power to create new tokens, regardless of any off-chain promises about a fixed supply."
+          - id: c
+            label: "The token is a confirmed scam and should be avoided immediately."
+            correct: false
+            feedback: "While an unrevoked mint authority is a risk factor, some legitimate projects retain it for valid reasons like staking rewards or protocol upgrades. It is a warning sign, not automatic proof of fraud."
+          - id: d
+            label: "It means the token uses Token-2022 instead of the original SPL Token Program."
+            correct: false
+            feedback: "Mint authority is a feature of both the original Token Program and Token-2022. The token standard is unrelated to whether the mint authority has been revoked."
+        explanation: "On Solana, the mint authority is the account that can create new tokens. If it is never revoked after the initial mint, the holder can inflate the supply at will. This directly contradicts any claim of a fixed supply. Revoking mint authority is one of the most important steps a team can take to build trust, and verifying it is one of the simplest security checks a user can perform."
+      - id: q3
+        prompt: "Which of the following accurately describes a modern token standard that extends beyond basic ERC-20 or SPL functionality?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "ERC-6551 allows any ERC-20 token to automatically become an NFT when its price exceeds a threshold set in the contract."
+            correct: false
+            feedback: "ERC-6551 turns NFTs into wallets with their own identity, allowing an NFT to own other assets. It has nothing to do with converting fungible tokens into NFTs based on price."
+          - id: c
+            label: "Compressed NFTs on Solana store metadata in an off-chain Merkle tree with only a hash on-chain, drastically reducing minting costs for large collections."
+            correct: true
+            feedback: "Compressed NFTs use state compression to store metadata off-chain in a Merkle tree while anchoring a cryptographic proof on-chain, enabling millions of NFTs to be minted at a fraction of the cost."
+          - id: a
+            label: "ERC-4626 is a standard for non-fungible tokens that enables unique digital collectibles with built-in royalty enforcement."
+            correct: false
+            feedback: "ERC-4626 is a tokenized vault standard for yield strategies, not an NFT standard. It standardizes how deposit and withdrawal logic works for yield-bearing vaults."
+          - id: b
+            label: "Account-bound tokens are transferable assets that gain value the more they are traded between wallets."
+            correct: false
+            feedback: "Account-bound tokens are explicitly non-transferable. They represent credentials, achievements, or identity that are tied to a specific account and cannot be moved."
+        explanation: "Modern token standards push well beyond basic fungibility and ownership. ERC-4626 standardizes yield vaults, ERC-6551 gives NFTs wallet-like identity, compressed NFTs on Solana use Merkle trees for mass-scale low-cost minting, and account-bound tokens create non-transferable credentials. Each standard addresses a specific limitation of earlier designs and introduces new trade-offs in complexity, cost, and trust."
+      - id: q4
+        prompt: "You are evaluating a token project's security posture. Which combination of practices represents the strongest protection for token holders?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "The team promises on social media that they will never rug, and the contract has been deployed for over a year without incident."
+            correct: false
+            feedback: "Social media promises carry no on-chain enforcement. Time without incident is not proof of safety since an exploit or rug can happen at any point if the technical safeguards are absent."
+          - id: b
+            label: "The contract uses a multisig for upgrade authority, mint authority has been revoked, metadata is marked immutable, and an independent audit has been completed."
+            correct: true
+            feedback: "This combination covers the major attack vectors: multisig prevents unilateral upgrades, revoked mint authority prevents supply inflation, immutable metadata prevents post-mint tampering, and an audit provides independent verification of the code."
+          - id: c
+            label: "The token uses the latest token standard available, which automatically includes all security features by default."
+            correct: false
+            feedback: "No token standard automatically enforces all security best practices. Standards provide a framework, but the actual security depends on how the contract is configured, deployed, and managed."
+          - id: d
+            label: "The contract source code is closed-source to prevent hackers from finding vulnerabilities, and only the team has access to the upgrade keys."
+            correct: false
+            feedback: "Closed-source code prevents public scrutiny and trust. Security through obscurity is not a valid strategy. A single key holder for upgrades is a centralization risk, not a security feature."
+        explanation: "Strong token security comes from layering multiple protections: revoking unnecessary authorities, using multisigs for any remaining privileged operations, marking metadata as immutable when possible, and having the code independently audited. No single measure is sufficient on its own, and off-chain promises are never a substitute for on-chain safeguards."

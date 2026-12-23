@@ -1,0 +1,97 @@
+id: lesson-gs2-onchain-explorers
+slug: onchain-explorers
+title: "Onchain Explorers"
+skills:
+  - solana-fundamentals
+  - transactions
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What is the primary purpose of a blockchain explorer like Solscan or SolanaFM?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "To provide a visual interface for reading and searching on-chain data like transactions, accounts, and programs"
+            correct: true
+            feedback: "Correct. Explorers decode and display on-chain data in a human-readable format, letting anyone inspect transactions, accounts, tokens, and program interactions."
+          - id: d
+            label: "To store a backup of all blockchain data in case the network goes offline"
+            correct: false
+            feedback: "Explorers query live blockchain data from RPC nodes. They are interfaces, not backup storage systems."
+          - id: c
+            label: "To execute smart contracts and deploy new programs on Solana"
+            correct: false
+            feedback: "Explorers are read-only tools. Deploying programs and executing smart contracts requires CLI tools or SDKs, not an explorer."
+          - id: a
+            label: "To mine new blocks and validate transactions on the Solana network"
+            correct: false
+            feedback: "Block production and validation are performed by validators, not explorers. Explorers are read-only interfaces for inspecting on-chain data."
+        explanation: "Blockchain explorers are web-based tools that provide a human-readable interface for inspecting on-chain data. They let anyone search for transactions, view wallet balances, trace token transfers, inspect program interactions, and audit account activity — all without running a node."
+      - id: q2
+        prompt: "When inspecting a transaction on Solscan, what does the 'Program Interactions' section show you?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "A list of all users who have ever interacted with the same programs in the past"
+            correct: false
+            feedback: "Transaction details show the specific programs and accounts involved in that transaction, not a historical list of all users."
+          - id: a
+            label: "The source code of every smart contract involved in the transaction"
+            correct: false
+            feedback: "Explorers do not show source code. Program interactions show which programs were invoked and what instructions they executed."
+          - id: b
+            label: "Which on-chain programs were called, what instructions they executed, and the resulting account changes"
+            correct: true
+            feedback: "Correct. This section reveals the full chain of program calls and their effects, letting you understand exactly what a transaction did."
+          - id: d
+            label: "The total revenue earned by the program developers from transaction fees"
+            correct: false
+            feedback: "Program interactions show instruction execution details, not developer revenue. Transaction fees go to validators, not program authors."
+        explanation: "The Program Interactions section of a transaction on Solscan shows which on-chain programs were called, the specific instructions they executed (like Transfer, Swap, or MintTo), and the resulting changes to accounts. This is essential for understanding what a transaction actually did, especially when evaluating unfamiliar dApps."
+      - id: q3
+        prompt: "How can you use a blockchain explorer to verify the legitimacy of a token before interacting with it?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "Read the token's whitepaper directly from the explorer's document storage"
+            correct: false
+            feedback: "Explorers display on-chain data, not off-chain documents like whitepapers. Those are found on project websites or documentation portals."
+          - id: c
+            label: "Submit the token address for an automatic security audit through the explorer"
+            correct: false
+            feedback: "Explorers do not perform security audits. They provide raw on-chain data that you can use for your own due diligence."
+          - id: a
+            label: "Check the token's mint address, verify the mint authority status, and inspect holder distribution"
+            correct: true
+            feedback: "Correct. Explorers let you verify the mint address, check whether mint authority is revoked, and see how tokens are distributed — all important signals for evaluating legitimacy."
+          - id: d
+            label: "Check the explorer's official rating score assigned to each token for investor protection"
+            correct: false
+            feedback: "Explorers do not assign ratings or scores to tokens. They present on-chain data objectively — the analysis is up to you."
+        explanation: "Blockchain explorers let you inspect a token's mint address (to confirm it matches official sources), check whether the mint authority has been revoked (preventing infinite minting), and analyze holder distribution to spot concentration risks. These checks are fundamental DYOR steps before interacting with any token."
+      - id: q4
+        prompt: "What advantage does SolanaFM offer over Solscan for inspecting on-chain program interactions?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "SolanaFM can mint new tokens directly from the explorer interface"
+            correct: false
+            feedback: "Explorers are read-only tools. Token minting requires a wallet client or CLI tools, not an explorer."
+          - id: a
+            label: "SolanaFM can reverse fraudulent transactions while Solscan cannot"
+            correct: false
+            feedback: "No explorer can reverse transactions. Once confirmed on-chain, transactions are final and immutable."
+          - id: d
+            label: "SolanaFM stores transaction history permanently while Solscan deletes records after 90 days"
+            correct: false
+            feedback: "Both explorers query the same underlying blockchain data, which is permanent. Neither deletes transaction records."
+          - id: b
+            label: "SolanaFM decodes Anchor IDL instructions into human-readable labels automatically"
+            correct: true
+            feedback: "Correct. SolanaFM integrates with Anchor IDL decoding, making program instructions more readable compared to raw byte data."
+        explanation: "SolanaFM integrates with Anchor IDL (Interface Definition Language) to automatically decode program instructions into human-readable labels. This makes it easier to understand what specific instructions a program executed, especially for Anchor-based programs that form the majority of Solana's on-chain ecosystem."

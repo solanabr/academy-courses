@@ -1,0 +1,76 @@
+id: lesson-giw-wallets-beyond
+slug: wallets-beyond
+title: "Wallets Beyond Storage"
+skills:
+  - keypairs-wallets
+  - signers
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What is the primary mechanism a crypto wallet uses to prove your identity across decentralized applications?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "It cryptographically signs a message with your private key, proving you control the associated address."
+            correct: true
+            feedback: "Correct. Every time you connect to a dApp, your wallet signs a challenge message. The signature proves ownership of the address without revealing the private key."
+          - id: c
+            label: "It sends a copy of your seed phrase to the dApp so it can verify your account."
+            correct: false
+            feedback: "Your seed phrase should never be shared with any application. A wallet proves identity through cryptographic signatures, not by exposing secrets."
+          - id: a
+            label: "It stores a username and password that each dApp checks against its own database."
+            correct: false
+            feedback: "Wallets do not use usernames or passwords. There is no centralized database involved in wallet-based authentication."
+          - id: d
+            label: "It relies on a centralized identity provider like Google or Apple to confirm who you are."
+            correct: false
+            feedback: "Wallet-based identity is decentralized. No third-party identity provider is involved in the signing process."
+        explanation: "A crypto wallet proves your identity by signing messages or transactions with your private key. The resulting cryptographic signature can be verified by anyone using your public key, without ever exposing the private key itself. This is what makes 'Sign In with Solana' or 'Sign In with Ethereum' possible."
+      - id: q2
+        prompt: "How does a multi-party computation (MPC) wallet differ from a standard multi-signature wallet?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "MPC wallets store the full private key on a secure server, while multi-sig wallets store it on the user's device."
+            correct: false
+            feedback: "The whole point of MPC is that no single device ever holds the full key. The key is split into shards distributed across multiple devices."
+          - id: c
+            label: "MPC wallets split the private key into shards across multiple devices so no single device holds the full key, while multi-sig wallets use multiple complete keys that each signer holds independently."
+            correct: true
+            feedback: "Correct. MPC distributes fragments of one key across devices and reconstructs the signature through cryptographic computation. Multi-sig uses separate, complete keys held by different signers."
+          - id: d
+            label: "There is no meaningful difference; MPC and multi-sig are two names for the same technology."
+            correct: false
+            feedback: "They solve similar problems but through fundamentally different mechanisms. MPC splits one key; multi-sig uses multiple independent keys."
+          - id: a
+            label: "MPC wallets require multiple people to approve each transaction, while multi-sig wallets use a single key."
+            correct: false
+            feedback: "This reverses the concepts. Multi-sig wallets require multiple signers to approve. MPC wallets split a single key across devices."
+        explanation: "MPC and multi-sig both distribute trust, but they do it differently. MPC splits a single private key into shards so no one device ever holds the complete key, and signing happens through distributed computation. Multi-sig uses multiple independent private keys, each held by a different signer, and requires a threshold number of signatures to authorize a transaction."
+      - id: q3
+        prompt: "A team is choosing a wallet architecture for their project treasury. They want multiple approvals before any transaction executes, the ability to add or remove authorized signers over time, and enforceable spending limits. Which wallet type best fits these requirements?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "A smart contract wallet like Squads on Solana or Safe on Ethereum."
+            correct: true
+            feedback: "Correct. Smart contract wallets can enforce M-of-N approval thresholds, manage signer lists on-chain, and implement programmable rules like spending limits and timelocks."
+          - id: a
+            label: "A standard seed-phrase wallet with a strong password."
+            correct: false
+            feedback: "A seed-phrase wallet is controlled by a single key. It cannot enforce multi-approval, manage signers, or set spending limits."
+          - id: c
+            label: "An MPC wallet from a provider like ZenGo."
+            correct: false
+            feedback: "MPC wallets distribute key shards for safety but do not natively support multi-approval workflows, signer management, or on-chain spending limits."
+          - id: b
+            label: "A hardware wallet like a Ledger Nano stored in a physical safe."
+            correct: false
+            feedback: "A hardware wallet protects one key offline but is still a single-signer setup. It cannot enforce multi-approval or programmable rules."
+        explanation: "Smart contract wallets are the right fit for team treasuries because they enforce rules through on-chain code rather than trusting any single person. Squads on Solana and Safe on Ethereum both support configurable approval thresholds, dynamic signer management, and programmable constraints like daily spending caps."

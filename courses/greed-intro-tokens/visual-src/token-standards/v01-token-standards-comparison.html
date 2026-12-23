@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:480px;height:440px;bottom:-260px;left:-260px;border-radius:50% 42% 58% 46% / 55% 60% 44% 52%;background:#306c40;opacity:0.5;"></div>
+  <div style="position:absolute;width:400px;height:420px;right:-220px;top:120px;border-radius:46% 52% 48% 56% / 58% 44% 60% 48%;background:#008b4c;opacity:0.5;"></div>
+</div>
+<div class="viz">
+<style>
+  .standards-table { width: 100%; border-collapse: separate; border-spacing: 0; margin-top: 24px; border-radius: var(--radius-lg); overflow: hidden; border: var(--border-hair) solid var(--border-subtle); }
+  .standards-table th { background: var(--surface-inverse); color: var(--text-on-dark); font-family: var(--font-display); font-stretch: var(--display-stretch); font-weight: var(--weight-bold); font-size: var(--text-lg); padding: 18px 20px; text-align: left; letter-spacing: var(--tracking-wide); text-transform: uppercase; }
+  .standards-table td { padding: 16px 20px; font-family: var(--font-body); font-size: var(--text-md); color: var(--text-primary); border-top: var(--border-hair) solid var(--border-subtle); vertical-align: top; line-height: 1.45; }
+  .standards-table tr:nth-child(even) td { background: var(--surface-paper); }
+  .standards-table tr:nth-child(odd) td { background: var(--surface-card); }
+  .std-name { font-family: var(--font-mono); font-weight: var(--weight-semibold); color: var(--stbr-emerald); font-size: var(--text-md); }
+  .chain-tag { display: inline-block; padding: 3px 10px; border-radius: var(--radius-pill); font-size: var(--text-sm); font-weight: var(--weight-semibold); }
+  .chain-eth { background: rgba(98,126,234,0.14); color: #4a5fc1; }
+  .chain-sol { background: rgba(0,139,76,0.12); color: var(--stbr-emerald); }
+  .type-tag { display: inline-block; padding: 3px 10px; border-radius: var(--radius-pill); font-size: var(--text-sm); font-weight: var(--weight-medium); background: var(--surface-accent); color: var(--text-on-accent); }
+  .type-tag.nft { background: rgba(0,139,76,0.14); color: var(--stbr-emerald); }
+  .type-tag.both { background: rgba(48,108,64,0.14); color: var(--stbr-green); }
+</style>
+  <div class="stbr-eyebrow">TOKEN STANDARDS</div>
+  <h2 class="viz-title">Standards Comparison</h2>
+  <table class="standards-table">
+    <thead>
+      <tr>
+        <th style="width:14%">Standard</th>
+        <th style="width:12%">Type</th>
+        <th style="width:11%">Chain</th>
+        <th style="width:38%">Key Features</th>
+        <th style="width:25%">Notable Examples</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="std-name">ERC-20</span></td>
+        <td><span class="type-tag">Fungible</span></td>
+        <td><span class="chain-tag chain-eth">Ethereum</span></td>
+        <td>Interface for fungible tokens: transfer, approve, balanceOf. Flexible implementation but loose enforcement.</td>
+        <td>USDC, USDT, UNI, LINK</td>
+      </tr>
+      <tr>
+        <td><span class="std-name">ERC-721</span></td>
+        <td><span class="type-tag nft">NFT</span></td>
+        <td><span class="chain-tag chain-eth">Ethereum</span></td>
+        <td>Unique token ownership: ownerOf, tokenURI, safeTransferFrom. Each token is distinct and indivisible.</td>
+        <td>CryptoKitties, BAYC, Azuki</td>
+      </tr>
+      <tr>
+        <td><span class="std-name">ERC-1155</span></td>
+        <td><span class="type-tag both">Both</span></td>
+        <td><span class="chain-tag chain-eth">Ethereum</span></td>
+        <td>Multi-token standard: multiple IDs per contract, gas-efficient batch operations, fungible and NFT in one.</td>
+        <td>Enjin, gaming items, OpenSea</td>
+      </tr>
+      <tr>
+        <td><span class="std-name">SPL Token</span></td>
+        <td><span class="type-tag both">Both</span></td>
+        <td><span class="chain-tag chain-sol">Solana</span></td>
+        <td>Single shared Token Program for all tokens. Mint Authority, Freeze Authority. Metaplex for metadata and NFTs.</td>
+        <td>SOL (wrapped), USDC, Mad Lads</td>
+      </tr>
+      <tr>
+        <td><span class="std-name">Token-2022</span></td>
+        <td><span class="type-tag both">Both</span></td>
+        <td><span class="chain-tag chain-sol">Solana</span></td>
+        <td>Next-gen extensions: transfer hooks, built-in fees, whitelisting, confidential transfers, metadata on-mint.</td>
+        <td>PYUSD, compliant assets, cNFTs</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+</body></html>

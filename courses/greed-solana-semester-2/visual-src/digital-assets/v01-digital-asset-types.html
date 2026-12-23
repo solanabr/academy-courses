@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:440px;height:420px;bottom:-240px;right:-200px;border-radius:54% 46% 52% 48% / 48% 52% 48% 52%;background:var(--stbr-emerald);opacity:0.42;"></div>
+  <div style="position:absolute;width:360px;height:340px;left:-180px;top:-200px;border-radius:48% 52% 46% 54% / 52% 48% 52% 48%;background:var(--stbr-green);opacity:0.38;"></div>
+</div>
+<div class="viz">
+<style>
+  .asset-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 24px; }
+  .asset-card { background: var(--surface-card); border-radius: var(--radius-xl);
+                padding: 32px 28px; border: var(--border-hair) solid var(--border-subtle); }
+  .asset-icon { width: 56px; height: 56px; border-radius: var(--radius-lg);
+                display: flex; align-items: center; justify-content: center;
+                font-family: var(--font-display); font-stretch: var(--display-stretch);
+                font-weight: var(--weight-black); font-size: 22px; margin-bottom: 16px; }
+  .icon-ft { background: var(--stbr-emerald); color: var(--stbr-cream); }
+  .icon-nft { background: var(--stbr-yellow); color: var(--stbr-dark); }
+  .icon-rwa { background: var(--stbr-dark); color: var(--stbr-cream); }
+  .asset-title { font-family: var(--font-display); font-stretch: var(--display-stretch);
+                 font-weight: var(--weight-extrabold); font-size: var(--text-xl);
+                 color: var(--text-primary); margin: 0 0 6px; }
+  .asset-desc { font-family: var(--font-body); font-size: var(--text-sm);
+                color: var(--text-secondary); margin: 0 0 14px; line-height: 1.5; }
+  .examples { display: flex; flex-wrap: wrap; gap: 6px; }
+  .ex-pill { padding: 4px 12px; border-radius: var(--radius-pill);
+             background: var(--stbr-cream-200); color: var(--text-secondary);
+             font-family: var(--font-body); font-size: var(--text-xs);
+             font-weight: var(--weight-medium); }
+</style>
+  <div class="stbr-eyebrow">DIGITAL ASSETS</div>
+  <h2 class="viz-title">Types of Digital Assets on Solana</h2>
+  <div class="asset-grid">
+    <div class="asset-card">
+      <div class="asset-icon icon-ft">FT</div>
+      <p class="asset-title">Fungible Tokens</p>
+      <p class="asset-desc">Interchangeable, divisible units. Every token of the same type is identical.</p>
+      <div class="examples">
+        <span class="ex-pill">SOL</span>
+        <span class="ex-pill">USDC</span>
+        <span class="ex-pill">BONK</span>
+        <span class="ex-pill">JTO</span>
+        <span class="ex-pill">RAY</span>
+      </div>
+    </div>
+    <div class="asset-card">
+      <div class="asset-icon icon-nft">NFT</div>
+      <p class="asset-title">Non-Fungible Tokens</p>
+      <p class="asset-desc">Unique, indivisible assets. Each token has distinct metadata and provenance.</p>
+      <div class="examples">
+        <span class="ex-pill">Art</span>
+        <span class="ex-pill">Collectibles</span>
+        <span class="ex-pill">Gaming Items</span>
+        <span class="ex-pill">Membership</span>
+      </div>
+    </div>
+    <div class="asset-card">
+      <div class="asset-icon icon-rwa">RWA</div>
+      <p class="asset-title">Real-World Assets</p>
+      <p class="asset-desc">Tokenized representations of physical assets brought on-chain.</p>
+      <div class="examples">
+        <span class="ex-pill">Real Estate</span>
+        <span class="ex-pill">Treasuries</span>
+        <span class="ex-pill">Gold</span>
+        <span class="ex-pill">Carbon Credits</span>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

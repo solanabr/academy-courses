@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:420px;height:400px;bottom:-260px;right:-160px;border-radius:52% 48% 54% 46% / 48% 52% 48% 52%;background:var(--stbr-green);opacity:0.42;"></div>
+  <div style="position:absolute;width:360px;height:380px;left:-200px;top:-180px;border-radius:46% 54% 50% 50% / 54% 46% 54% 46%;background:var(--stbr-emerald);opacity:0.38;"></div>
+</div>
+<div class="viz">
+<style>
+  .timeline { display: flex; gap: 32px; margin-top: 28px; align-items: stretch; }
+  .era { flex: 1; background: var(--surface-card); border-radius: var(--radius-xl);
+         padding: 32px 28px; border: var(--border-hair) solid var(--border-subtle);
+         display: flex; flex-direction: column; }
+  .era-badge { display: inline-block; padding: 4px 14px; border-radius: var(--radius-pill);
+               font-family: var(--font-display); font-stretch: var(--display-stretch);
+               font-weight: var(--weight-bold); font-size: var(--text-xs);
+               letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 14px;
+               align-self: flex-start; }
+  .era-1 .era-badge { background: var(--status-danger); color: white; }
+  .era-2 .era-badge { background: var(--stbr-yellow); color: var(--stbr-dark); }
+  .era-3 .era-badge { background: var(--stbr-emerald); color: var(--stbr-cream); }
+  .era-title { font-family: var(--font-display); font-stretch: var(--display-stretch);
+               font-weight: var(--weight-extrabold); font-size: var(--text-xl);
+               color: var(--text-primary); margin: 0 0 6px; }
+  .era-sub { font-family: var(--font-body); font-size: var(--text-sm);
+             color: var(--text-muted); margin: 0 0 18px; }
+  .era-detail { font-family: var(--font-body); font-size: var(--text-sm);
+                color: var(--text-secondary); margin: 0 0 10px; line-height: 1.5; }
+  .era-detail:last-child { margin-bottom: 0; }
+  .era-detail strong { color: var(--text-primary); }
+  .arrow { display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+           font-size: 32px; color: var(--stbr-emerald); font-weight: var(--weight-black); }
+</style>
+  <div class="stbr-eyebrow">WALLET HYGIENE</div>
+  <h2 class="viz-title">Wallet Architecture Evolution</h2>
+  <div class="timeline">
+    <div class="era era-1">
+      <span class="era-badge">Legacy</span>
+      <p class="era-title">Non-Deterministic</p>
+      <p class="era-sub">JBOK — Just a Bunch of Keys</p>
+      <p class="era-detail"><strong>Random keys</strong> generated independently</p>
+      <p class="era-detail">Each key requires <strong>individual backup</strong></p>
+      <p class="era-detail">Lose one key = <strong>lose those funds</strong></p>
+    </div>
+    <div class="arrow">&rarr;</div>
+    <div class="era era-2">
+      <span class="era-badge">BIP-32 / BIP-39</span>
+      <p class="era-title">Deterministic</p>
+      <p class="era-sub">Single seed, linear sequence</p>
+      <p class="era-detail"><strong>All keys</strong> derived from one seed</p>
+      <p class="era-detail"><strong>12 or 24 word</strong> mnemonic backup</p>
+      <p class="era-detail">Single-account, <strong>limited structure</strong></p>
+    </div>
+    <div class="arrow">&rarr;</div>
+    <div class="era era-3">
+      <span class="era-badge">HD Wallets</span>
+      <p class="era-title">Hierarchical Deterministic</p>
+      <p class="era-sub">BIP-32 tree + BIP-44 multi-chain</p>
+      <p class="era-detail"><strong>Tree structure</strong> with multiple accounts</p>
+      <p class="era-detail"><strong>Multi-chain</strong> support from one seed</p>
+      <p class="era-detail"><strong>Watch-only</strong> via extended public keys</p>
+    </div>
+  </div>
+</div>
+</body></html>

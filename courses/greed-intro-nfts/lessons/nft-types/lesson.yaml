@@ -1,0 +1,97 @@
+id: lesson-gin-nft-types
+slug: nft-types
+title: "The Four Types of NFT"
+skills:
+  - solana-fundamentals
+  - token-metadata
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "Which two independent choices define the four types of NFT?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "Supply (one-of-one vs. edition) and mutability (mutable vs. immutable)"
+            correct: true
+            feedback: "Correct. These two axes create a 2x2 grid: one-of-one immutable, one-of-one mutable, edition immutable, and edition mutable."
+          - id: d
+            label: "The creator's wallet balance and the token's listing price"
+            correct: false
+            feedback: "Financial details do not classify the NFT's type. The classification comes from whether it is a one-of-one or edition, and whether it is mutable or immutable."
+          - id: c
+            label: "File format of the artwork and the marketplace it is listed on"
+            correct: false
+            feedback: "File format and marketplace are practical decisions but do not define the fundamental type of NFT. Supply and mutability do."
+          - id: a
+            label: "Blockchain network and programming language"
+            correct: false
+            feedback: "Network and language are infrastructure choices, not properties of the NFT itself. The four types are defined by supply and mutability."
+        explanation: "Every NFT sits on a grid defined by two choices: supply (one-of-one means a single unique asset; edition means multiple identical copies) and mutability (mutable means the metadata can change; immutable means it is frozen forever)."
+      - id: q2
+        prompt: "What is the main advantage of minting an NFT as immutable?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "It reduces the transaction fee for minting on the Solana network"
+            correct: false
+            feedback: "Mutability settings do not significantly affect minting costs. The advantage is about trust and permanence, not fees."
+          - id: d
+            label: "It prevents the NFT from being transferred or sold on marketplaces"
+            correct: false
+            feedback: "Immutable NFTs can still be freely transferred and sold. Immutability freezes the metadata, not the ownership."
+          - id: a
+            label: "It allows the creator to update the image if they find a better version"
+            correct: false
+            feedback: "Immutable NFTs cannot be updated at all. The ability to change metadata belongs to mutable tokens."
+          - id: b
+            label: "It guarantees the metadata can never be changed, building buyer trust"
+            correct: true
+            feedback: "Correct. Immutability removes the creator's ability to alter the asset, which is exactly what collectors and buyers value for art and credentials."
+        explanation: "An immutable NFT guarantees that its metadata — name, image, description, and traits — can never be changed by anyone, including the creator. This permanence is the core value proposition for art, credentials, and any asset where buyers need certainty about what they own."
+      - id: q3
+        prompt: "Which NFT type is best suited for in-game items that need to be rebalanced in patches?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "One-of-one, immutable"
+            correct: false
+            feedback: "Immutable one-of-ones cannot be updated, so game developers would have no way to adjust the item's stats or properties."
+          - id: c
+            label: "Edition, immutable"
+            correct: false
+            feedback: "Immutable editions cannot be rebalanced. Once minted, their metadata is frozen, which defeats the purpose of patching game items."
+          - id: d
+            label: "Edition, mutable"
+            correct: true
+            feedback: "Correct. Edition mutable NFTs let developers issue many copies of the same item and retain the ability to update stats, art, or properties through patches."
+          - id: b
+            label: "One-of-one, mutable"
+            correct: false
+            feedback: "While mutable allows updates, game items like swords or armor are typically issued as editions so many players can hold the same item."
+        explanation: "Game items that need rebalancing are best minted as edition mutable NFTs. The edition supply means many players can hold the same item, and the mutable metadata means developers can push updates — stat changes, art upgrades, or balance patches — across all copies."
+      - id: q4
+        prompt: "What happens if you try to unlock an immutable NFT to edit its metadata?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "Nothing — once an NFT is immutable, its metadata is permanently frozen"
+            correct: true
+            feedback: "Correct. Immutability is a one-way operation. You can lock a mutable NFT, but you can never unlock an immutable one."
+          - id: d
+            label: "You must burn the NFT and re-mint a new mutable version"
+            correct: false
+            feedback: "Burning and re-minting creates a completely new token with a new mint address. The original immutable NFT cannot be recovered or converted."
+          - id: a
+            label: "You can unlock it by paying a fee equal to the original minting cost"
+            correct: false
+            feedback: "Immutability is permanent. No fee or transaction can reverse it once the metadata is frozen."
+          - id: b
+            label: "The marketplace will convert it to mutable upon request from the creator"
+            correct: false
+            feedback: "Marketplaces have no ability to change on-chain token properties. Immutability is enforced at the protocol level."
+        explanation: "Immutability is permanent and irreversible. Once an NFT's metadata is frozen, no one — not the creator, not a marketplace, not any wallet — can change it. You can lock a mutable asset later by revoking update authority, but you can never reverse the freeze."

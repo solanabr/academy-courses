@@ -1,0 +1,97 @@
+id: lesson-gin-nft-mechanics
+slug: nft-mechanics
+title: "NFT Mechanics: What Lives On-Chain"
+skills:
+  - solana-fundamentals
+  - token-metadata
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "Where is the image of a typical Solana NFT stored?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "On the Ethereum network, even for Solana-based NFTs"
+            correct: false
+            feedback: "Each blockchain ecosystem stores its own NFT data. Solana NFTs do not rely on Ethereum for image storage."
+          - id: a
+            label: "Directly on the Solana blockchain alongside the token data"
+            correct: false
+            feedback: "Blockchain storage is too expensive for full images. Storing a high-resolution file on-chain would cost thousands of dollars per asset."
+          - id: b
+            label: "Inside the wallet application on the owner's device"
+            correct: false
+            feedback: "Wallets display images by fetching them from external storage. They do not store the actual files locally."
+          - id: c
+            label: "Off-chain, typically on Arweave or IPFS, with a metadata pointer stored on-chain"
+            correct: true
+            feedback: "Correct. The blockchain stores a pointer to a JSON metadata file, which in turn contains the URL of the image hosted on decentralized storage."
+        explanation: "NFT images are stored off-chain on decentralized storage layers like Arweave or IPFS. The Solana blockchain stores a metadata pointer — a URL to a JSON file that contains the image link, the name, the description, and the attributes."
+      - id: q2
+        prompt: "Which of the following is NOT stored directly on the blockchain for a Solana NFT?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "The mint address that uniquely identifies the token"
+            correct: false
+            feedback: "The mint address is the token's unique on-chain identifier and is always stored on the blockchain."
+          - id: b
+            label: "The full-resolution image file of the artwork"
+            correct: true
+            feedback: "Correct. The image lives off-chain on a storage layer like Arweave. Only a metadata pointer to it is stored on-chain."
+          - id: c
+            label: "The wallet address of the current owner"
+            correct: false
+            feedback: "The ownership record — which wallet holds the token — is a core on-chain field that updates with every transfer."
+          - id: d
+            label: "The complete history of transfers and sales"
+            correct: false
+            feedback: "Transaction history is recorded on-chain and is publicly verifiable by anyone."
+        explanation: "The blockchain stores the mint address, ownership record, metadata pointer, and transaction history. The actual image file is too large and expensive to store on-chain, so it lives on a separate storage layer like Arweave or IPFS."
+      - id: q3
+        prompt: "What risk does an NFT face when its image is stored on a centralized server?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "The NFT can only be viewed by users who have the server's login credentials"
+            correct: false
+            feedback: "NFT metadata URLs are public. Any wallet or explorer can fetch the image without special credentials."
+          - id: c
+            label: "The image may disappear if the server goes offline or the project stops paying for hosting"
+            correct: true
+            feedback: "Correct. Centralized hosting depends on ongoing payment and maintenance. If either lapses, the image becomes inaccessible even though the token still exists on-chain."
+          - id: d
+            label: "The blockchain automatically converts the NFT back to a fungible token"
+            correct: false
+            feedback: "Token type is defined by the smart contract, not by the storage layer. Losing an image does not change the token's on-chain structure."
+          - id: a
+            label: "The NFT's on-chain ownership record may be deleted by the server operator"
+            correct: false
+            feedback: "On-chain data is immutable and cannot be altered by an external server. The ownership record stays on the blockchain regardless of image storage."
+        explanation: "When an NFT's image is hosted on a centralized server, it depends on the project continuing to pay for and maintain that server. If the project shuts down or the hosting lapses, the image disappears — the token still exists on-chain, but it points to nothing."
+      - id: q4
+        prompt: "What is the purpose of token standards like ERC-721 and Metaplex Token Metadata?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "They set the market price for newly minted NFTs across all platforms"
+            correct: false
+            feedback: "Token standards define structure and interoperability, not pricing. Market prices are determined by supply, demand, and the marketplace."
+          - id: b
+            label: "They ensure wallets and marketplaces can read, display, and transfer NFTs consistently"
+            correct: true
+            feedback: "Correct. Token standards are shared specifications that let any compliant wallet or marketplace interact with an NFT the same way."
+          - id: d
+            label: "They restrict NFTs to a single blockchain and prevent cross-chain transfers"
+            correct: false
+            feedback: "Standards are chain-specific but do not prevent bridging or cross-chain projects. Their purpose is interoperability within an ecosystem."
+          - id: c
+            label: "They encrypt the NFT's image so only the owner can view it"
+            correct: false
+            feedback: "NFT images are publicly accessible. Token standards handle interoperability, not access control or encryption."
+        explanation: "Token standards like ERC-721 on Ethereum and Metaplex Token Metadata on Solana are shared rulebooks that define how NFTs are structured. When projects build to these standards, every wallet and marketplace in the ecosystem can display, transfer, and trade the tokens without custom integrations."

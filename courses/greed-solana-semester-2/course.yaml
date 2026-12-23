@@ -1,0 +1,35 @@
+id: course-greed-solana-semester-2
+slug: greed-solana-semester-2
+sourceLocale: en
+title: "GREED Academy: Onchain Mastery (Semester 2)"
+description: "An intermediate course building on Semester 1 foundations: wallet hygiene and burner wallets, digital asset standards on Solana, DAO governance models, advanced DeFi liquidity provision, perpetual futures trading, onchain explorers, stablecoins, and cross-chain bridging."
+difficulty: intermediate
+duration: 8
+xpPerLesson: 20
+xpReward: 200
+creatorRewardXp: 30
+trackId: 0
+trackLevel: 0
+creator: 3WECquwCtcKVRYNWBPFWE28ag3b1CDKchLZPXxifAJzQ
+thumbnail: assets/banner.webp
+modules:
+  - key: security-digital-assets
+    title: "Security and Digital Assets"
+    description: "Advanced wallet security with burner wallets, digital asset standards on Solana, and DAO governance models."
+    lessons:
+      - lesson-gs2-wallet-hygiene
+      - lesson-gs2-digital-assets
+      - lesson-gs2-governance-daos
+  - key: advanced-defi
+    title: "Advanced DeFi"
+    description: "Deep-dive into DeFi liquidity provision, AMMs, CLMMs, and perpetual futures trading."
+    lessons:
+      - lesson-gs2-defi-liquidity
+      - lesson-gs2-perpetual-futures
+  - key: onchain-tools-interop
+    title: "Onchain Tools and Interoperability"
+    description: "Using blockchain explorers, understanding stablecoins, and cross-chain bridging."
+    lessons:
+      - lesson-gs2-onchain-explorers
+      - lesson-gs2-stablecoins
+      - lesson-gs2-cross-chain-bridging

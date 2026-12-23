@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:540px;height:500px;bottom:-300px;left:-260px;border-radius:48% 52% 56% 44% / 50% 54% 46% 50%;background:var(--stbr-green);opacity:0.4;"></div>
+  <div style="position:absolute;width:420px;height:440px;right:-200px;top:-240px;border-radius:52% 48% 44% 56% / 46% 50% 54% 50%;background:var(--stbr-emerald);opacity:0.35;"></div>
+</div>
+<div class="viz">
+<style>
+  .flow-container { display: flex; gap: 60px; margin-top: 20px; }
+  .flow-path { flex: 1; display: flex; flex-direction: column; gap: 16px; }
+  .path-header { font-family: var(--font-display); font-stretch: var(--display-stretch);
+                 font-weight: var(--weight-extrabold); font-size: var(--text-xl);
+                 text-align: center; padding: 14px 20px; border-radius: var(--radius-lg);
+                 margin-bottom: 4px; }
+  .path-header.tech { background: var(--stbr-emerald); color: var(--stbr-cream); }
+  .path-header.nocode { background: var(--stbr-yellow); color: var(--stbr-dark); }
+  .flow-step { background: var(--surface-card); border: var(--border-hair) solid var(--border-subtle);
+               border-radius: var(--radius-lg); padding: 18px 24px; text-align: center; position: relative; }
+  .step-num { font-family: var(--font-display); font-stretch: var(--display-stretch);
+              font-weight: var(--weight-black); font-size: var(--text-xs);
+              color: var(--text-muted); letter-spacing: var(--tracking-caps);
+              text-transform: uppercase; margin: 0 0 4px; }
+  .step-label { font-family: var(--font-display); font-stretch: var(--display-stretch);
+                font-weight: var(--weight-bold); font-size: var(--text-lg);
+                color: var(--text-primary); margin: 0 0 4px; }
+  .step-desc { font-family: var(--font-body); font-size: var(--text-sm);
+               color: var(--text-secondary); margin: 0; }
+  .arrow-down { text-align: center; color: var(--text-muted); font-size: 24px;
+                line-height: 1; font-family: var(--font-mono); }
+  .converge { margin-top: 16px; background: var(--stbr-dark); color: var(--stbr-cream);
+              border-radius: var(--radius-xl); padding: 24px 40px; text-align: center; }
+  .converge-label { font-family: var(--font-display); font-stretch: var(--display-stretch);
+                    font-weight: var(--weight-black); font-size: var(--text-2xl); margin: 0 0 4px; }
+  .converge-sub { font-family: var(--font-body); font-size: var(--text-md);
+                  color: var(--stbr-ink-300); margin: 0; }
+</style>
+  <div class="stbr-eyebrow">HOW TOKENS ARE CREATED</div>
+  <h2 class="viz-title">Two Paths to Token Creation</h2>
+  <div class="flow-container">
+    <div class="flow-path">
+      <div class="path-header tech">Technical Path</div>
+      <div class="flow-step">
+        <p class="step-num">Step 1</p>
+        <p class="step-label">Initialize Mint</p>
+        <p class="step-desc">Create a mint account via spl-token CLI or Anchor</p>
+      </div>
+      <div class="arrow-down">|</div>
+      <div class="flow-step">
+        <p class="step-num">Step 2</p>
+        <p class="step-label">Set Authorities</p>
+        <p class="step-desc">Configure mint, freeze, and update authority keys</p>
+      </div>
+      <div class="arrow-down">|</div>
+      <div class="flow-step">
+        <p class="step-num">Step 3</p>
+        <p class="step-label">Upload Metadata</p>
+        <p class="step-desc">Add name, symbol, and image via Metaplex or Umi</p>
+      </div>
+      <div class="arrow-down">|</div>
+      <div class="flow-step">
+        <p class="step-num">Step 4</p>
+        <p class="step-label">Deploy</p>
+        <p class="step-desc">Token live with full developer control</p>
+      </div>
+    </div>
+    <div class="flow-path">
+      <div class="path-header nocode">No-Code Path</div>
+      <div class="flow-step">
+        <p class="step-num">Step 1</p>
+        <p class="step-label">Choose Platform</p>
+        <p class="step-desc">Pick a launchpad: pump.fun, Raydium, Moonshot</p>
+      </div>
+      <div class="arrow-down">|</div>
+      <div class="flow-step">
+        <p class="step-num">Step 2</p>
+        <p class="step-label">Fill the Form</p>
+        <p class="step-desc">Enter name, symbol, supply, and upload an image</p>
+      </div>
+      <div class="arrow-down">|</div>
+      <div class="flow-step">
+        <p class="step-num">Step 3</p>
+        <p class="step-label">Press Mint</p>
+        <p class="step-desc">Platform handles all on-chain instructions</p>
+      </div>
+      <div class="arrow-down">|</div>
+      <div class="flow-step">
+        <p class="step-num">Step 4</p>
+        <p class="step-label">Live!</p>
+        <p class="step-desc">Token created with built-in liquidity</p>
+      </div>
+    </div>
+  </div>
+  <div class="converge">
+    <p class="converge-label">Token Live on Solana</p>
+    <p class="converge-sub">Both paths use the same Token Program under the hood</p>
+  </div>
+</div>
+</body></html>

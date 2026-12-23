@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "slots": {
+    "lesson-gs1-welcome-to-greed-academy": 0,
+    "lesson-gs1-staking-and-validators": 1,
+    "lesson-gs1-governance": 2,
+    "lesson-gs1-defi-foundations": 3,
+    "lesson-gs1-hype-and-market-psychology": 4,
+    "lesson-gs1-wallets-and-keypairs": 5,
+    "lesson-gs1-nfts-and-communities": 6,
+    "lesson-gs1-dyor-fundamentals": 7,
+    "lesson-gs1-dyor-project-research": 8
+  },
+  "retired": [],
+  "next": 9
+}

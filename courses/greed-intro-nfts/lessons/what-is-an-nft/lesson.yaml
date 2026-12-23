@@ -1,0 +1,97 @@
+id: lesson-gin-what-is-an-nft
+slug: what-is-an-nft
+title: "What Is an NFT?"
+skills:
+  - solana-fundamentals
+  - token-metadata
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "What does 'non-fungible' mean in the context of blockchain tokens?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "The token cannot be transferred between different wallets"
+            correct: false
+            feedback: "NFTs are transferable. Non-fungible refers to uniqueness, not to restrictions on movement between wallets."
+          - id: c
+            label: "The token is backed by a physical asset stored in a vault"
+            correct: false
+            feedback: "Some tokens reference physical assets, but that describes asset-backing, not fungibility. Non-fungibility refers to uniqueness."
+          - id: b
+            label: "Each token is unique and cannot be swapped equally for another"
+            correct: true
+            feedback: "Correct. Non-fungible means each token carries its own identity, metadata, and ownership history."
+          - id: a
+            label: "The token can be divided into smaller fractions for trading"
+            correct: false
+            feedback: "Divisibility is a property of fungible tokens. Non-fungible tokens are distinct whole units that cannot be interchanged one-for-one."
+        explanation: "Non-fungible means each token is one of a kind. Unlike fungible tokens such as SOL or USDC, where any unit is identical to another, each NFT has its own on-chain identifier, ownership record, and metadata."
+      - id: q2
+        prompt: "What problem did NFTs originally set out to solve?"
+        multiSelect: false
+        options:
+          - id: c
+            label: "Proving ownership of digital work so creators could control and earn from it"
+            correct: true
+            feedback: "Correct. Kevin McCoy and Anil Dash built the first NFT prototype specifically to give artists verifiable ownership of their digital creations."
+          - id: a
+            label: "Reducing the cost of blockchain transaction fees"
+            correct: false
+            feedback: "Transaction fees are a network concern, not an ownership concern. NFTs were created to prove who owns a specific digital item."
+          - id: b
+            label: "Replacing centralized social media platforms"
+            correct: false
+            feedback: "While NFTs can interact with social platforms, they were invented to solve digital ownership, not to replace social media."
+          - id: d
+            label: "Encrypting private messages between blockchain users"
+            correct: false
+            feedback: "Encrypted messaging is a separate technology. NFTs address provable ownership, not communication privacy."
+        explanation: "NFTs were invented to solve the digital ownership problem. Before NFTs, there was no reliable way to prove who owned a specific digital file. The first prototype in 2014 aimed to give creators verifiable ownership and a path to earn from their work."
+      - id: q3
+        prompt: "Which of the following is a real use case for NFTs beyond digital art?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "Generating staking rewards for token holders each epoch"
+            correct: false
+            feedback: "Staking rewards come from the network's consensus mechanism for fungible tokens, not from non-fungible token ownership."
+          - id: c
+            label: "Automatically increasing a blockchain's transaction throughput"
+            correct: false
+            feedback: "Network throughput depends on the blockchain's architecture and consensus design, not on NFTs."
+          - id: a
+            label: "Mining new cryptocurrency coins on a proof-of-work network"
+            correct: false
+            feedback: "Mining is a consensus mechanism for securing blockchains, not a use case for NFTs."
+          - id: b
+            label: "Tokenizing property deeds to transfer real estate ownership on-chain"
+            correct: true
+            feedback: "Correct. Projects like Propy have used NFTs to represent property deeds, enabling legally recognized real estate transfers on-chain."
+        explanation: "NFTs extend far beyond digital art. Tokenized real estate, in-game assets, music royalty shares, identity domains like .sol, and authentication certificates for luxury goods are all working applications of NFT technology."
+      - id: q4
+        prompt: "How do NFT smart contracts enable creator royalties?"
+        multiSelect: false
+        options:
+          - id: b
+            label: "They prevent anyone from reselling the NFT without creator approval"
+            correct: false
+            feedback: "Most NFTs can be freely resold. Royalties are a revenue mechanism, not a resale restriction."
+          - id: a
+            label: "They automatically send a percentage of each secondary sale back to the creator"
+            correct: true
+            feedback: "Correct. A royalty percentage is encoded in the smart contract and can pay the creator on every resale."
+          - id: d
+            label: "They require the buyer to pay a subscription fee to the creator"
+            correct: false
+            feedback: "NFT royalties are triggered by resales, not by recurring subscription charges."
+          - id: c
+            label: "They store the creator's bank account details for direct deposit"
+            correct: false
+            feedback: "Blockchain royalties are paid to wallet addresses, not bank accounts. No traditional banking details are stored on-chain."
+        explanation: "NFT smart contracts can encode a royalty percentage that sends a share of every secondary sale back to the original creator's wallet. This mechanism exists on-chain, though enforcement depends on whether marketplaces honor it."

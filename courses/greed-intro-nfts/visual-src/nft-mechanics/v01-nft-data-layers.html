@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:420px;height:440px;bottom:-240px;right:-200px;border-radius:50% 50% 44% 56% / 46% 54% 46% 54%;background:var(--stbr-emerald);opacity:0.4;"></div>
+  <div style="position:absolute;width:360px;height:340px;left:-180px;top:-160px;border-radius:48% 52% 54% 46% / 52% 48% 52% 48%;background:var(--stbr-green);opacity:0.35;"></div>
+</div>
+<div class="viz">
+<style>
+  .layers { display: flex; gap: 40px; margin-top: 24px; }
+  .layer { flex: 1; border-radius: var(--radius-xl); padding: 36px 30px;
+           border: var(--border-hair) solid var(--border-subtle); }
+  .layer-onchain { background: var(--stbr-dark); color: var(--stbr-cream); border-color: var(--stbr-dark); }
+  .layer-offchain { background: var(--surface-card); }
+  .layer-tag { font-family: var(--font-display); font-stretch: var(--display-stretch);
+               font-weight: var(--weight-bold); font-size: var(--text-xs);
+               letter-spacing: var(--tracking-caps); text-transform: uppercase;
+               margin: 0 0 20px; }
+  .tag-on { color: var(--stbr-yellow); }
+  .tag-off { color: var(--stbr-emerald); }
+  .layer-title { font-family: var(--font-display); font-stretch: var(--display-stretch);
+                 font-weight: var(--weight-extrabold); font-size: var(--text-2xl);
+                 margin: 0 0 20px; }
+  .item { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
+  .item:last-child { margin-bottom: 0; }
+  .item-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+  .dot-on { background: var(--stbr-yellow); }
+  .dot-off { background: var(--stbr-emerald); }
+  .item-text { font-family: var(--font-body); font-size: var(--text-md);
+               line-height: var(--leading-normal); margin: 0; }
+  .item-text-light { color: var(--stbr-ink-300); }
+  .item-text-dark { color: var(--text-secondary); }
+  .connector { display: flex; align-items: center; justify-content: center;
+               flex-shrink: 0; width: 56px; }
+  .connector-line { width: 56px; height: 3px; background: var(--stbr-emerald);
+                    position: relative; }
+  .connector-line::after { content: ''; position: absolute; right: -6px; top: -5px;
+                           border: 6px solid transparent; border-left: 10px solid var(--stbr-emerald); }
+  .pointer-label { font-family: var(--font-body); font-size: var(--text-xs);
+                   color: var(--stbr-emerald); text-align: center; margin-top: 6px;
+                   font-weight: var(--weight-semibold); }
+</style>
+  <div class="stbr-eyebrow">NFT MECHANICS</div>
+  <h2 class="viz-title">On-Chain vs Off-Chain Data</h2>
+  <div class="layers">
+    <div class="layer layer-onchain">
+      <p class="layer-tag tag-on">On-Chain (Solana)</p>
+      <p class="layer-title" style="color:var(--stbr-cream);">Blockchain Record</p>
+      <div class="item">
+        <div class="item-dot dot-on"></div>
+        <p class="item-text item-text-light">Mint address (unique ID)</p>
+      </div>
+      <div class="item">
+        <div class="item-dot dot-on"></div>
+        <p class="item-text item-text-light">Ownership record (wallet)</p>
+      </div>
+      <div class="item">
+        <div class="item-dot dot-on"></div>
+        <p class="item-text item-text-light">Metadata pointer (URL)</p>
+      </div>
+      <div class="item">
+        <div class="item-dot dot-on"></div>
+        <p class="item-text item-text-light">Transaction history</p>
+      </div>
+    </div>
+    <div class="connector">
+      <div>
+        <div class="connector-line"></div>
+        <p class="pointer-label">Points to</p>
+      </div>
+    </div>
+    <div class="layer layer-offchain">
+      <p class="layer-tag tag-off">Off-Chain (Storage)</p>
+      <p class="layer-title">Decentralized Storage</p>
+      <div class="item">
+        <div class="item-dot dot-off"></div>
+        <p class="item-text item-text-dark">JSON metadata file</p>
+      </div>
+      <div class="item">
+        <div class="item-dot dot-off"></div>
+        <p class="item-text item-text-dark">Image / media file</p>
+      </div>
+      <div class="item">
+        <div class="item-dot dot-off"></div>
+        <p class="item-text item-text-dark">Arweave &bull; IPFS &bull; Server</p>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>

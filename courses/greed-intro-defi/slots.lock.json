@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "slots": {
+    "lesson-gid-what-is-defi": 0,
+    "lesson-gid-liquidity-amms": 1,
+    "lesson-gid-composability": 2,
+    "lesson-gid-yield-and-risks": 3,
+    "lesson-gid-cross-chain": 4,
+    "lesson-gid-advanced-liquidity": 5
+  },
+  "retired": [],
+  "next": 6
+}

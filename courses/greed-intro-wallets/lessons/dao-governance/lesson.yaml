@@ -1,0 +1,76 @@
+id: lesson-giw-dao-governance
+slug: dao-governance
+title: "DAO Governance and Participation"
+skills:
+  - solana-fundamentals
+  - keypairs-wallets
+blocks:
+  - key: intro
+    type: prose
+    src: intro.md
+  - key: check
+    type: quiz
+    questions:
+      - id: q1
+        prompt: "A user holds governance tokens in their wallet and wants to vote on a Solana DAO proposal. Which statement best describes how the wallet functions in this context?"
+        multiSelect: false
+        options:
+          - id: d
+            label: "The wallet generates a one-time voting key that expires after the proposal closes."
+            correct: false
+            feedback: "Voting uses the wallet's existing private key to sign the vote transaction. No special voting key is generated."
+          - id: b
+            label: "The wallet proves ownership of governance tokens through a cryptographic signature, and the token balance determines voting weight."
+            correct: true
+            feedback: "Correct. The wallet signs a transaction that records the vote on-chain, and the voting weight is proportional to the governance tokens held."
+          - id: c
+            label: "The wallet sends the governance tokens to the DAO treasury as a deposit before the user is allowed to vote."
+            correct: false
+            feedback: "Voting does not require depositing tokens into the treasury. The tokens remain in the user's wallet."
+          - id: a
+            label: "The wallet submits a username and password to the DAO platform, which then checks the user's voting eligibility."
+            correct: false
+            feedback: "DAOs do not use usernames or passwords. Voting eligibility is determined by token holdings in the connected wallet."
+        explanation: "A governance wallet bridges ownership and participation. The wallet signs a vote transaction on-chain, and the DAO's governance program reads the token balance to determine how much weight that vote carries. No intermediary, no account creation, no deposit required."
+      - id: q2
+        prompt: "Research shows that most major DAOs see voter turnout in the low single digits. What risk does this create?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "Low turnout makes proposals take longer to execute, slowing down the DAO's operations."
+            correct: false
+            feedback: "Proposals that meet quorum execute on schedule regardless of overall turnout. The risk is about who controls outcomes, not speed."
+          - id: c
+            label: "Low turnout allows a small group of large holders to control outcomes, making the system democratic on paper but oligarchic in practice."
+            correct: true
+            feedback: "Correct. When turnout is very low, a well-organized minority holding a small percentage of the supply can swing any vote they care about."
+          - id: b
+            label: "Low turnout means the blockchain cannot validate governance transactions, causing them to fail."
+            correct: false
+            feedback: "The blockchain validates all transactions regardless of voter turnout. Governance participation is a social problem, not a technical one."
+          - id: d
+            label: "Low turnout triggers an automatic lockdown of the DAO treasury until participation improves."
+            correct: false
+            feedback: "DAOs do not have automatic lockdown mechanisms tied to participation rates. If quorum is met, proposals execute normally."
+        explanation: "The governance paradox is that low participation concentrates power in the hands of whales and insiders who consistently show up. When only two to three percent of token holders vote, anyone holding one to two percent of the supply can determine the outcome of any proposal. The system is structurally democratic but functionally oligarchic."
+      - id: q3
+        prompt: "A token holder who cannot evaluate every proposal delegates their voting power to a trusted community member. What is the main tradeoff of this approach?"
+        multiSelect: false
+        options:
+          - id: a
+            label: "The delegator permanently loses their tokens to the delegate."
+            correct: false
+            feedback: "Delegation transfers voting power, not token ownership. The tokens remain in the delegator's wallet and delegation can be revoked."
+          - id: b
+            label: "Delegation raises effective turnout but concentrates decision-making power in a few active delegates."
+            correct: true
+            feedback: "Correct. Delegation solves the apathy problem by channeling unused votes to engaged participants, but it creates a new concentration of power among those delegates."
+          - id: d
+            label: "Delegation doubles the delegate's token holdings, giving them extra financial rewards from the DAO."
+            correct: false
+            feedback: "Delegation transfers voting weight only. It does not change anyone's token balance or financial position."
+          - id: c
+            label: "Delegation is not possible on Solana because the SPL Governance program does not support it."
+            correct: false
+            feedback: "Realms on Solana supports vote delegation. Token holders can delegate to any wallet address."
+        explanation: "Vote delegation is one of the most practical solutions to low participation. It channels unused voting power to people who actively engage with proposals. The tradeoff is that it shifts the concentration problem rather than eliminating it: instead of power resting with whales, it rests with a few popular delegates. The system is more active but not necessarily more distributed."

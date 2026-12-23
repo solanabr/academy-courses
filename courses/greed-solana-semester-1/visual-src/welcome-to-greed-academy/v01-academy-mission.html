@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:440px;height:400px;bottom:-220px;left:-180px;border-radius:52% 48% 54% 46% / 50% 50% 50% 50%;background:var(--stbr-green);opacity:0.45;"></div>
+  <div style="position:absolute;width:360px;height:380px;right:-160px;top:-200px;border-radius:48% 52% 44% 56% / 54% 46% 54% 46%;background:var(--stbr-emerald);opacity:0.4;"></div>
+</div>
+<div class="viz">
+<style>
+  .pillars { display: flex; gap: 32px; margin-top: 24px; }
+  .pillar { flex: 1; background: var(--surface-card); border-radius: var(--radius-xl);
+            padding: 36px 28px; border: var(--border-hair) solid var(--border-subtle); text-align: center; }
+  .pillar-icon { width: 72px; height: 72px; border-radius: var(--radius-lg); margin: 0 auto 16px;
+                 display: flex; align-items: center; justify-content: center;
+                 font-family: var(--font-display); font-stretch: var(--display-stretch);
+                 font-weight: var(--weight-black); font-size: 28px; }
+  .icon-exp { background: var(--stbr-yellow); color: var(--stbr-dark); }
+  .icon-edu { background: var(--stbr-emerald); color: var(--stbr-cream); }
+  .icon-val { background: var(--stbr-green); color: var(--stbr-cream); }
+  .icon-com { background: var(--stbr-dark); color: var(--stbr-cream); }
+  .pillar-title { font-family: var(--font-display); font-stretch: var(--display-stretch);
+                  font-weight: var(--weight-bold); font-size: var(--text-lg);
+                  color: var(--text-primary); margin: 0 0 8px; }
+  .pillar-desc { font-family: var(--font-body); font-size: var(--text-sm);
+                 color: var(--text-secondary); margin: 0; line-height: var(--leading-normal); }
+</style>
+  <div class="stbr-eyebrow">WELCOME TO GREED ACADEMY</div>
+  <h2 class="viz-title">Mission &amp; Pillars</h2>
+  <div class="pillars">
+    <div class="pillar">
+      <div class="pillar-icon icon-exp">!</div>
+      <p class="pillar-title">Experiment</p>
+      <p class="pillar-desc">Born from The Real GREED Experiment, which revealed a critical education gap in web3.</p>
+    </div>
+    <div class="pillar">
+      <div class="pillar-icon icon-edu">E</div>
+      <p class="pillar-title">Educate</p>
+      <p class="pillar-desc">Free, structured lessons on staking, DeFi, governance, wallets, NFTs, and DYOR.</p>
+    </div>
+    <div class="pillar">
+      <div class="pillar-icon icon-val">V</div>
+      <p class="pillar-title">Validate</p>
+      <p class="pillar-desc">Funded sustainably by the GREED Validator block rewards and partner donations.</p>
+    </div>
+    <div class="pillar">
+      <div class="pillar-icon icon-com">C</div>
+      <p class="pillar-title">Community</p>
+      <p class="pillar-desc">Anyone can join. No paywalls, no premium tiers, no token required.</p>
+    </div>
+  </div>
+</div>
+</body></html>

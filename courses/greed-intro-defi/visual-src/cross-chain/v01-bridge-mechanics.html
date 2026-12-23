@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../_brand.css">
+<link rel="stylesheet" href="../_render.css">
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  html, body { margin: 0; }
+  body { width: 1600px; height: 900px; display: flex; align-items: center;
+         justify-content: center; background: var(--surface-page); padding: 72px; }
+  .viz { position: relative; width: 100%; }
+</style></head>
+<body>
+<div class="stbr-decor" aria-hidden="true">
+  <div style="position:absolute;width:580px;height:520px;bottom:-300px;left:-260px;border-radius:52% 48% 44% 56% / 46% 58% 42% 54%;background:#306c40;opacity:0.5;"></div>
+  <div style="position:absolute;width:460px;height:400px;top:-220px;right:-200px;border-radius:48% 52% 60% 40% / 55% 45% 55% 45%;background:#008b4c;opacity:0.5;"></div>
+</div>
+<div class="viz">
+<style>
+  .bridge-layout {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+    margin-top: 24px;
+  }
+  .chain-box {
+    flex: 1;
+    background: var(--surface-card);
+    border: var(--border-thin) solid var(--border-subtle);
+    border-radius: var(--radius-xl);
+    padding: 32px 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+  .chain-label {
+    font-family: var(--font-display);
+    font-stretch: var(--display-stretch);
+    font-weight: var(--weight-extrabold);
+    font-size: var(--text-xl);
+    color: var(--text-primary);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-wide);
+  }
+  .chain-a { border-color: var(--stbr-emerald); }
+  .chain-b { border-color: var(--stbr-green); }
+  .chain-a .chain-label { color: var(--stbr-emerald); }
+  .chain-b .chain-label { color: var(--stbr-green); }
+  .bridge-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 200px;
+    padding: 0 12px;
+    gap: 24px;
+  }
+  .bridge-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: var(--radius-lg);
+    background: var(--stbr-yellow);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-display);
+    font-weight: var(--weight-black);
+    font-size: var(--text-2xl);
+    color: var(--stbr-dark);
+  }
+  .bridge-label {
+    font-family: var(--font-display);
+    font-stretch: var(--display-stretch);
+    font-weight: var(--weight-bold);
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-caps);
+  }
+  .flow-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+  }
+  .flow-step {
+    flex: 1;
+    background: var(--surface-paper);
+    border-radius: var(--radius-md);
+    padding: 14px 16px;
+    text-align: center;
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+    font-weight: var(--weight-medium);
+    color: var(--text-primary);
+    line-height: var(--leading-snug);
+  }
+  .flow-step-highlight {
+    background: var(--stbr-emerald);
+    color: var(--text-on-brand);
+  }
+  .flow-step-highlight-b {
+    background: var(--stbr-green);
+    color: var(--text-on-brand);
+  }
+  .flow-arrow {
+    font-family: var(--font-display);
+    font-size: var(--text-2xl);
+    color: var(--stbr-yellow);
+    font-weight: var(--weight-black);
+    flex-shrink: 0;
+  }
+  .flow-section-label {
+    font-family: var(--font-display);
+    font-stretch: var(--display-stretch);
+    font-weight: var(--weight-bold);
+    font-size: var(--text-xs);
+    text-transform: uppercase;
+    letter-spacing: var(--tracking-caps);
+    color: var(--text-muted);
+    margin-bottom: 4px;
+    text-align: center;
+  }
+  .flow-block {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+  }
+  .forward-flow, .return-flow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+  }
+  .flows-container {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin-top: 20px;
+  }
+</style>
+  <div class="stbr-eyebrow">CROSS-CHAIN DEFI</div>
+  <h2 class="viz-title">How Bridges Work</h2>
+
+  <div class="flows-container">
+    <div class="flow-block">
+      <div class="flow-section-label">Forward: Chain A to Chain B</div>
+      <div class="forward-flow">
+        <div class="flow-step flow-step-highlight">1. User locks tokens on Chain A</div>
+        <div class="flow-arrow">&#10132;</div>
+        <div class="flow-step" style="background:var(--stbr-yellow);color:var(--stbr-dark);">2. Bridge validates deposit</div>
+        <div class="flow-arrow">&#10132;</div>
+        <div class="flow-step flow-step-highlight-b">3. Wrapped tokens minted on Chain B</div>
+        <div class="flow-arrow">&#10132;</div>
+        <div class="flow-step flow-step-highlight-b">4. User receives wrapped tokens</div>
+      </div>
+    </div>
+
+    <div class="flow-block">
+      <div class="flow-section-label">Return: Chain B to Chain A</div>
+      <div class="return-flow">
+        <div class="flow-step flow-step-highlight-b">1. User burns wrapped tokens on Chain B</div>
+        <div class="flow-arrow">&#10132;</div>
+        <div class="flow-step" style="background:var(--stbr-yellow);color:var(--stbr-dark);">2. Bridge validates burn</div>
+        <div class="flow-arrow">&#10132;</div>
+        <div class="flow-step flow-step-highlight">3. Original tokens released on Chain A</div>
+        <div class="flow-arrow">&#10132;</div>
+        <div class="flow-step flow-step-highlight">4. User receives originals</div>
+      </div>
+    </div>
+  </div>
+
+  <div style="display:flex;gap:24px;justify-content:center;margin-top:28px;">
+    <div style="display:flex;align-items:center;gap:8px;">
+      <div style="width:16px;height:16px;border-radius:4px;background:var(--stbr-emerald);"></div>
+      <span style="font-family:var(--font-body);font-size:var(--text-sm);color:var(--text-secondary);">Chain A (Source)</span>
+    </div>
+    <div style="display:flex;align-items:center;gap:8px;">
+      <div style="width:16px;height:16px;border-radius:4px;background:var(--stbr-yellow);"></div>
+      <span style="font-family:var(--font-body);font-size:var(--text-sm);color:var(--text-secondary);">Bridge</span>
+    </div>
+    <div style="display:flex;align-items:center;gap:8px;">
+      <div style="width:16px;height:16px;border-radius:4px;background:var(--stbr-green);"></div>
+      <span style="font-family:var(--font-body);font-size:var(--text-sm);color:var(--text-secondary);">Chain B (Destination)</span>
+    </div>
+  </div>
+</div>
+</body></html>
