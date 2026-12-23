@@ -26,11 +26,11 @@ NFTs also introduced **resale royalties** — a smart contract can send a percen
 
 ## What People Use NFTs For
 
-The earliest use case was digital art. Platforms like SuperRare and Foundation let creators mint and sell directly. CryptoPunks and CryptoKitties pulled NFTs out of niche internet corners and into mainstream attention. But art was the beginning, not the boundary.
+The earliest use case was digital art. Platforms like SuperRare let creators mint and sell directly. CryptoPunks and CryptoKitties pulled NFTs out of niche internet corners and into mainstream attention. But art was the beginning, not the boundary.
 
 - **Gaming** — NFTs represent in-game items, characters, skins, and land. Owning the NFT means owning the asset outright, not renting it from a company's server. Games like Star Atlas on Solana built entire economies around player-owned assets.
 - **Music** — Artists tokenize tracks, albums, and royalty shares. Fans collect limited digital editions, sometimes with a slice of streaming revenue attached.
-- **Real-world assets** — Projects like Propy have tokenized property deeds. Buying the NFT transfers control of the legal entity that owns the property. The legal scaffolding is unusual, but it has been done and held up.
+- **Real-world assets** — Projects like Propy have sold homes through NFTs. The buyer gets control of the legal entity that owns the property, not the deed itself. Sales have closed this way, but the legal structure is unusual, so check exactly what you get before you buy.
 - **Identity** — Domain names like `.sol` and `.eth` turn unreadable wallet addresses into human-friendly names that are owned, transferable, and verifiable on-chain.
 - **Fashion** — Luxury brands issue NFT "digital twins" of physical goods, serving as authentication certificates and sometimes as wearables in virtual spaces.
 

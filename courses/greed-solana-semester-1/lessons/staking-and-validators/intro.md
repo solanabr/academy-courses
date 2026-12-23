@@ -46,7 +46,7 @@ Most Solana wallets (Phantom, Solflare, Backpack) have built-in staking interfac
 
 To unstake, select your stake account, click "Unstake," and confirm. Your SOL becomes withdrawable after the current epoch ends -- typically within about a day. There is no slashing penalty for unstaking.
 
-You can also check your stake account details on explorers like Solscan or SolanaFM, where you can see activation epoch, current rewards, and the authorities attached to your account.
+You can also check your stake account details on explorers like Solscan or Solana Explorer, where you can see activation epoch, current rewards, and the authorities attached to your account.
 
 ## Key Takeaways
 

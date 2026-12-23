@@ -12,7 +12,7 @@ blocks:
     type: quiz
     questions:
       - id: q1
-        prompt: "What is the primary purpose of a blockchain explorer like Solscan or SolanaFM?"
+        prompt: "What is the primary purpose of a blockchain explorer like Solscan or Orb?"
         multiSelect: false
         options:
           - id: b
@@ -75,23 +75,23 @@ blocks:
             feedback: "Explorers do not assign ratings or scores to tokens. They present on-chain data objectively, and the analysis is up to you."
         explanation: "Blockchain explorers let you inspect a token's mint address (to confirm it matches official sources), check whether the mint authority has been revoked (preventing infinite minting), and analyze holder distribution to spot concentration risks. These checks are fundamental DYOR steps before interacting with any token."
       - id: q4
-        prompt: "What advantage does SolanaFM offer over Solscan for inspecting on-chain program interactions?"
+        prompt: "What can an explorer do better when a program has published its IDL on-chain?"
         multiSelect: false
         options:
           - id: c
-            label: "SolanaFM includes a built-in minting interface that lets creators issue new tokens directly from the explorer"
+            label: "Create new tokens for the program without a wallet, because the IDL holds the signing key of the mint"
             correct: false
-            feedback: "Explorers are read-only tools. Token minting requires a wallet client or CLI tools, not an explorer."
+            feedback: "An IDL only describes the program. It holds no keys, and minting tokens still needs a signed transaction."
           - id: a
-            label: "SolanaFM can flag and reverse fraudulent transactions while Solscan treats all confirmed transactions as final"
+            label: "Flag and reverse fraudulent transactions, because the IDL gives the explorer authority over the program"
             correct: false
             feedback: "No explorer can reverse transactions. Once confirmed on-chain, transactions are final and immutable."
           - id: d
-            label: "SolanaFM retains transaction history permanently on its own servers while Solscan purges records after 90 days"
+            label: "Keep the program's transactions for longer, because records without an IDL are deleted after 90 days"
             correct: false
-            feedback: "Both explorers query the same underlying blockchain data, which is permanent. Neither deletes transaction records."
+            feedback: "Transaction records do not depend on an IDL. It changes how a transaction is shown, not how long it is kept."
           - id: b
-            label: "SolanaFM decodes Anchor IDL instructions into human-readable labels, making program calls easier to interpret"
+            label: "Show readable instruction and account names, because the IDL describes how the program is called"
             correct: true
-            feedback: "Correct. SolanaFM integrates with Anchor IDL decoding, making program instructions more readable compared to raw byte data."
-        explanation: "SolanaFM integrates with Anchor IDL (Interface Definition Language) to automatically decode program instructions into human-readable labels. This makes it easier to understand what specific instructions a program executed, especially for Anchor-based programs that form the majority of Solana's on-chain ecosystem."
+            feedback: "Correct. With the IDL, the explorer can show names like swap or deposit instead of raw byte data."
+        explanation: "An IDL (Interface Definition Language) lists a program's instructions, accounts, and parameter types. When a program publishes its IDL on-chain, an explorer can use it to turn raw bytes into readable names. The IDL changes only how the data is shown. It gives the explorer no control over the program."

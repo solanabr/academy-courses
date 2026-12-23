@@ -2,7 +2,7 @@
 
 This lesson on stablecoins is brought to you by Maurice, a long-time Solana builder, artist, and former Head of Growth at Lulo. Active in crypto since the early Bitcoin days, Maurice has helped grow some of Solana's most recognizable projects, including MonkeDAO and the Build With MonkeDAO Grant Program. In this lesson, he breaks down how stablecoins work, why they matter, and how they power the on-chain economy.
 
-Stablecoins — also known as digital dollars — represent one of the most significant innovations in blockchain technology. They solve the fundamental challenge of crypto volatility by pegging their value to a stable external asset, most commonly the U.S. dollar. The global stablecoin market has surpassed $250 billion in total capitalization, demonstrating their central role in the digital economy.
+Stablecoins — also known as digital dollars — represent one of the most significant innovations in blockchain technology. They solve the fundamental challenge of crypto volatility by pegging their value to a stable external asset, most commonly the U.S. dollar. The global stablecoin market was worth about $280 billion in December 2026, demonstrating their central role in the digital economy.
 
 ## What Are Stablecoins?
 
@@ -26,7 +26,7 @@ Every stablecoin issuer navigates a fundamental tradeoff called the **stablecoin
 
 Fiat-backed stablecoins are backed by traditional currencies held in bank accounts and liquid instruments. For every token in circulation, the issuer holds an equivalent amount in reserve. Holders can redeem tokens for the underlying currency at a 1:1 ratio.
 
-The two dominant examples are **USDT** (Tether, ~$155 billion market cap) and **USDC** (Circle, ~$61 billion). Both are over-collateralized — Tether is the 19th largest holder of U.S. Treasuries globally. On Solana, USDC is the largest stablecoin, with about 47% of the market in December 2026.
+The two dominant examples are **USDT** (Tether, about $170 billion in December 2026) and **USDC** (Circle, about $69 billion). Both are over-collateralized — Tether is the 19th largest holder of U.S. Treasuries globally. On Solana, USDC is the largest stablecoin, with about 47% of the market in December 2026.
 
 ### Crypto-Collateralized
 
@@ -34,7 +34,7 @@ Crypto-backed stablecoins use cryptocurrency deposited into smart contracts as c
 
 ### Commodity-Backed
 
-These stablecoins derive stability from physical assets, primarily gold. **PAXG** (Pax Gold) and **XAUT** (Tether Gold) represent ownership of specific gold bars stored in audited vaults. The combined commodity-backed market is approximately $1.1 billion.
+These stablecoins derive stability from physical assets, primarily gold. **PAXG** (Pax Gold) and **XAUT** (Tether Gold) represent ownership of specific gold bars stored in audited vaults. Gold-backed tokens were worth about $5 billion in December 2026.
 
 ### Algorithmic
 
@@ -63,6 +63,6 @@ Solana hosts a diverse stablecoin ecosystem:
 
 - **Stablecoins** maintain a stable value by pegging to external assets, solving crypto's volatility problem.
 - The **stablecoin trilemma** means no coin perfectly achieves stability, decentralization, and capital efficiency.
-- **Fiat-backed stablecoins** (USDC, USDT) dominate with 95%+ market share due to their simplicity and regulatory compliance.
+- **Fiat-backed stablecoins** (USDC, USDT) hold more than 90% of the market (December 2026) due to their simplicity and regulatory compliance.
 - The **TerraUSD collapse** demonstrated the risks of purely algorithmic approaches.
 - Stablecoins are especially valuable in **emerging markets**, providing dollar-denominated access without traditional banking.

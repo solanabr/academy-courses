@@ -58,7 +58,7 @@ DeFi creates yield by turning liquidity into a productive asset. For AMM-based l
 - **Track your positions** — use Raydium's dashboard or Jupiter Portfolio to monitor range status and fee earnings
 - **Check pool volume** — low-volume pools generate fewer fees and may leave your capital idle
 - **Mind the protocol** — only LP through battle-tested, audited contracts
-- **Revoke permissions** — periodically check and revoke unused dApp approvals using Solscan or SolanaFM
+- **Revoke permissions** — periodically check which delegates can spend from your token accounts, and remove old ones with the `spl-token revoke` command
 
 ## Key Takeaways
 

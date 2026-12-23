@@ -8,7 +8,7 @@ When you encounter a new token on Solana, your research should follow a structur
 
 ### Holder Distribution Analysis
 
-Use on-chain explorers like Solscan or SolanaFM to examine how a token's supply is distributed:
+Use an on-chain explorer like Solscan to examine how a token's supply is distributed:
 
 ![Token holder distribution analysis on a Solana explorer](assets/v01-holder-distribution.webp)
 
