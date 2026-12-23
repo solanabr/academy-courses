@@ -1,8 +1,8 @@
 // Renders the course banner and the lesson cards in the panel style of the
 // videos. Needs playwright on NODE_PATH, optionally CHROMIUM_PATH, and cwebp on PATH:
 //   node courses/intro-web3-blockchain/visual-src/render.cjs
-// The banner is text-free like every course banner: the catalog card overlays the
-// title bottom-left and shows source y 0-770, with the status chip top-right.
+// The catalog card overlays the course title bottom-left and shows source y 0-770,
+// so the banner's one word stays above y=450.
 const { chromium } = require("playwright");
 const { execFileSync } = require("node:child_process");
 const { mkdtempSync, writeFileSync, statSync } = require("node:fs");
@@ -70,6 +70,7 @@ li b{font-weight:700;color:#fff}
   radial-gradient(1000px 640px at 2% -14%,rgba(0,128,120,.42),transparent 72%),
   radial-gradient(1200px 820px at 98% 120%,rgba(112,40,190,.6),transparent 72%),
   #05070b}
+.banner h1{position:absolute;left:104px;top:226px;font-size:236px;line-height:1;letter-spacing:-.045em}
 .bk{position:absolute;border-radius:50%;filter:blur(6px)}
 .pool{position:absolute;left:1060px;top:690px;width:900px;height:170px;transform:translate(-50%,-50%);
   background:radial-gradient(closest-side,rgba(70,200,210,.35),rgba(130,70,230,.18) 60%,transparent);filter:blur(14px)}
@@ -232,6 +233,7 @@ const BOKEH = [[220, 160, 10, "rgba(80,220,200,.35)"], [470, 90, 6, "rgba(160,12
 const BANNER = page(`<div class="frame banner"><div class="panel">
 ${BOKEH.map(([x, y, r, c]) => `<div class="bk" style="left:${x}px;top:${y}px;width:${r * 2}px;height:${r * 2}px;background:${c}"></div>`).join("")}
 <div class="pool"></div>
+<h1><span>Web3</span></h1>
 <svg class="trail" viewBox="0 0 ${W} ${H}"><defs><linearGradient id="tr" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#14F195"/><stop offset=".5" stop-color="#35a7e8"/><stop offset="1" stop-color="#9945FF"/></linearGradient>
 <filter id="gl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="7"/></filter></defs>
 <g fill="none" stroke="url(#tr)" stroke-linecap="round">
@@ -272,7 +274,7 @@ async function shot(browser, html, out, quality) {
 
 (async () => {
   const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_PATH || undefined });
-  await shot(browser, BANNER, path.join(COURSE, "visual-src/legacy/banner.webp"), 90);
+  await shot(browser, BANNER, path.join(COURSE, "assets/banner.webp"), 90);
   for (const [i, [slug, title, sub, items]] of CARDS.entries()) {
     await shot(browser, card(i + 1, title, sub, items), path.join(COURSE, `lessons/${slug}/assets/card-aula-${i + 1}.webp`), 90);
   }
