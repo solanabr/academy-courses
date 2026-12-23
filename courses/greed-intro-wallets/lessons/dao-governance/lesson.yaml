@@ -26,12 +26,12 @@ blocks:
           - id: c
             label: "The wallet sends the governance tokens to the DAO treasury as a deposit before the user is allowed to cast a vote."
             correct: false
-            feedback: "Voting does not require depositing tokens into the treasury. The tokens remain in the user's wallet."
+            feedback: "The tokens never become treasury funds. If a DAO on Realms asks for a deposit before voting, the tokens still belong to the user."
           - id: a
             label: "The wallet submits a username and password to the DAO platform, which then checks whether the user is eligible."
             correct: false
             feedback: "DAOs do not use usernames or passwords. Voting eligibility is determined by token holdings in the connected wallet."
-        explanation: "A governance wallet bridges ownership and participation. The wallet signs a vote transaction on-chain, and the DAO's governance program reads the token balance to determine how much weight that vote carries. No intermediary, no account creation, no deposit required."
+        explanation: "A governance wallet bridges ownership and participation. The wallet signs a vote transaction on-chain, and the DAO's governance program reads the token balance to determine how much weight that vote carries. No intermediary, no account creation."
       - id: q2
         prompt: "Research shows that most major DAOs see voter turnout in the low single digits. What risk does this create?"
         multiSelect: false

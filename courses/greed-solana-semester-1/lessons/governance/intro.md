@@ -1,6 +1,6 @@
 ## Introduction
 
-In 2016, 3.6 million ETH -- worth billions of dollars -- were drained from The DAO because of a single smart contract bug. That hack revealed both the promise and the risk of on-chain governance, and it ultimately led to the Ethereum hard fork that split the chain into Ethereum and Ethereum Classic.
+In 2016, 3.6 million ETH -- worth billions of dollars at later prices -- were drained from The DAO because of a single smart contract bug. That hack revealed both the promise and the risk of on-chain governance, and it ultimately led to the Ethereum hard fork that split the chain into Ethereum and Ethereum Classic.
 
 Governance is how groups of people make collective decisions. In web3, that means voting on proposals, managing treasuries, and setting protocol parameters -- all transparently recorded on-chain. In this lesson, you will learn what DAOs are, how on-chain governance works on Solana, and how to participate in a DAO yourself.
 

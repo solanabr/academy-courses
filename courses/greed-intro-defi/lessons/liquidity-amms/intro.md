@@ -48,7 +48,7 @@ Understanding the progression from AMMs to CLMMs to DLMMs helps you choose the r
 
 The yield difference between DeFi and traditional banking is striking. A typical savings account at a traditional bank offers 0.01% to 0.50% annual interest. DeFi lending protocols like Aave and Kamino regularly offer 5% to 10% or more in APY, and liquidity provision on active pools can yield even higher.
 
-Why the gap? Traditional banks carry enormous overhead: physical branches, employees, regulatory compliance, and a chain of intermediaries that each takes a cut. DeFi protocols are lean smart contracts. They connect depositors directly to the economic activity generating returns, with no middlemen skimming from the spread.
+Why the gap? Traditional banks carry enormous overhead: physical branches, employees, regulatory compliance, and a chain of intermediaries that each takes a cut. DeFi protocols are lean smart contracts. They connect depositors directly to the economic activity generating returns, with no middlemen skimming from the spread. Part of the gap also pays for risk: a bank deposit is usually insured, and a DeFi deposit is not.
 
 Beyond yield, DeFi offers transparency -- you can verify every transaction on-chain through explorers like Solscan or Etherscan. There are no geographic restrictions, no credit checks, and fees are dramatically lower, especially on high-throughput chains like Solana and Layer 2 networks like Arbitrum.
 

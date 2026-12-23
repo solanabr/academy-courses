@@ -225,6 +225,10 @@
     font-weight: var(--weight-medium);
     color: var(--text-secondary);
   }
+  /* keep the axis, range and price labels clear of each other */
+  .chart-area { margin-top: 30px; margin-bottom: 34px; }
+  .axis-label-x { left: auto; right: 0; transform: none; }
+  .amm-label, .clmm-label, .dlmm-label { background: var(--surface-card); padding: 0 6px; z-index: 1; }
 </style>
   <div class="stbr-eyebrow">ADVANCED LIQUIDITY</div>
   <h2 class="viz-title">AMM vs CLMM vs DLMM</h2>

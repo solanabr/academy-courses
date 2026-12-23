@@ -38,7 +38,7 @@ Creating a secure tokenomic model means understanding several interconnected var
 - **Liquidity strategy:** Is there a plan to deepen liquidity over time, or will the token's trading depth collapse shortly after launch? Thin liquidity means high slippage and volatile prices.
 - **Market pressure:** Does demand grow naturally with protocol usage, or are users only participating because of incentive programs?
 
-Real-world examples illustrate these dynamics. The LOOKS token from LooksRare launched with aggressive yield incentives and a low initial market cap. It attracted massive attention but saw sharp sell-offs as early farmers exited. By contrast, tokens like JTO on Solana used progressive unlocks and staking utility to mitigate dumps and maintain a healthier price trajectory.
+Real-world examples illustrate these dynamics. The LOOKS token from LooksRare launched with aggressive yield incentives and a low initial market cap. It attracted massive attention but saw sharp sell-offs as early farmers exited. By contrast, tokens like JTO on Solana used progressive unlocks and staking utility to mitigate dumps.
 
 ## Security Pitfalls
 

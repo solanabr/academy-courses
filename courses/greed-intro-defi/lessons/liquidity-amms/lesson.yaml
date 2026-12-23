@@ -79,7 +79,7 @@ blocks:
         multiSelect: false
         options:
           - id: c
-            label: "They skip the overhead of branches, employees, and compliance costs, letting depositors earn trading fees directly."
+            label: "They run with less overhead and pass fees to depositors, who also take on risks that a bank deposit does not carry."
             correct: true
             feedback: "Correct. DeFi protocols are lean smart contracts that connect depositors directly to the economic activity generating returns. Without the operational overhead of traditional banks, a larger share of the value flows to liquidity providers."
           - id: b

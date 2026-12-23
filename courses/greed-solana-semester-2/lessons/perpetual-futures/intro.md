@@ -23,7 +23,7 @@ This dynamic encourages traders to push the perpetual price back toward the actu
 
 The key difference from spot trading is **leverage**. Leverage amplifies the effect of price movements on your holdings:
 
-- At **2x leverage**, a 10% price move creates a 20% change in position value
+- At **2x leverage**, a 10% price move creates a 20% change in portfolio value
 - At **10x leverage**, a 10% move creates a 100% change — a full liquidation if the move goes against you
 - At **100x leverage**, a 1% adverse move wipes out everything
 
@@ -33,7 +33,7 @@ Leverage makes perpetuals capital-efficient — you can take meaningful position
 
 There are two main ways to trade perpetuals on-chain:
 
-**Order Book (Peer-to-Peer)** — Traders place buy and sell offers on a public list. When a buyer and seller agree on a price, the trade executes. Examples on Solana include Drift and Hyperliquid. Order books offer more control and advanced order types but have a steeper learning curve and require sufficient counterparty liquidity.
+**Order Book (Peer-to-Peer)** — Traders place buy and sell offers on a public list. When a buyer and seller agree on a price, the trade executes. Decentralized examples include Hyperliquid and Drift. Order books offer more control and advanced order types but have a steeper learning curve and require sufficient counterparty liquidity.
 
 **Oracle-Based Pools (Pool-to-Peer)** — Instead of matching with another trader, you trade against a shared liquidity pool. An oracle (a trusted data feed) provides the real-time market price. Examples include Flash Trade and Jupiter Perps. This model is simpler and guarantees execution at accurate pricing, but may carry higher holding costs through margin fees rather than funding rates.
 

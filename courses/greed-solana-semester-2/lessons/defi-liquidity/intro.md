@@ -54,7 +54,7 @@ DeFi creates yield by turning liquidity into a productive asset. For AMM-based l
 
 ## Best Practices for LPs
 
-- **Start with stablecoin pairs** — USDC-USDT with tight CLMM ranges for consistent, low-risk returns
+- **Start with stablecoin pairs** — USDC-USDT with tight CLMM ranges for consistent returns with relatively low volatility
 - **Track your positions** — use Raydium's dashboard, Step Finance, or Sonar Watch to monitor range status and fee earnings
 - **Check pool volume** — low-volume pools generate fewer fees and may leave your capital idle
 - **Mind the protocol** — only LP through battle-tested, audited contracts

@@ -18,6 +18,7 @@ Before starting, make sure you have the following:
 - Basic familiarity with navigating directories using commands like `cd` and `ls`
 - A small amount of SOL to cover transaction fees (around 0.01 SOL is sufficient)
 - A stable internet connection
+- An understanding that every step below runs on mainnet: it spends real SOL, and the actions are final
 
 If you are on Windows, using Windows Subsystem for Linux (WSL) is recommended. If you use VS Code, the integrated terminal works well for all of these steps.
 
@@ -59,7 +60,7 @@ With the mint and ATA in place, you can now issue tokens. The command `spl-token
 
 You can verify the result with `spl-token accounts`, which lists all token accounts in your wallet along with their balances.
 
-## Step 7: Manage Authorities
+## Step 7: Manage Authorities (Optional)
 
 Every SPL token has two important authority roles:
 

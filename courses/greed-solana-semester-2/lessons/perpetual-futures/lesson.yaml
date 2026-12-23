@@ -39,7 +39,7 @@ blocks:
           - id: b
             label: "Your position is completely liquidated because the 10% price drop is amplified to a 100% loss of your collateral"
             correct: true
-            feedback: "Correct. At 10x leverage, every 1% price movement translates to a 10% change in your position value. A 10% drop wipes out 100% of your collateral."
+            feedback: "Correct. At 10x leverage, every 1% price movement translates to a 10% change in your collateral. A 10% drop wipes out 100% of your collateral."
           - id: d
             label: "The exchange insurance fund absorbs the loss, so your collateral stays intact and your position stays open"
             correct: false
@@ -52,7 +52,7 @@ blocks:
             label: "You lose exactly 10% of your posted collateral, the same percentage as holding the asset without any leverage at all"
             correct: false
             feedback: "With 10x leverage, a 10% move is amplified to 100%. The loss far exceeds a simple 10%."
-        explanation: "Leverage amplifies the effect of price movements on your collateral. With 10x leverage, a 1% price move translates to a 10% change in position value. A 10% adverse price move at 10x leverage means a 100% loss: your entire collateral is wiped out and your position is liquidated."
+        explanation: "Leverage amplifies the effect of price movements on your collateral. With 10x leverage, a 1% price move translates to a 10% change in that collateral. A 10% adverse price move at 10x leverage means a 100% loss: your entire collateral is wiped out and your position is liquidated."
       - id: q3
         prompt: "What is the main difference between peer-to-peer (order book) and pool-to-peer (oracle-based) perpetual exchanges?"
         multiSelect: false
