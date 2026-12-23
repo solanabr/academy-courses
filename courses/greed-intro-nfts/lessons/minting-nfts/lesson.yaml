@@ -64,7 +64,7 @@ blocks:
           - id: b
             label: "Whether the token's metadata can be changed by the update authority after minting"
             correct: true
-            feedback: "Correct. A mutable NFT allows the update authority to change the name, description, image, or traits. An immutable one is permanently locked."
+            feedback: "Correct. A mutable NFT allows the update authority to change the name, description, image, or traits. An immutable one has its on-chain record permanently locked."
           - id: a
             label: "Whether the NFT can be transferred to another wallet once the initial mint transaction has been confirmed on-chain"
             correct: false
@@ -73,4 +73,4 @@ blocks:
             label: "Whether the creator is allowed to mint additional edition copies of the same artwork from one metadata record later on"
             correct: false
             feedback: "Edition supply is controlled by the max supply setting, not the mutability toggle. These are independent choices."
-        explanation: "The mutability toggle determines whether the NFT's metadata, including name, description, image, and attributes, can be changed after minting. A mutable NFT lets the update authority make edits; an immutable one is frozen forever at the moment it was created."
+        explanation: "The mutability toggle determines whether the NFT's metadata, including name, description, image, and attributes, can be changed after minting. A mutable NFT lets the update authority make edits; an immutable one has its on-chain record frozen forever. The flag does not protect the file behind the link, so storage matters too."

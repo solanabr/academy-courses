@@ -24,11 +24,11 @@ Solana's architecture prioritizes low latency and high throughput. This matters 
 
 Two tools dominate the space on Solana:
 
-**Realms** is the governance layer for DAOs on Solana. Built on the SPL Governance program, it handles proposals, votes, and token-weighted or NFT-weighted governance. A treasury placed under Realms governance operates under explicit rules: voting thresholds, quorum requirements, timelocks, and configurable approval paths. Token holders create proposals, the community votes, and if the proposal passes the configured threshold, it triggers an on-chain action. Projects like Mango and Marinade use Realms to run their DAOs.
+**Realms** is the governance layer for DAOs on Solana. Built on the SPL Governance program, it handles proposals, votes, and token-weighted or NFT-weighted governance. A treasury placed under Realms governance operates under explicit rules: voting thresholds, quorum requirements, timelocks, and configurable approval paths. Token holders create proposals, the community votes, and if the proposal passes the configured threshold, it triggers an on-chain action. Projects like Marinade and MonkeDAO use Realms to run their DAOs.
 
 **Squads** is the multi-sig layer most Solana users interact with directly. It lets you create a shared wallet with multiple designated signers and a threshold rule. Every transaction becomes a proposal that eligible signers can approve or reject. Once the threshold is met, the transaction executes. Until then, it sits pending.
 
-Squads and Realms are designed to work together. A DAO typically uses Realms for the deliberation layer, where token holders vote on what should happen, and a Squads multi-sig for the execution layer, where a smaller group of trusted operators actually signs the transactions that carry out the approved proposal. Realms owns the politics. Squads owns the keys.
+Squads and Realms are designed to work together. A DAO typically uses Realms for the deliberation layer, where token holders vote on what should happen, and a Squads multi-sig for the execution layer, where a smaller group of trusted operators actually signs the transactions that carry out the approved proposal. Realms owns the politics. Squads owns the keys. By default, Squads does not check that a vote passed, so the DAO trusts its signers to act only on approved proposals.
 
 ## How Multi-Sig Works Under the Hood
 

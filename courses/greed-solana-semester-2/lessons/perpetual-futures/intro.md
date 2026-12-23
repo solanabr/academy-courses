@@ -17,7 +17,7 @@ Without an expiration date, perpetuals use the **funding rate** to stay aligned 
 - If the perp price is **above** spot, longs pay shorts
 - If the perp price is **below** spot, shorts pay longs
 
-This dynamic encourages traders to push the perpetual price back toward the actual market price. The funding rate is displayed as a positive or negative number on exchanges like Drift — positive means longs are paying shorts, negative means the reverse.
+This dynamic encourages traders to push the perpetual price back toward the actual market price. The funding rate is displayed as a positive or negative number on the exchange — positive means longs are paying shorts, negative means the reverse.
 
 ## Leverage: Power and Risk
 
@@ -33,15 +33,15 @@ Leverage makes perpetuals capital-efficient — you can take meaningful position
 
 There are two main ways to trade perpetuals on-chain:
 
-**Order Book (Peer-to-Peer)** — Traders place buy and sell offers on a public list. When a buyer and seller agree on a price, the trade executes. Decentralized examples include Hyperliquid and Drift. Order books offer more control and advanced order types but have a steeper learning curve and require sufficient counterparty liquidity.
+**Order Book (Peer-to-Peer)** — Traders place buy and sell offers on a public list. When a buyer and seller agree on a price, the trade executes. A decentralized example is Hyperliquid, which runs on its own chain, not on Solana. Order books offer more control and advanced order types but have a steeper learning curve and require sufficient counterparty liquidity.
 
-**Oracle-Based Pools (Pool-to-Peer)** — Instead of matching with another trader, you trade against a shared liquidity pool. An oracle (a trusted data feed) provides the real-time market price. Examples include Flash Trade and Jupiter Perps. This model is simpler and guarantees execution at accurate pricing, but may carry higher holding costs through margin fees rather than funding rates.
+**Oracle-Based Pools (Pool-to-Peer)** — Instead of matching with another trader, you trade against a shared liquidity pool. An oracle (a trusted data feed) provides the real-time market price. Jupiter Perps is an example on Solana. This model is simpler and guarantees execution at accurate pricing, but may carry higher holding costs through margin fees rather than funding rates.
 
 ## Liquidity and Market Makers
 
 In order book trading, **market makers** keep the market active by continuously placing buy and sell orders, profiting from the small spread between them. Without market makers, finding a counterparty becomes difficult and prices become erratic.
 
-In oracle-based pools, **anyone** can provide liquidity by depositing crypto into the shared pool. Liquidity providers earn fees from every trade but take on risk: if traders consistently profit against the pool, providers absorb losses. Historically, however, the aggregate trader tends to lose over time — Flash Trade's main pool has earned over $6.6 million from traders since inception.
+In oracle-based pools, **anyone** can provide liquidity by depositing crypto into the shared pool. Liquidity providers earn fees from every trade but take on risk: if traders consistently profit against the pool, providers absorb losses. Historically, however, the aggregate trader tends to lose over time.
 
 ## Portfolio Management Strategies
 

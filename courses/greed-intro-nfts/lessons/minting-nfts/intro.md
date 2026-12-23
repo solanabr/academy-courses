@@ -29,7 +29,7 @@ Before you mint, you need four things:
 
 ## The Minting Process
 
-The simplest way to create an NFT is through a no-code minting tool. Platforms like BlastCtrl, LaunchMyNFT, and Metaplex Studio all provide browser-based interfaces that handle the technical work for you.
+The simplest way to create an NFT is through a no-code minting tool. Platforms like BlastCtrl and LaunchMyNFT provide browser-based interfaces that handle the technical work for you.
 
 Here is what a typical minting flow looks like:
 
@@ -37,7 +37,7 @@ Here is what a typical minting flow looks like:
 2. **Fill in the details** — enter a name, a symbol (a short ticker, usually three to five characters), and a description. An external URL is optional.
 3. **Upload your image** — the platform uploads it to Arweave or IPFS. The file will outlive any company's server because it lives on decentralized storage.
 4. **Set attributes and royalties** — attributes are traits written into the metadata (skip them for a first mint or add a couple to see how they display). Royalties set a percentage that goes back to the creator wallet on each secondary sale. Creator splits can divide royalties across up to five wallets.
-5. **Choose mutability** — the "Is Mutable" toggle decides whether the metadata can ever change after minting. Leave it on and you can fix a typo or update the image later. Turn it off and the asset is locked forever.
+5. **Choose mutability** — the "Is Mutable" toggle decides whether the metadata can ever change after minting. Leave it on and you can fix a typo or update the image later. Turn it off and the on-chain record is locked forever. The image stays the same only if its file is on permanent storage.
 6. **Mint** — confirm the transaction in your wallet. Read the transaction screen before approving. The asset appears in your collectibles tab within seconds.
 
 ## After the Mint
@@ -60,6 +60,6 @@ The royalty percentage you set is a number stored in the metadata. Whether marke
 
 - **Minting** creates a token on-chain and links it to metadata and an image stored on decentralized storage.
 - You need a **Solana wallet**, a small amount of **SOL**, an **image**, and a **name/description** to mint.
-- No-code tools like BlastCtrl and Metaplex Studio handle the technical process through a browser interface.
+- No-code tools like BlastCtrl and LaunchMyNFT handle the technical process through a browser interface.
 - The **mutability toggle** determines whether metadata can be changed after minting — a critical choice with real consequences for buyer trust.
 - **Royalties** are encoded in the metadata but enforcement depends on the marketplace and the token standard used.

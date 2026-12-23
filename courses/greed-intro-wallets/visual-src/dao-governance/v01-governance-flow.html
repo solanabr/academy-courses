@@ -17,7 +17,7 @@
 </div>
 <div class="viz">
 <style>
-  .flow-pipeline { display: flex; align-items: center; justify-content: center; gap: 14px;
+  .flow-pipeline { display: flex; align-items: flex-start; justify-content: center; gap: 14px;
                    margin-top: 20px; flex-wrap: nowrap; }
   .step { display: flex; flex-direction: column; align-items: center; gap: 8px;
           min-width: 150px; max-width: 190px; }
@@ -31,7 +31,7 @@
                 color: var(--text-primary); text-align: center; line-height: 1.2; }
   .step-desc { font-family: var(--font-body); font-weight: 500; font-size: 13px;
                color: var(--text-secondary); text-align: center; line-height: 1.35; max-width: 170px; }
-  .flow-arrow { flex: 0 0 auto; }
+  .flow-arrow { flex: 0 0 auto; margin-top: 26px; }
   .bottom-strip { margin-top: 32px; display: flex; gap: 16px; justify-content: center; }
   .strip-card { background: var(--surface-card); border: 3px solid var(--stbr-dark);
                 border-radius: var(--radius-xl); padding: 16px 24px; flex: 0 1 320px;
@@ -48,7 +48,7 @@
     <div class="step">
       <div class="step-circle sc-yellow">1</div>
       <div class="step-label">Token Holder</div>
-      <div class="step-desc">Wallet holds governance tokens that carry voting weight</div>
+      <div class="step-desc">Deposits governance tokens in Realms to get voting weight</div>
     </div>
     <svg class="flow-arrow" width="40" height="20" viewBox="0 0 40 20"><line x1="0" y1="10" x2="28" y2="10" stroke="#1B231D" stroke-width="2.5"/><polygon points="28,4 40,10 28,16" fill="#1B231D"/></svg>
     <div class="step">

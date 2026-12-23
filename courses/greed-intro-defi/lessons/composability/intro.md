@@ -29,7 +29,7 @@ The output of one protocol becomes the input of another. Each step is a distinct
 - Auto-claims those rewards at regular intervals
 - Reinvests the rewards back into the pool to compound returns
 
-Protocols like Meteora on Solana use dynamic liquidity strategies that handle this entire flow automatically. The user deposits once; the vault manages the composable stack behind the scenes.
+Vault protocols like Kamino on Solana can handle this kind of flow automatically. The user deposits once; the vault manages the composable stack behind the scenes.
 
 ## How Protocols Link Together
 

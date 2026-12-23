@@ -47,7 +47,7 @@ How do wallets, marketplaces, and apps all agree on how to read an NFT? They agr
 
 On **Ethereum**, the two main standards are:
 
-- **ERC-721** — the classic one-of-a-kind NFT standard, one token per contract call.
+- **ERC-721** — the classic one-of-a-kind NFT standard. Each token has its own ID and one owner.
 - **ERC-1155** — a multi-token standard that can hold both fungible and non-fungible tokens in a single contract, useful for games with currency and unique items in one collection.
 
 On **Solana**, NFTs run through the SPL Token program with metadata handled by **Metaplex**:

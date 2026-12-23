@@ -28,7 +28,7 @@ On Solana, Orca launched Whirlpools (the first CLMM) in March 2022, followed by 
 
 ## Dynamic Liquidity (DLMMs)
 
-Meteora introduced **Dynamic Liquidity Market Makers (DLMMs)** on Solana, adapted from Trader Joe's Liquidity Book. Instead of fixed ranges, DLMMs organize liquidity into price bins that shift automatically with the market — minimizing slippage without constant manual range management.
+Meteora introduced **Dynamic Liquidity Market Makers (DLMMs)** on Solana, adapted from Trader Joe's Liquidity Book. DLMMs organize liquidity into price bins. Trades inside one bin have no slippage, and the fee rises when the market is volatile. The bins you choose do not move with the price: if the price leaves them, you stop earning until it returns or you rebalance.
 
 ## Solana DeFi History
 
@@ -55,7 +55,7 @@ DeFi creates yield by turning liquidity into a productive asset. For AMM-based l
 ## Best Practices for LPs
 
 - **Start with stablecoin pairs** — USDC-USDT with tight CLMM ranges for consistent returns with relatively low volatility
-- **Track your positions** — use Raydium's dashboard, Step Finance, or Sonar Watch to monitor range status and fee earnings
+- **Track your positions** — use Raydium's dashboard or Jupiter Portfolio to monitor range status and fee earnings
 - **Check pool volume** — low-volume pools generate fewer fees and may leave your capital idle
 - **Mind the protocol** — only LP through battle-tested, audited contracts
 - **Revoke permissions** — periodically check and revoke unused dApp approvals using Solscan or SolanaFM
@@ -64,6 +64,6 @@ DeFi creates yield by turning liquidity into a productive asset. For AMM-based l
 
 - **AMMs** replaced order books with liquidity pools, letting anyone provide liquidity and earn fees.
 - **CLMMs** let LPs concentrate capital in a specific price range for higher efficiency.
-- **DLMMs** organize liquidity into price bins that follow the market automatically.
+- **DLMMs** organize liquidity into price bins and raise fees when the market is volatile.
 - **Impermanent loss** is the core risk for LPs — it increases when pooled token prices diverge.
 - **Start simple**: stablecoin pairs and conservative ranges are the safest entry point for new LPs.

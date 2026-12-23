@@ -68,9 +68,9 @@ blocks:
           - id: b
             label: "Order book exchanges are decentralized in every implementation while oracle-based exchanges are centralized in every implementation"
             correct: false
-            feedback: "Both models exist in both centralized and decentralized forms. Drift (order book) and Flash Trade (oracle-based) are both decentralized Solana protocols."
+            feedback: "Both models exist in both centralized and decentralized forms. Hyperliquid (order book) and Jupiter Perps (oracle-based) are both decentralized."
           - id: a
             label: "Order book exchanges match individual traders directly; oracle-based exchanges let users trade against a shared pool priced by external feeds"
             correct: true
             feedback: "Correct. Order books match individual buyers and sellers, while oracle-based pools let traders trade against a shared liquidity pool with pricing determined by oracles."
-        explanation: "Order book exchanges (like Drift or Hyperliquid) match individual buy and sell orders placed by traders, a peer-to-peer model. Oracle-based exchanges (like Flash Trade or Jupiter Perps) let traders trade against a shared liquidity pool, with an oracle providing the real-time price, a pool-to-peer model. Order books offer more flexibility; oracle pools are simpler and guarantee execution."
+        explanation: "Order book exchanges (like Hyperliquid) match individual buy and sell orders placed by traders, a peer-to-peer model. Oracle-based exchanges (like Jupiter Perps) let traders trade against a shared liquidity pool, with an oracle providing the real-time price, a pool-to-peer model. Order books offer more flexibility; oracle pools are simpler and guarantee execution."

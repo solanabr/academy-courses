@@ -39,7 +39,7 @@ blocks:
           - id: a
             label: "The position automatically widens its price range to follow the market, continuing to earn fees at $35."
             correct: false
-            feedback: "CLMMs do not auto-adjust. The price range is fixed at the time of deposit. Automatic adjustment is a feature of DLMMs, not CLMMs."
+            feedback: "CLMMs do not auto-adjust. The price range is fixed at the time of deposit. The LP, or a tool that the LP uses, has to move it."
           - id: b
             label: "The position is liquidated and the LP loses their deposited assets from the pool."
             correct: false
@@ -54,26 +54,26 @@ blocks:
             feedback: "There is no reduced-rate earning outside the range. Once the price exits the defined bounds, the position earns zero fees. It is binary: in range or out of range."
         explanation: "In a CLMM, liquidity is only active within the LP's chosen price range. When the market price moves above the upper bound, the position is fully converted to the quote asset and stops earning fees entirely. The LP must manually withdraw and reposition to resume earning. This active management requirement is the key trade-off CLMMs introduce in exchange for higher capital efficiency."
       - id: q3
-        prompt: "How do DLMMs (Dynamic Liquidity Market Makers) like Meteora improve on the CLMM model?"
+        prompt: "What do DLMMs (Dynamic Liquidity Market Makers) like Meteora add to the CLMM model?"
         multiSelect: false
         options:
           - id: c
             label: "They spread liquidity across the full range like traditional AMMs but charge lower fees."
             correct: false
-            feedback: "DLMMs do not revert to full-range distribution. They maintain concentrated liquidity but automate the process of keeping it centered around the active trading price."
+            feedback: "DLMMs do not revert to full-range distribution. They keep liquidity concentrated in the price bins that the LP chooses."
           - id: b
-            label: "They automatically adjust liquidity ranges based on market conditions, reducing manual rebalancing."
+            label: "They place liquidity in separate price bins and raise the trading fee when the market is volatile."
             correct: true
-            feedback: "Correct. DLMMs dynamically reposition liquidity as the price moves, keeping capital active and earning fees without requiring the LP to manually monitor and adjust their position."
+            feedback: "Correct. The dynamic part is the fee, not the position. When the price leaves the chosen bins, the LP stops earning until the price returns or they rebalance."
           - id: a
             label: "They remove impermanent loss from concentrated positions by fixing the exchange rate between paired assets."
             correct: false
-            feedback: "No liquidity model eliminates impermanent loss entirely. DLMMs reduce its impact through dynamic adjustment, but the fundamental trade-off of providing liquidity against a moving price still applies."
+            feedback: "No liquidity model eliminates impermanent loss entirely. Higher fees in volatile markets can offset part of it, but the fundamental trade-off of providing liquidity against a moving price still applies."
           - id: d
             label: "They limit liquidity provision to whitelisted professional market makers for execution quality."
             correct: false
-            feedback: "DLMMs are permissionless, just like AMMs and CLMMs. Any user can provide liquidity. The improvement is in automated range management, not access control."
-        explanation: "CLMMs offer excellent capital efficiency but require LPs to actively manage their positions, monitoring prices, withdrawing, and re-depositing in new ranges. DLMMs like Meteora on Solana automate this process by dynamically adjusting liquidity positions based on real-time market conditions. This keeps capital active and earning fees for longer periods while reducing the operational burden on liquidity providers."
+            feedback: "DLMMs are permissionless, just like AMMs and CLMMs. Any user can provide liquidity. The improvement is in price bins and dynamic fees, not access control."
+        explanation: "CLMMs offer excellent capital efficiency but require LPs to actively manage their positions, monitoring prices, withdrawing, and re-depositing in new ranges. DLMMs like Meteora on Solana keep that requirement. What they add is price bins, with no slippage inside a bin, and a fee that rises with volatility to pay LPs more for the extra risk."
       - id: q4
         prompt: "Which protocol pioneered the DLMM (Dynamic Liquidity Market Maker) model on Solana?"
         multiSelect: false
@@ -83,9 +83,9 @@ blocks:
             correct: false
             feedback: "Jupiter is a DEX aggregator that routes trades across multiple liquidity sources. It does not operate its own liquidity pools or implement the DLMM model."
           - id: d
-            label: "Meteora, with its dynamic liquidity pools that automatically adjust positions based on demand."
+            label: "Meteora, with pools that use price bins and a trading fee that rises with volatility."
             correct: true
-            feedback: "Correct. Meteora is the prominent DLMM implementation on Solana, offering automated rebalancing mechanisms that dynamically adjust liquidity positions based on market demand."
+            feedback: "Correct. Meteora is the prominent DLMM implementation on Solana, with liquidity placed in price bins and fees that change with volatility."
           - id: a
             label: "Raydium, as an extension of its standard AMM pools that added concentrated range features."
             correct: false
@@ -93,5 +93,5 @@ blocks:
           - id: c
             label: "Orca, through its Whirlpool concentrated liquidity feature that lets LPs choose custom ranges."
             correct: false
-            feedback: "Orca Whirlpool is a CLMM implementation, not a DLMM. It offers concentrated liquidity with manual range selection, not the dynamic automated adjustment that defines DLMMs."
-        explanation: "Meteora pioneered the DLMM model on Solana, distinguishing itself from CLMM implementations like Raydium CLMM and Orca Whirlpool. While CLMMs require LPs to manually select and manage price ranges, Meteora's DLMM automatically adjusts liquidity positions, aiming to keep capital active and reduce the hands-on management that concentrated liquidity typically demands."
+            feedback: "Orca Whirlpool is a CLMM implementation, not a DLMM. It offers concentrated liquidity with manual range selection, not the price bins that define DLMMs."
+        explanation: "Meteora pioneered the DLMM model on Solana, distinguishing itself from CLMM implementations like Raydium CLMM and Orca Whirlpool. While CLMMs spread liquidity along a continuous range, Meteora's DLMM places it in separate price bins and changes the fee with volatility. In both models, the LP has to rebalance when the price leaves the chosen range."

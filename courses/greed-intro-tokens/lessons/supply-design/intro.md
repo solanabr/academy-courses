@@ -42,7 +42,7 @@ Beyond discrete burn events, some tokens implement programmed depreciation, a co
 
 **Usage-based decay** means that interacting with the protocol consumes tokens that are not recirculated. Some gaming protocols implement this model by destroying in-game assets with use, mimicking real-world wear and tear. This creates a continuous sink that drives ongoing demand for new tokens.
 
-**Token streaming** protocols like Sablier vest tokens in real time rather than at fixed cliff dates. Tokens "flow" from sender to receiver continuously, creating a live view of ownership rather than a binary locked-or-unlocked state. This model brings temporal precision to token distribution that traditional vesting schedules cannot match.
+**Token streaming** is often mentioned next to these models, but it is not depreciation. It changes when tokens arrive, not what they are worth. Protocols like Sablier vest tokens in real time rather than at fixed cliff dates. Tokens "flow" from sender to receiver continuously, creating a live view of ownership rather than a binary locked-or-unlocked state. This model brings temporal precision to token distribution that traditional vesting schedules cannot match.
 
 Depreciation is not just a novelty mechanism. It can be a strategic design choice that shapes holder behavior, protocol engagement, and economic sustainability in ways that static supply models cannot.
 
@@ -68,6 +68,6 @@ Designing supply is not about what looks elegant in a whitepaper. It is about bu
 
 - Infinite supply is a deliberate design choice for funding ongoing network security, not a sign of poor planning. Solana and Ethereum both use controlled, decreasing emissions.
 - Burn mechanics permanently remove tokens from circulation, but deflation only works when paired with real utility and demand. Burns without usage lead to abandonment.
-- Depreciation models like rebasing, time-based decay, and token streaming introduce continuous supply dynamics that shape holder behavior in ways discrete burns cannot.
+- Depreciation models like rebasing and time-based decay introduce continuous supply dynamics that shape holder behavior in ways discrete burns cannot.
 - No single supply model is universally correct. The best designs balance user incentives, network security, governance alignment, and long-term utility.
 - Evaluating a token's supply design is essential due diligence. Understanding whether a token inflates, deflates, decays, or remains static tells you more about its long-term viability than its current price.

@@ -18,7 +18,7 @@ Every stablecoin issuer navigates a fundamental tradeoff called the **stablecoin
 
 - **Fiat-backed** (USDC, USDT) — high stability and capital efficiency, but centralized around an issuer
 - **Crypto-collateralized** (USDS/DAI) — more decentralized, but requires over-collateralization (typically 150%+), reducing capital efficiency
-- **Algorithmic** (UST, USDe) — capital-efficient and potentially decentralized, but stability risk is highest
+- **Algorithmic** (UST) — capital-efficient and potentially decentralized, but stability risk is highest
 
 ## Types of Stablecoins
 
@@ -26,7 +26,7 @@ Every stablecoin issuer navigates a fundamental tradeoff called the **stablecoin
 
 Fiat-backed stablecoins are backed by traditional currencies held in bank accounts and liquid instruments. For every token in circulation, the issuer holds an equivalent amount in reserve. Holders can redeem tokens for the underlying currency at a 1:1 ratio.
 
-The two dominant examples are **USDT** (Tether, ~$155 billion market cap) and **USDC** (Circle, ~$61 billion). Both are over-collateralized — Tether is the 19th largest holder of U.S. Treasuries globally. On Solana, USDC holds approximately 70% stablecoin market share.
+The two dominant examples are **USDT** (Tether, ~$155 billion market cap) and **USDC** (Circle, ~$61 billion). Both are over-collateralized — Tether is the 19th largest holder of U.S. Treasuries globally. On Solana, USDC is the largest stablecoin, with about 47% of the market in December 2026.
 
 ### Crypto-Collateralized
 
@@ -38,13 +38,13 @@ These stablecoins derive stability from physical assets, primarily gold. **PAXG*
 
 ### Algorithmic
 
-Algorithmic stablecoins attempt to maintain stability through programmatic supply adjustments rather than traditional collateral. The collapse of **TerraUSD (UST)** in May 2022 — resulting in over $60 billion in losses — demonstrated that mathematical models alone cannot guarantee stability under extreme stress. Current algorithmic stablecoins like Ethena's USDe represent only about 1.4% of the market.
+Algorithmic stablecoins attempt to maintain stability through programmatic supply adjustments rather than traditional collateral. The collapse of **TerraUSD (UST)** in May 2022 — resulting in over $60 billion in losses — demonstrated that mathematical models alone cannot guarantee stability under extreme stress. Ethena's **USDe** is sometimes put in this group, but it works in a different way. It is a synthetic dollar, backed by crypto and hedged with short futures positions. Its main risks are the hedge, the exchanges that hold it, and long periods of negative funding rates.
 
 ## Where Are the Reserves?
 
 ![How stablecoin reserves and redemption mechanisms work](assets/v02-stablecoin-reserves.webp)
 
-For fiat-backed stablecoins, reserves should be held in segregated accounts at regulated financial institutions. The proposed GENIUS Act mandates reserves in high-quality liquid assets with monthly independent attestations.
+For fiat-backed stablecoins, reserves should be held in segregated accounts at regulated financial institutions. The US GENIUS Act, signed into law on 18 July 2025, takes effect on 18 January 2027. It requires US issuers to hold reserves in high-quality liquid assets and to publish a monthly reserve report that an accounting firm examines.
 
 For crypto-backed stablecoins like USDS, collateral is held in transparent smart contracts auditable in real-time. For commodity-backed tokens, physical backing is verified through third-party audits and unique serial number systems.
 

@@ -30,8 +30,8 @@ blocks:
           - id: b
             label: "It is widely recognized as the first non-fungible token, created to give artists verifiable ownership and control over digital work"
             correct: true
-            feedback: "Correct. Created by Anil Dash and Kevin McCoy, Quantum pioneered the concept of unique, verifiable digital ownership on a blockchain."
-        explanation: "Quantum was minted on Namecoin at block 174923 by Anil Dash and Kevin McCoy in 2014. It was created to ensure that artists could earn from and maintain control over their digital work, the foundational idea behind all NFTs."
+            feedback: "Correct. Minted by Kevin McCoy, who developed the idea with Anil Dash, Quantum pioneered the concept of unique, verifiable digital ownership on a blockchain."
+        explanation: "Quantum was minted on Namecoin at block 174923 by Kevin McCoy in 2014. He developed the idea with Anil Dash. It was created to ensure that artists could earn from and maintain control over their digital work, the foundational idea behind all NFTs."
       - id: q2
         prompt: "Beyond digital art, which of the following is a real-world use case for NFTs?"
         multiSelect: false

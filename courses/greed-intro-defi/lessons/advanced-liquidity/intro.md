@@ -1,6 +1,6 @@
 ## The Evolution of Liquidity in DeFi
 
-Every trade on a decentralized exchange depends on liquidity -- the pool of assets available for swapping. How that liquidity is deployed determines capital efficiency, fee earnings for providers, and execution quality for traders. This lesson traces the evolution from standard AMMs through concentrated liquidity to dynamic liquidity models, all of which are live on Solana today.
+Every trade on a decentralized exchange depends on liquidity -- the pool of assets available for swapping. How that liquidity is deployed determines capital efficiency, fee earnings for providers, and execution quality for traders. This lesson traces the evolution from standard AMMs through concentrated liquidity to bin-based models with dynamic fees, all of which are live on Solana today.
 
 ![Three-panel comparison of AMM, CLMM, and DLMM liquidity curves](assets/v01-liquidity-models.webp)
 
@@ -35,16 +35,16 @@ Automation tools like Gamma, Arrakis, and Visor have emerged to help manage CLMM
 
 ## Dynamic Liquidity: DLMMs
 
-Dynamic Liquidity Market Makers take concentrated liquidity a step further by automating range management at the protocol level. Instead of relying on external tools or manual intervention, the protocol itself adjusts liquidity positions based on real-time market conditions.
+Dynamic Liquidity Market Makers take concentrated liquidity a step further in two ways. They split the price range into small steps called bins, and they change the trading fee with the market.
 
-The most prominent DLMM implementation on Solana is **Meteora**. Its dynamic liquidity pools aim to:
+The most prominent DLMM implementation on Solana is **Meteora**. In its DLMM pools:
 
-- **Keep liquidity active longer** by automatically repositioning as the price moves.
-- **Reduce manual rebalancing** so LPs do not need to constantly monitor and adjust.
-- **Improve capital efficiency** by ensuring deposited funds are always near the active trading price.
-- **Adapt to volatility** by widening or narrowing the effective range based on market behavior.
+- **Liquidity sits in bins.** You choose which bins to fill, and only the bin at the current price earns fees.
+- **Trades inside one bin have no slippage**, because each bin has a fixed price.
+- **You choose the shape.** You can spread tokens evenly across your bins or put more of them near the current price.
+- **Fees change with volatility.** They rise when the price moves fast, which pays LPs more for the extra risk.
 
-For LPs who want the capital efficiency benefits of concentrated liquidity without the operational overhead of active management, DLMMs offer a middle ground. The automation is not free -- it involves protocol-level decisions about when and how to rebalance -- but it significantly lowers the barrier to efficient liquidity provision.
+The word "dynamic" describes the fee, not your position. A DLMM does not move your liquidity for you. When the price leaves the bins you chose, you stop earning until the price returns or you rebalance. Vaults and tools can rebalance for you, but they are separate services with their own fees and risks.
 
 ## Comparing the Three Models
 
@@ -52,9 +52,9 @@ For LPs who want the capital efficiency benefits of concentrated liquidity witho
 
 **CLMMs** offer dramatically better capital efficiency. The same deposit can earn multiples of what it would in a standard AMM, but only while the price stays in range. Active management is required, making them better suited for experienced LPs or those using automation tools.
 
-**DLMMs** combine the efficiency gains of concentrated liquidity with automated range adjustment. They reduce the hands-on management that CLMMs demand while keeping capital productive. The trade-off is trusting the protocol's rebalancing logic and accepting the fees or costs associated with automated repositioning.
+**DLMMs** combine the efficiency gains of concentrated liquidity with price bins and a fee that rises with volatility. They give you fine control over where your capital sits. The trade-off is the same as with CLMMs: you have to watch the position and rebalance it when the price leaves your bins.
 
-The trend in DeFi liquidity design is clear: from passive and inefficient toward dynamic and optimized. Each generation solves the previous model's main limitation while introducing new considerations.
+The trend in DeFi liquidity design is clear: from simple and inefficient toward precise and optimized. Each generation solves the previous model's main limitation while introducing new considerations.
 
 ## Where These Models Are Used Today
 
@@ -62,7 +62,7 @@ On Solana's DeFi ecosystem, all three models coexist:
 
 - **Standard AMM:** Raydium's legacy pools and other traditional DEXs.
 - **CLMM:** Raydium CLMM and Orca Whirlpool are the leading implementations, widely used for major trading pairs.
-- **DLMM:** Meteora's dynamic pools represent the newest generation, gaining adoption for their automated approach.
+- **DLMM:** Meteora's DLMM pools represent the newest generation, gaining adoption for their bins and dynamic fees.
 
 The typical flow for providing liquidity on any of these platforms is similar: connect a wallet (Phantom, Solflare), select a trading pair, choose your range or strategy, and confirm the deposit transaction. For learners looking to experiment, Solana's Devnet provides a risk-free environment to try each model.
 
@@ -70,6 +70,6 @@ The typical flow for providing liquidity on any of these platforms is similar: c
 
 - **Traditional AMMs** spread liquidity from zero to infinity, making them simple but capital-inefficient -- most deposited funds never earn fees.
 - **CLMMs** let LPs concentrate capital in a chosen price range for dramatically higher efficiency, but positions require active monitoring and repositioning when the price moves outside the range.
-- **DLMMs** automate range adjustment at the protocol level, keeping liquidity active with less manual intervention. Meteora is the leading DLMM on Solana.
-- **The right model depends on context:** stable pairs benefit from tight CLMM ranges, volatile pairs may favor DLMMs or wider ranges, and long-tail pairs may still work best with standard AMMs.
+- **DLMMs** place liquidity in price bins and raise fees when the market is volatile. They do not rebalance your position for you. Meteora is the leading DLMM on Solana.
+- **The right model depends on context:** stable pairs benefit from tight CLMM ranges, volatile pairs may favor wider ranges or a DLMM's volatility-based fee, and long-tail pairs may still work best with standard AMMs.
 - **Understanding liquidity design** helps you evaluate the true source of yield and the real risks behind any APY number.

@@ -10,9 +10,9 @@ At its core, a DAO is a group of people with a shared purpose making decisions t
 
 Strong governance rests on three interlocking pillars, as described by the Realms team:
 
-- **Measuring Sentiment** — A DAO must sense the mood of its community. Whether through Snapshot polls, Discord reactions, or formal voting on platforms like Realms, reading the room matters. On Solana, projects like Helium and Dialect use governance to align upgrades with real-world user sentiment.
-- **Treasury Management** — DAOs often control substantial treasuries, and how they deploy funds is central to their survival. Budgeting, grants, compensation, and investments all flow through this pillar. On Solana, DAOs like Jito, Drift, and Marinade coordinate emissions and protocol fees using Realms' treasury tools.
-- **Stakeholder Engagement** — A DAO is only as strong as the people behind it. Cultivating participation, onboarding contributors, and ensuring clarity on how to get involved keeps the organization alive. Tools like VSR (Voter Stake Registry) and identity plugins like Civic help DAOs scale participation.
+- **Measuring Sentiment** — A DAO must sense the mood of its community. Whether through Snapshot polls, Discord reactions, or formal voting on platforms like Realms, reading the room matters. On Solana, projects like Helium use governance to align upgrades with real-world user sentiment.
+- **Treasury Management** — DAOs often control substantial treasuries, and how they deploy funds is central to their survival. Budgeting, grants, compensation, and investments all flow through this pillar. On Solana, DAOs like Jito and Marinade coordinate emissions and protocol fees using Realms' treasury tools.
+- **Stakeholder Engagement** — A DAO is only as strong as the people behind it. Cultivating participation, onboarding contributors, and ensuring clarity on how to get involved keeps the organization alive. Tools like VSR (Voter Stake Registry) and identity plugins help DAOs scale participation.
 
 These three elements form a feedback loop: sentiment guides priorities, the treasury funds action, and engagement sustains momentum.
 
@@ -20,7 +20,7 @@ These three elements form a feedback loop: sentiment guides priorities, the trea
 
 DAOs are fluid entities that often perform multiple roles simultaneously. Common patterns include:
 
-- **Protocol DAOs** — Govern decentralized protocols like DEXs, lending markets, and oracles. On Solana: Pyth, Drift, Jito, Jupiter, and Metaplex.
+- **Protocol DAOs** — Govern decentralized protocols like DEXs, lending markets, and oracles. On Solana: Pyth, Jito, Jupiter, and Metaplex.
 - **Social DAOs** — Form around identity and shared purpose. On Solana: MonkeDAO, BonkDAO, and IslandDAO.
 - **Investment DAOs** — Pool capital and vote on deployments. Members collectively decide where funds go.
 - **Grant DAOs** — Distribute funding to builders and ecosystem initiatives. On Solana: R.E.D. (Realms Ecosystem DAO).

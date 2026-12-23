@@ -82,7 +82,7 @@
   /* DLMM: concentrated bar with shift indicator */
   .dlmm-bar {
     left: 30%; right: 20%; height: 110px;
-    background: var(--surface-inverse);
+    background: repeating-linear-gradient(90deg, var(--surface-inverse) 0 14px, transparent 14px 18px);
     opacity: 0.75;
   }
   .dlmm-arrow-left {
@@ -163,12 +163,10 @@
       <div class="model-name">Dynamic Liquidity</div>
       <div class="chart-area">
         <div class="bar dlmm-bar"></div>
-        <div class="dlmm-arrow-left"></div>
-        <div class="dlmm-arrow-right"></div>
         <span class="axis-label axis-x">Price Range</span>
       </div>
-      <div class="model-desc">Range adjusts automatically as the market moves. Passive efficiency.</div>
-      <div class="model-tag">Auto-Rebalancing</div>
+      <div class="model-desc">Liquidity sits in price bins. The fee rises when the market is volatile.</div>
+      <div class="model-tag">Dynamic Fees</div>
     </div>
   </div>
 </div>

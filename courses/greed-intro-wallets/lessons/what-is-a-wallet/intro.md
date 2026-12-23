@@ -70,9 +70,9 @@ That is it. You now have a functioning non-custodial wallet. You can receive tok
 
 If you are holding significant value or want maximum security, a hardware wallet is worth the investment.
 
-Setting up a Ledger device follows a similar pattern. Install Ledger Live on your computer or phone, connect your device, follow the on-screen initialization prompts, and write down the recovery seed phrase — same rules as above, offline and secure.
+Setting up a Ledger device follows a similar pattern. Install the Ledger Wallet app (formerly Ledger Live) on your computer or phone, connect your device, follow the on-screen initialization prompts, and write down the recovery seed phrase — same rules as above, offline and secure.
 
-The key difference with hardware wallets is that every transaction requires physical confirmation. You press a button or enter a passcode on the device itself before anything gets signed. This means even if your computer is compromised by malware, an attacker cannot move your funds without physically holding your Ledger.
+The key difference with hardware wallets is that every transaction requires physical confirmation. You press a button or enter a passcode on the device itself before anything gets signed. This means malware on your computer cannot take your key or sign on its own. It can still trick you into approving a bad transaction, which is how the 2025 Bybit theft worked. Always check the details on the device screen before you confirm, and reject the request if the device cannot show them clearly.
 
 ## Common Pitfalls
 
@@ -81,7 +81,7 @@ Most wallet hacks do not happen through brute force. They happen because someone
 - **Storing seed phrases digitally.** Screenshots, notes apps, email drafts, Google Docs — all of these are attack surfaces. If your device or cloud account gets compromised, your seed phrase goes with it.
 - **Falling for "wallet recovery" scams.** No protocol, no service, no support team will ever need your seed phrase to help you. Anyone asking for it is trying to steal from you.
 - **Ignoring URL verification.** Scammers register domains that are one character off from legitimate sites. Always double-check the address bar.
-- **Approving transactions without reading them.** When a dApp asks you to sign a transaction, read what it is requesting. Tools like Blowfish and Fire can simulate transactions before you sign, showing you exactly what will happen.
+- **Approving transactions without reading them.** When a dApp asks you to sign a transaction, read what it is requesting. Wallets like Phantom simulate the transaction and show you a preview of what will change before you sign.
 
 Good wallet hygiene is not about paranoia — it is about consistency.
 
@@ -91,4 +91,4 @@ Good wallet hygiene is not about paranoia — it is about consistency.
 - **Hot wallets** are convenient and always online; **cold wallets** store keys offline for stronger security. Most users benefit from both.
 - **Custodial wallets** let a third party hold your keys (convenient but risky); **non-custodial wallets** give you full control (sovereign but unforgiving).
 - Your **seed phrase** is the master key to everything. Write it on paper, store it offline, and never share it with anyone.
-- Good security is a set of habits: verify URLs, read transaction prompts, and use tools like Blowfish to simulate signatures before you approve them.
+- Good security is a set of habits: verify URLs, read transaction prompts, and check your wallet's transaction preview before you approve anything.

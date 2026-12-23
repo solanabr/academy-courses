@@ -23,7 +23,7 @@ Bridges are the most common cross-chain infrastructure. Their core mechanism fol
 2. The bridge confirms the burn event.
 3. The original tokens are released from the lock contract on Chain A.
 
-Prominent bridge protocols include Wormhole, deBridge, Allbridge, Stargate, and Synapse. Each uses a different validator design, but the fundamental lock-and-mint model is shared.
+Prominent bridge protocols include Wormhole, deBridge, Stargate, and Synapse. Each uses a different validator design, but the fundamental lock-and-mint model is shared.
 
 The critical point is custody: the bridge smart contract holds the original tokens that back every wrapped version. If that contract is compromised or its validator set is corrupted, the wrapped tokens lose their backing entirely.
 

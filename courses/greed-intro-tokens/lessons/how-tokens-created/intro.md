@@ -31,7 +31,7 @@ For developers who want full control, Solana offers three key programs:
 
 - **The Token Program** handles minting, supply management, and transfers. It is the core program that every SPL token is built on.
 - **The Token Metadata Program** (originally by Metaplex) adds metadata like name, symbol, description, and image to a token.
-- **Token-2022** is the upgraded standard that supports advanced features like transfer fees, transfer hooks, confidential transfers, and whitelisting.
+- **Token-2022** is the upgraded standard that supports advanced features like transfer fees, transfer hooks, confidential transfers, and default account states.
 
 Creating a token manually involves initializing a mint account, setting authorities (mint authority, freeze authority, and update authority) using the `spl-token` CLI, and uploading metadata through tools like the Metaplex CLI or the Umi framework. This path offers maximum flexibility but comes with more complexity. Many developers today use frameworks like Anchor or libraries like `@solana/spl-token` to streamline the process.
 
@@ -69,7 +69,7 @@ NFTs on Solana appear in art collections, gaming ecosystems, community access pa
 
 ### Security and Asset-Backed Tokens
 
-Some tokens go beyond digital-first use cases to represent real-world value. Projects like Helium Mobile use tokens to deliver telecom credits. Governance systems issue tokens reflecting voting rights and treasury control. Tools like Streamflow tokenize salaries, vesting schedules, and grant allocations. Token-2022's extensions -- transfer restrictions, whitelisting, and custom authority controls -- give builders the tools to align with regulatory requirements when needed.
+Some tokens go beyond digital-first use cases to represent real-world value. Projects like Helium Mobile use tokens to deliver telecom credits. Governance systems issue tokens reflecting voting rights and treasury control. Tools like Streamflow tokenize salaries, vesting schedules, and grant allocations. Token-2022's extensions -- transfer restrictions, default account states, and custom authority controls -- give builders the tools to align with regulatory requirements when needed.
 
 ## Tokens Power the Ecosystem
 

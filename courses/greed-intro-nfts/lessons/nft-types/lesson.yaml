@@ -31,7 +31,7 @@ blocks:
             label: "The blockchain network the token is deployed on and the programming language used for its smart contract"
             correct: false
             feedback: "Network and language are infrastructure choices, not properties of the NFT itself. The four types are defined by supply and mutability."
-        explanation: "Every NFT sits on a grid defined by two choices: supply (one-of-one means a single unique asset; edition means multiple identical copies) and mutability (mutable means the metadata can change; immutable means it is frozen forever)."
+        explanation: "Every NFT sits on a grid defined by two choices: supply (one-of-one means a single unique asset; edition means multiple identical copies) and mutability (mutable means the metadata can change; immutable means the on-chain record is frozen forever)."
       - id: q2
         prompt: "What is the main advantage of minting an NFT as immutable?"
         multiSelect: false
@@ -51,8 +51,8 @@ blocks:
           - id: b
             label: "It guarantees that the metadata is permanently frozen, which builds trust with collectors and buyers"
             correct: true
-            feedback: "Correct. Immutability removes the creator's ability to alter the asset, which is exactly what collectors and buyers value for art and credentials."
-        explanation: "An immutable NFT guarantees that its metadata, including name, image, description, and traits, can never be changed by anyone, including the creator. This permanence is the core value proposition for art, credentials, and any asset where buyers need certainty about what they own."
+            feedback: "Correct. Immutability removes the creator's ability to edit the on-chain record, which is exactly what collectors and buyers value for art and credentials."
+        explanation: "An immutable NFT guarantees that its on-chain record, including the name and the metadata link, can never be changed by anyone, including the creator. The image is safe only if the file behind the link sits on permanent storage such as Arweave. This permanence is the core value proposition for art, credentials, and any asset where buyers need certainty about what they own."
       - id: q3
         prompt: "Which NFT type is best suited for in-game items that need to be rebalanced in patches?"
         multiSelect: false

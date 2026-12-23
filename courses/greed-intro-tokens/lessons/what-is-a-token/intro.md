@@ -48,7 +48,7 @@ The concept of digital tokens did not begin with Bitcoin. The idea stretches bac
 
 The story of NFTs begins in 2014, before the term "non-fungible token" even existed. At that time, all tokens were fungible -- one bitcoin was interchangeable with any other. That changed when **Quantum** was minted on a Bitcoin fork called Namecoin at block 174923.
 
-Created by Anil Dash and Kevin McCoy, Quantum was a piece of digital artwork with a singular purpose: "The only thing we'd wanted to do was ensure that artists could make some money and have control over their work." This moment marked the birth of a new category of digital asset.
+Minted by artist Kevin McCoy, who developed the idea with technologist Anil Dash, Quantum was a piece of digital artwork with a singular purpose: "The only thing we'd wanted to do was ensure that artists could make some money and have control over their work." This moment marked the birth of a new category of digital asset.
 
 By 2015, the ERC-20 token standard on Ethereum allowed fungible tokens to be wrapped into smart contracts, opening the door to programmable money. That standard also laid the groundwork for non-fungible tokens. Projects like CryptoPunks adapted ERC-20 concepts for unique collectibles, which helped push the creation of the ERC-721 standard in 2017 -- the moment NFTs became officially integrated into Ethereum.
 

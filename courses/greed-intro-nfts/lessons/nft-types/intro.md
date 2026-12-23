@@ -16,7 +16,7 @@ Every NFT sits on a grid defined by two independent choices the creator makes at
 **Mutability** answers the question: can the metadata change after minting?
 
 - **Mutable** means the update authority can rewrite the name, description, image, or traits at any time. The asset can evolve.
-- **Immutable** means the metadata is frozen at mint. Nobody can edit it — including the creator — forever.
+- **Immutable** means the on-chain record is frozen at mint. Nobody can edit it — including the creator — forever. The record holds a link to the image, so the file is only as permanent as the place that stores it.
 
 ![The four NFT types defined by supply and mutability](assets/v01-nft-type-grid.webp)
 
@@ -24,7 +24,7 @@ Every NFT sits on a grid defined by two independent choices the creator makes at
 
 ### One-of-One, Immutable
 
-This is the category for permanence. Fine art, certificates, credentials, historical records — anything where the value depends on the asset being exactly what it is, forever. A collector buys knowing that nobody can swap the image, change the description, or alter the traits after the sale. Immutability removes the creator from the equation, and that removal is the feature.
+This is the category for permanence. Fine art, certificates, credentials, historical records — anything where the value depends on the asset being exactly what it is, forever. A collector buys knowing that nobody can edit the on-chain record after the sale. Check where the link points too: a file on Arweave or IPFS cannot be swapped behind the same link, but a file on a normal web server can. Immutability removes the creator from the equation, and that removal is the feature.
 
 ### One-of-One, Mutable
 

@@ -91,7 +91,7 @@ blocks:
             correct: false
             feedback: "DLMMs charge trading fees like other AMMs. Their innovation is in liquidity structure, not fee elimination."
           - id: a
-            label: "DLMMs organize liquidity into discrete price bins that shift with the market, reducing the need for manual range adjustments"
+            label: "DLMMs organize liquidity into discrete price bins and raise the trading fee when the market becomes more volatile"
             correct: true
-            feedback: "Correct. DLMMs use predefined price bins instead of fixed ranges, allowing liquidity to follow price action in real time without constant manual intervention."
-        explanation: "DLMMs, introduced on Solana by Meteora (adapted from Trader Joe's Liquidity Book), organize liquidity into discrete price bins rather than continuous ranges. These bins shift automatically with market price, reducing the need for manual range adjustments that CLMMs require. This minimizes slippage while keeping liquidity active."
+            feedback: "Correct. Trades inside one bin have no slippage, and the fee changes with volatility. The bins do not follow the price, so LPs still have to rebalance."
+        explanation: "DLMMs, introduced on Solana by Meteora (adapted from Trader Joe's Liquidity Book), organize liquidity into discrete price bins rather than continuous ranges. Trades inside one bin have no slippage, and the fee rises with volatility. As with CLMMs, liquidity stops earning when the price leaves the chosen bins, until the price returns or the LP rebalances."

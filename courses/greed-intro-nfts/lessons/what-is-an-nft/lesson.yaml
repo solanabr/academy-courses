@@ -72,7 +72,7 @@ blocks:
           - id: b
             label: "Tokenizing property deeds so that real estate ownership can be verified and transferred on-chain"
             correct: true
-            feedback: "Correct. Projects like Propy have used NFTs to represent property deeds, enabling legally recognized real estate transfers on-chain."
+            feedback: "Correct. With projects like Propy, the buyer of the NFT takes control of the legal entity that owns the property."
         explanation: "NFTs extend far beyond digital art. Tokenized real estate, in-game assets, music royalty shares, identity domains like .sol, and authentication certificates for luxury goods are all working applications of NFT technology."
       - id: q4
         prompt: "How do NFT smart contracts enable creator royalties?"

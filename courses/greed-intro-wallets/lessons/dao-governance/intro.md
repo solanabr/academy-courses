@@ -20,7 +20,7 @@ Governance wallets show up in three common forms:
 - **Multi-sig wallets** serve as the execution layer, the account that actually moves funds or changes parameters after a proposal passes, typically a Squads multi-sig on Solana or a Safe on Ethereum.
 - **Programmatic wallets** handle automated governance actions like auto-execution of timelocked proposals or scripted treasury management.
 
-On Solana, most DAO governance runs through Realms, an open-source governance platform built on the SPL Governance program. On Ethereum, the equivalents are tools like Tally and Snapshot. The specific tooling differs across chains, but the underlying logic is the same: your wallet holds tokens, the tokens carry weight, and that weight determines how much your vote counts.
+On Solana, most DAO governance runs through Realms, an open-source governance platform built on the SPL Governance program. On Ethereum, many DAOs vote with tools like Snapshot. The specific tooling differs across chains, but the underlying logic is the same: your wallet holds tokens, the tokens carry weight, and that weight determines how much your vote counts.
 
 ## Realms: Solana's Governance Layer
 
@@ -32,17 +32,17 @@ Inside a realm, token holders can do three core things:
 - **Vote on active proposals**, with voting weight scaled to governance token holdings.
 - **Delegate voting power** to another wallet, letting someone more active or more informed vote on their behalf.
 
-Proposals range from the trivial to the consequential. Everything executes on-chain through smart contracts, and anything touching real value usually requires confirmation by a connected multi-sig before funds actually move. Projects like Marinade, MonkeDAO, and Mango are among the most active communities with public voting histories on Realms.
+Proposals range from the trivial to the consequential. Everything executes on-chain through smart contracts, and anything touching real value usually requires confirmation by a connected multi-sig before funds actually move. Projects like Marinade and MonkeDAO are among the most active communities with public voting histories on Realms.
 
 ## Multi-Sig Wallets in Governance
 
 Governance is not just about casting votes. It is about executing the decisions those votes authorize. The pattern most Solana DAOs use works like this:
 
-Token holders vote on a proposal inside Realms. When the proposal passes, the governance program instructs a connected Squads multi-sig that the action has been authorized. The multi-sig signers then collect the required M-of-N signatures from recognized operators, and only after those signatures land does the actual transaction execute.
+Token holders vote on a proposal inside Realms. When the proposal passes, the signers of the DAO's Squads multi-sig carry out the decision. They collect the required M-of-N signatures, and only after those signatures land does the actual transaction execute. In this setup the link between the vote and the signers is an agreement: by default, Squads does not check that a vote passed.
 
-The separation of powers matters. Realms owns the political legitimacy, the record of what the community actually decided. Squads owns the execution, the keys that touch real assets. Neither can do the other's job alone, and that separation is what makes the whole system resilient.
+The separation of powers matters. Realms owns the political legitimacy, the record of what the community actually decided. Squads owns the execution, the keys that touch real assets. Splitting the two jobs makes the whole system more resilient.
 
-A proposal that sneaks through a low-turnout vote can still be caught by multi-sig signers who refuse to execute an action they think is malicious. A compromised signer still cannot move funds without a valid passed proposal. Each layer is a backstop against the failures of the other.
+A proposal that sneaks through a low-turnout vote can still be caught by multi-sig signers who refuse to execute an action they think is malicious. A single compromised signer still cannot move funds, because the multi-sig needs the other signatures. But if enough signers are compromised to reach the threshold, they can move funds without any vote. That is why large treasuries add a timelock.
 
 ## The Participation Problem
 
@@ -60,7 +60,7 @@ DAOs are trying several approaches to escape the participation trap:
 
 **Vote delegation** lets token holders who will not vote themselves hand their weight to a delegate they trust, raising effective turnout without requiring everyone to stay engaged. The tradeoff is that it concentrates decision-making power in a few active delegates.
 
-**Quadratic voting** reduces the power of large holders by making additional votes cost exponentially more. If one vote costs one token, four votes cost sixteen tokens. This tilts outcomes toward broad participation rather than concentrated wealth. The tradeoff is that it creates incentives to split holdings across multiple wallets to game the system.
+**Quadratic voting** reduces the power of large holders by making each additional vote cost more than the last. The total cost is the square of the number of votes: if one vote costs one token, four votes cost sixteen tokens. This tilts outcomes toward broad participation rather than concentrated wealth. The tradeoff is that it creates incentives to split holdings across multiple wallets to game the system.
 
 **Reputation systems** try to tie voting power to demonstrated contribution rather than pure token ownership. The tradeoff is that they introduce subjective judgments about who deserves influence.
 
@@ -74,9 +74,10 @@ If you hold a governance token for any Solana DAO, voting is straightforward:
 
 1. Visit realms.today and connect a wallet holding governance tokens for the DAO you want to participate in.
 2. Navigate to the specific realm for that DAO. You can search on the Realms homepage or go directly to the DAO's URL.
-3. Browse active proposals. Click on one to view details: what it asks the DAO to do, who submitted it, when voting closes, and how the current totals are trending.
-4. Click Yes or No and sign the transaction in your wallet.
-5. Your voting weight, scaled to your token holdings, is recorded on-chain.
+3. Deposit your governance tokens into the realm if it asks you to. Most token-based realms need this before you can vote. The tokens stay yours, and you can withdraw them later.
+4. Browse active proposals. Click on one to view details: what it asks the DAO to do, who submitted it, when voting closes, and how the current totals are trending.
+5. Click Yes or No and sign the transaction in your wallet.
+6. Your voting weight, scaled to the tokens you deposited, is recorded on-chain.
 
 The entire process takes less than a minute. The design is deliberately simple because most people will never vote unless the process is this frictionless.
 

@@ -12,7 +12,7 @@ This lesson explores the major token standards across Ethereum and Solana, how m
 
 ### ERC-20: The Fungible Foundation
 
-The ERC-20 standard defines the interface for fungible tokens on Ethereum. It includes core functions like `transfer`, `approve`, and `balanceOf`. Since its emergence in 2017, ERC-20 has become the backbone of the token economy, powering everything from stablecoins like USDC and USDT to governance tokens like UNI.
+The ERC-20 standard defines the interface for fungible tokens on Ethereum. It includes core functions like `transfer`, `approve`, and `balanceOf`. Since its emergence in 2015, ERC-20 has become the backbone of the token economy, powering everything from stablecoins like USDC and USDT to governance tokens like UNI.
 
 However, ERC-20 leaves a great deal of freedom in implementation. Some tokens return a boolean value on a successful transfer, while others simply revert on error without returning anything. This lack of strict enforcement has caused widespread compatibility issues over the years, especially when integrating tokens into decentralized exchanges or wallets.
 
@@ -36,11 +36,11 @@ NFTs on Solana originally followed the Metaplex Token Metadata standard, a separ
 
 ### Compressed NFTs
 
-Compressed NFTs (cNFTs) represent one of Solana's most significant innovations. Rather than storing all metadata on-chain, cNFTs store metadata in an off-chain Merkle tree and only commit a compressed hash onto the blockchain. This drastically reduces cost and allows millions of NFTs to be minted for fractions of a cent. Because their data exists off-chain and updates require rebuilding the Merkle tree, cNFTs are effectively immutable in practice.
+Compressed NFTs (cNFTs) represent one of Solana's most significant innovations. Rather than storing all metadata on-chain, cNFTs store metadata in an off-chain Merkle tree and only commit a compressed hash onto the blockchain. This drastically reduces cost and allows millions of NFTs to be minted for fractions of a cent. Because their data exists off-chain, every change needs a proof and writes a new hash on-chain. The authority over the tree or the collection, usually the creator, can still update a cNFT, unless it is marked immutable.
 
 ### Token-2022: The Next Generation
 
-Token-2022 is Solana's upgraded token standard that enables advanced features far beyond what the original SPL Token Program offers. These features include transfer hooks (custom logic executed on every transfer), built-in transfer fees, whitelisting, confidential transfers, and more. Token-2022 gives builders the tools to create tokens with complex behaviors natively, without needing to build everything from scratch.
+Token-2022 is Solana's upgraded token standard that enables advanced features far beyond what the original SPL Token Program offers. These features include transfer hooks (custom logic executed on every transfer), built-in transfer fees, default account states (new accounts can start frozen until the issuer approves them), confidential transfers, and more. Token-2022 gives builders the tools to create tokens with complex behaviors natively, without needing to build everything from scratch.
 
 ## Minting Logic: Who Gets to Create What
 
@@ -66,7 +66,7 @@ On Ethereum, NFTs typically use a `tokenURI` that points to off-chain storage su
 
 On Solana, Metaplex offers more granular metadata controls. Tokens can be explicitly marked as "immutable" or "frozen" through program-level constraints. Creators can specify whether an NFT belongs to a verified collection. However, many tokens are still deployed with mutable metadata due to creator oversight or poor default settings, which remains a trust concern.
 
-Compressed NFTs push the conversation further. Because their data exists off-chain and rebuilding the Merkle tree is expensive, they are effectively immutable by design rather than by choice.
+Compressed NFTs push the conversation further. Their data exists off-chain, but the tree or collection authority can still update it through the Bubblegum program unless the NFT is marked immutable. Low cost does not mean permanent, so check the flag here too.
 
 ## Code Behavior Equals Token Behavior
 
@@ -81,6 +81,6 @@ The security dimension matters equally. Backdoors, rug switches, and hidden mint
 - **Token standards are blueprints**, not guarantees. ERC-20, ERC-721, ERC-1155, SPL, and Token-2022 each define interfaces and rules, but the actual behavior depends on each specific implementation.
 - **Solana's shared-program model** differs fundamentally from Ethereum's per-token contract deployments. All SPL tokens are accounts under a single Token Program.
 - **Mint Authority and Freeze Authority** on Solana are powerful controls. Whether they are revoked or retained has direct implications for trust and security.
-- **Compressed NFTs** achieve massive cost savings by storing data off-chain in Merkle trees, making them effectively immutable and enabling minting at scale.
+- **Compressed NFTs** achieve massive cost savings by storing data off-chain in Merkle trees, enabling minting at scale. They can still be updated unless marked immutable.
 - **Token-2022** extends the SPL standard with advanced features like transfer hooks, fees, and confidential transfers.
 - **Always verify the code**. The standard a token claims to follow is only part of the story. The deployed logic is what actually governs behavior.

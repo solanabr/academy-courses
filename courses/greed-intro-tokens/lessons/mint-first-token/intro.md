@@ -60,24 +60,26 @@ With the mint and ATA in place, you can now issue tokens. The command `spl-token
 
 You can verify the result with `spl-token accounts`, which lists all token accounts in your wallet along with their balances.
 
-## Step 7: Manage Authorities (Optional)
+## Step 7: Add Metadata
+
+The on-chain mint account stores only the technical parameters: supply, decimals, and authorities. Human-readable information like the token's name, symbol, description, and logo image are stored as metadata.
+
+Tools like BlastCtrl provide a web interface where you enter your mint address and fill in the metadata fields: name, symbol, description, external URL, and an image. Connect the wallet that holds the mint authority, which is the keypair from Step 2. The tool writes this metadata to the chain, and wallets and explorers can then display your token with its proper branding instead of a raw address.
+
+Do this before you touch the authorities in Step 8. Creating metadata needs the mint authority, so a token whose mint authority is already revoked can no longer get a name or a logo.
+
+After submitting, you can view your token on Solscan or any Solana explorer by pasting the mint address.
+
+## Step 8: Manage Authorities (Optional)
 
 Every SPL token has two important authority roles:
 
 - **Mint Authority** controls who can create new tokens. If this authority is not revoked, the holder can mint additional tokens at any time, increasing the supply.
 - **Freeze Authority** controls who can freeze token accounts, preventing transfers in or out of those accounts.
 
-Revoking these authorities is a critical trust signal. Running `spl-token authorize <MINT_ADDRESS> mint --disable` permanently removes the ability to mint new tokens, locking the supply at its current amount. This action is irreversible. Similarly, you can revoke freeze authority to guarantee that no one can freeze any holder's account.
+Revoking these authorities is a critical trust signal. Running `spl-token authorize <MINT_ADDRESS> mint --disable` permanently removes the ability to mint new tokens, locking the supply at its current amount. This action is irreversible, so finish Step 7 first. A token created with the command in Step 4 has no freeze authority, because the CLI adds one only when you pass `--enable-freeze`. If your token has one, you can revoke it too, to guarantee that no one can freeze any holder's account.
 
 For tokens intended for public use or trading, revoking both authorities communicates that the creator cannot manipulate the supply or restrict transfers after launch.
-
-## Step 8: Add Metadata
-
-The on-chain mint account stores only the technical parameters: supply, decimals, and authorities. Human-readable information like the token's name, symbol, description, and logo image are stored as metadata.
-
-Tools like BlastCtrl provide a web interface where you enter your mint address and fill in the metadata fields: name, symbol, description, external URL, and an image. The tool writes this metadata to the chain, and wallets and explorers can then display your token with its proper branding instead of a raw address.
-
-After submitting, you can view your token on Solscan or any Solana explorer by pasting the mint address.
 
 ![Token account architecture](assets/v02-token-account-architecture.webp)
 
@@ -90,8 +92,8 @@ By completing these eight steps, you have reproduced, manually, the exact workfl
 - Generated a new mint account that defines your token
 - Created an Associated Token Account to hold your balance
 - Minted tokens into that account
-- Managed mint and freeze authorities to control trust guarantees
 - Added metadata so wallets and explorers display your token properly
+- Managed mint and freeze authorities to control trust guarantees
 
 This is the foundational skill set for anyone building on Solana. Whether you end up writing programs, contributing to protocols, or simply navigating the ecosystem with clarity, you now understand what happens when a token is created.
 
@@ -106,5 +108,5 @@ The foundations are set. The next steps are yours to take.
 - No-code launchpads execute the same underlying CLI instructions; learning the manual process gives you full understanding and independence.
 - A mint account defines the token on-chain (supply, decimals, authorities), while Associated Token Accounts hold individual wallet balances.
 - Revoking mint authority permanently fixes the supply, and revoking freeze authority prevents account freezing; both are irreversible trust signals.
-- Metadata (name, symbol, image) is stored separately from the mint account and can be added using tools like BlastCtrl after the token is created.
+- Metadata (name, symbol, image) is stored separately from the mint account and can be added using tools like BlastCtrl after the token is created, but before you revoke the mint authority.
 - Every token you interact with in the Solana ecosystem was created through this same fundamental process, whether by CLI or by a launchpad wrapping these same instructions.

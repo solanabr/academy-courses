@@ -70,10 +70,10 @@ blocks:
             correct: false
             feedback: "CryptoPunks were among the earliest popular NFT collections on Ethereum, but the concept of a non-fungible token predates them by several years."
           - id: c
-            label: "Quantum, the digital artwork created by Kevin McCoy and Anil Dash in 2014 on Namecoin"
+            label: "Quantum, the digital artwork minted by the artist Kevin McCoy in 2014 on Namecoin"
             correct: true
-            feedback: "Correct. Quantum was minted by Anil Dash and Kevin McCoy in 2014, years before the term NFT became mainstream."
-        explanation: "Quantum, an artwork minted on the Namecoin blockchain in 2014 by Anil Dash and Kevin McCoy, is widely recognized as the first non-fungible token. Its creators wanted to ensure artists could maintain control over and earn from their digital work."
+            feedback: "Correct. Quantum was minted by Kevin McCoy in 2014, years before the term NFT became mainstream."
+        explanation: "Quantum, an artwork minted on the Namecoin blockchain in 2014 by Kevin McCoy, who developed the idea with Anil Dash, is widely recognized as the first non-fungible token. Its creators wanted to ensure artists could maintain control over and earn from their digital work."
       - id: q4
         prompt: "Which of the following is a real-world use case for non-fungible tokens beyond digital art?"
         multiSelect: false

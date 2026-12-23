@@ -19,7 +19,7 @@
   .threat-grid { display: flex; gap: 24px; margin-top: 12px; }
   .threat-col { flex: 1 1 0; display: flex; flex-direction: column; gap: 0; }
   .threat-card { background: var(--surface-card); border: 3px solid var(--stbr-dark);
-                 border-radius: var(--radius-xl); overflow: hidden; }
+                 border-radius: var(--radius-xl); overflow: hidden; flex: 1; }
   .threat-head { padding: 14px 22px; display: flex; align-items: center; gap: 12px; }
   .threat-head-danger { background: #c0392b; }
   .threat-head-warn { background: var(--stbr-yellow); }
@@ -66,7 +66,7 @@
       <div class="arrow-down"><svg width="24" height="32" viewBox="0 0 24 32"><line x1="12" y1="0" x2="12" y2="22" stroke="var(--stbr-dark)" stroke-width="2.5"/><polygon points="4,22 12,32 20,22" fill="var(--stbr-dark)"/></svg></div>
       <div class="defense-card">
         <span class="def-shield">DEF</span>
-        <span class="def-text">Bookmark official URLs. Simulate every signature with Blowfish or Fire.</span>
+        <span class="def-text">Bookmark official URLs. Read your wallet's transaction preview before you sign.</span>
       </div>
     </div>
     <!-- Approval Drains -->
@@ -84,7 +84,7 @@
       <div class="arrow-down"><svg width="24" height="32" viewBox="0 0 24 32"><line x1="12" y1="0" x2="12" y2="22" stroke="var(--stbr-dark)" stroke-width="2.5"/><polygon points="4,22 12,32 20,22" fill="var(--stbr-dark)"/></svg></div>
       <div class="defense-card">
         <span class="def-shield">DEF</span>
-        <span class="def-text">Audit approvals with Revoke.cash. Revoke what you no longer use.</span>
+        <span class="def-text">Audit approvals and revoke what you no longer use. Revoke.cash covers EVM only.</span>
       </div>
     </div>
     <!-- Clipboard Hijacking -->

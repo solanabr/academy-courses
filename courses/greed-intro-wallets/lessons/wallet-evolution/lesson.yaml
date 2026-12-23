@@ -18,7 +18,7 @@ blocks:
           - id: a
             label: "The money moves directly from your digital wallet to their wallet in a true peer-to-peer transaction"
             correct: false
-            feedback: "Despite the peer-to-peer appearance, these services route transactions through banks and payment processors behind the scenes."
+            feedback: "Despite the peer-to-peer appearance, a company sits in the middle. It keeps the records and can block or reverse the payment."
           - id: c
             label: "The service converts your money into a stablecoin, routes it over a blockchain, then converts it back to cash"
             correct: false
@@ -26,12 +26,12 @@ blocks:
           - id: d
             label: "Your money sits in a temporary escrow account until the recipient manually withdraws it to their bank"
             correct: false
-            feedback: "While some services hold balances temporarily, the key point is that the entire flow depends on traditional banking infrastructure, not a new system."
+            feedback: "There is no escrow step. The recipient can spend the balance in the app or move it to a bank."
           - id: b
-            label: "Your bank sends the payment to their bank through traditional banking rails behind the app"
+            label: "The company updates balances in its own records, and banks move the money in and out of the app"
             correct: true
-            feedback: "Correct. Digital wallets like Venmo and PayPal are interfaces for the existing financial system. The underlying rails, delays, and institutional dependencies are still there."
-        explanation: "Digital wallets like Venmo, PayPal, and Apple Pay are user-friendly interfaces layered on top of the same banking infrastructure that has existed for decades. Every transaction still routes through banks and payment processors, inheriting their fees, delays, and geographic restrictions."
+            feedback: "Correct. Digital wallets like Venmo and PayPal are interfaces for the existing financial system. The company holds the balance, and the bank rails, delays, and institutional dependencies are still there."
+        explanation: "Digital wallets like Venmo, PayPal, and Apple Pay are user-friendly interfaces layered on top of the same banking infrastructure that has existed for decades. PayPal and Venmo can hold a balance for you, but that balance is a claim on the company. Money that enters or leaves the app still moves through banks and payment processors, with their fees, delays, and geographic restrictions."
       - id: q2
         prompt: "What is the core philosophical difference between a bank account and a self-custody crypto wallet?"
         multiSelect: false

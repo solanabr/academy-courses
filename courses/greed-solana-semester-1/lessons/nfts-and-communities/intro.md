@@ -4,7 +4,7 @@ Non-fungible tokens have evolved far beyond their origins as digital collectible
 
 ## The Origin Story
 
-The history of NFTs begins in 2014, before the term "non-fungible token" even existed. At that time, all tokens were fungible -- one bitcoin was interchangeable with any other. That changed when **Quantum** was minted on Namecoin at block 174923 by Anil Dash and Kevin McCoy. Their purpose was simple: ensure that artists could earn from and control their digital work.
+The history of NFTs begins in 2014, before the term "non-fungible token" even existed. At that time, all tokens were fungible -- one bitcoin was interchangeable with any other. That changed when **Quantum** was minted on Namecoin at block 174923 by artist Kevin McCoy, who developed the idea with technologist Anil Dash. Their purpose was simple: ensure that artists could earn from and control their digital work.
 
 ![NFT evolution timeline from Quantum to modern standards](assets/v01-nft-evolution.webp)
 

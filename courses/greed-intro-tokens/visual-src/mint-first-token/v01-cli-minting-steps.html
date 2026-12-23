@@ -97,7 +97,12 @@
     align-items: center;
     justify-content: center;
     gap: 0;
-    margin: 6px 0;
+    margin: 0 169px;
+  }
+  .arrow-stem {
+    width: 2px;
+    height: 24px;
+    background: var(--stbr-emerald);
   }
   .connector-line {
     height: 2px;
@@ -153,25 +158,28 @@
     <div class="arrow-cell"></div>
     <div class="arrow-cell"></div>
     <div class="arrow-cell"></div>
-    <div class="arrow-cell"><div class="arrow-down"></div></div>
+    <div class="arrow-cell"><div class="arrow-stem"></div></div>
   </div>
 
   <div class="connector-row">
     <div class="connector-line"></div>
-    <div class="connector-arrow"></div>
   </div>
 
-  <div class="row-label">Token Operations</div>
+  <div class="arrow-row" style="margin: 0; height: 0; align-items: start;">
+    <div class="arrow-cell"><div class="arrow-down" style="height: 40px;"></div></div>
+  </div>
+
+  <div class="row-label" style="margin-top: 14px;">Token Operations</div>
   <div class="steps-grid" style="grid-template-rows: auto; direction: rtl;">
     <div class="step-card" style="direction: ltr;">
       <div class="step-num" style="background: var(--stbr-green);">8</div>
-      <div class="step-label">Add Metadata</div>
-      <div class="step-desc">Name, symbol, image via BlastCtrl</div>
+      <div class="step-label">Manage Authorities</div>
+      <div class="step-desc">Optional: revoke mint authority</div>
     </div>
     <div class="step-card" style="direction: ltr;">
       <div class="step-num" style="background: var(--stbr-green);">7</div>
-      <div class="step-label">Manage Authorities</div>
-      <div class="step-desc">Revoke mint and freeze authority</div>
+      <div class="step-label">Add Metadata</div>
+      <div class="step-desc">Name, symbol, image via BlastCtrl</div>
     </div>
     <div class="step-card" style="direction: ltr;">
       <div class="step-num" style="background: var(--stbr-green);">6</div>

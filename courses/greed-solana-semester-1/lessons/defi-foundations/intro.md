@@ -10,7 +10,7 @@ The 2008 financial crisis shattered trust in traditional banking. Millions lost 
 
 ![DeFi ecosystem overview from TradFi to onchain finance](assets/v01-defi-ecosystem.webp)
 
-DeFi as we know it became possible in 2015 when Ethereum launched smart contracts. MakerDAO, one of the earliest DeFi projects, created DAI -- a decentralized stablecoin algorithmically pegged to the US Dollar. From there, an explosion of protocols followed: decentralized exchanges like Uniswap, lending platforms like Aave and Compound, and derivatives platforms like Synthetix.
+DeFi as we know it became possible in 2015 when Ethereum launched smart contracts. MakerDAO, one of the earliest DeFi projects, created DAI -- a decentralized stablecoin backed by collateral and pegged to the US Dollar. From there, an explosion of protocols followed: decentralized exchanges like Uniswap, lending platforms like Aave and Compound, and derivatives platforms like Synthetix.
 
 ## What Makes DeFi Different
 
@@ -25,9 +25,9 @@ DeFi replaces traditional intermediaries with smart contracts. These automated p
 
 The DeFi ecosystem contains several categories of protocols, each serving a distinct financial function:
 
-- **Stablecoins** -- Tokens pegged to fiat currencies that provide price stability for trading and lending. Examples include USDC (backed by reserves) and DAI (algorithmically backed).
+- **Stablecoins** -- Tokens pegged to fiat currencies that provide price stability for trading and lending. Examples include USDC (backed by cash and Treasury reserves) and DAI (backed by collateral locked in smart contracts).
 - **Decentralized Exchanges (DEXs)** -- Platforms for trading tokens without centralized intermediaries. AMM-based DEXs like Raydium and Orca use liquidity pools, while order-book DEXs like OpenBook match buyers and sellers directly.
-- **Lending and Borrowing** -- Protocols like Kamino and Solend let you deposit assets to earn interest or borrow against collateral.
+- **Lending and Borrowing** -- Protocols like Kamino and Save (formerly Solend) let you deposit assets to earn interest or borrow against collateral.
 - **Yield Farming and Aggregation** -- Platforms like Lulo aggregate yield across multiple protocols to optimize returns.
 - **Liquid Staking** -- Covered in the previous lesson: protocols that issue tradeable tokens representing staked SOL.
 - **Derivatives and Prediction Markets** -- Platforms for trading futures, options, and event outcomes.

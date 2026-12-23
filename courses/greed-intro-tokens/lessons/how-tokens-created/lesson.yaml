@@ -62,7 +62,7 @@ blocks:
             correct: false
             feedback: "Token-2022 is an additional program that runs alongside the original. Existing SPL tokens continue to work without any migration."
           - id: b
-            label: "It adds modular extensions including transfer fees, transfer hooks, confidential transfers, and whitelisting"
+            label: "It adds modular extensions including transfer fees, transfer hooks, confidential transfers, and default account states"
             correct: true
             feedback: "Correct. Token-2022 introduces a modular extension system that enables advanced features the original Token Program does not support."
           - id: c
@@ -73,7 +73,7 @@ blocks:
             label: "It allows tokens to be used across multiple blockchains without requiring a bridge or messaging protocol"
             correct: false
             feedback: "Cross-chain transfers still require bridges or messaging protocols. Token-2022 adds on-chain extensions within Solana, not cross-chain interoperability."
-        explanation: "Token-2022 is Solana's upgraded token standard that introduces a system of extensions. These include transfer fees (collecting a fee on every transfer), transfer hooks (running custom logic when tokens move), confidential transfers (hiding amounts), and whitelisting (restricting who can hold or transfer the token). It runs alongside the original Token Program."
+        explanation: "Token-2022 is Solana's upgraded token standard that introduces a system of extensions. These include transfer fees (collecting a fee on every transfer), transfer hooks (running custom logic when tokens move), confidential transfers (hiding amounts), and default account states (new token accounts can start frozen until the issuer approves them). It runs alongside the original Token Program."
       - id: q4
         prompt: "Which of the following correctly describes the three major categories of blockchain tokens?"
         multiSelect: false

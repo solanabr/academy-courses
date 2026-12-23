@@ -46,11 +46,10 @@ Realms provides step-by-step wizards for creating Community Token DAOs, NFT Comm
 Several notable Solana projects use DAO governance:
 
 - **Metaplex** -- The digital asset protocol manages its development through MPLX token holders who vote on protocol proposals.
-- **Mango Markets** -- Uses its DAO for protocol upgrades and treasury management.
 - **Marinade Finance** -- Employs a DAO to decide on staking parameters and reward distributions.
 - **OpenBook** -- Manages protocol upgrades and fee structures through decentralized governance.
 
-The DAO tooling ecosystem on Solana also includes **Squads** (multi-sig wallets), **Dialect** (smart messaging for DAO communications), and **Streamflow** (token vesting and payroll).
+The DAO tooling ecosystem on Solana also includes **Squads** (multi-sig wallets) and **Streamflow** (token vesting and payroll).
 
 ## How to Participate
 
@@ -68,4 +67,4 @@ Joining a DAO on Solana through Realms involves a few straightforward steps:
 - On-chain governance is **transparent, trustless, and tamper-proof** -- every vote is permanently recorded.
 - Solana uses **SPL-Governance** (the program) and **Realms** (the interface) for DAO creation and management.
 - To participate, you must **hold and deposit governance tokens** to gain voting power.
-- DAOs on Solana remain early-stage, but projects like Metaplex, Mango, and Marinade demonstrate real, active governance.
+- DAOs on Solana remain early-stage, but projects like Metaplex and Marinade demonstrate real, active governance.

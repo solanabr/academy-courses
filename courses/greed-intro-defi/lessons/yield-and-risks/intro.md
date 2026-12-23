@@ -68,7 +68,7 @@ Strategies to manage impermanent loss include:
 
 - **Choosing lower-volatility pairs** (like stablecoin pairs) where prices move in tandem
 - **Offsetting with trading fees** — if the pool generates enough fees, they can exceed the impermanent loss
-- **Using CLMMs or DLMMs** to concentrate liquidity in tighter ranges and earn higher fees relative to capital deployed
+- **Choosing ranges with care** in CLMMs and DLMMs: a tight range earns more fees while it is active, but it makes impermanent loss larger, not smaller
 - **Monitoring positions** actively and withdrawing if divergence becomes too large
 
 ## Why These Concepts Matter

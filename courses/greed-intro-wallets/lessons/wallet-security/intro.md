@@ -16,7 +16,7 @@ Hot wallets like MetaMask, Phantom, and Solflare are fast and convenient, which 
 
 The problem is that the prompt on your screen rarely explains what the transaction actually does in plain language. It shows you raw data, a contract address, and a request to sign. Unless you know how to read it, you are trusting that the website is honest about what it is asking for.
 
-Cold wallets solve this by keeping the signing process physically separate from the internet. Devices like the Ledger Nano X and Trezor Model T store your private key on dedicated hardware. When a transaction needs to be signed, the device does it internally and sends only the signed result back to your computer. An attacker who fully controls your computer still cannot move your funds without physical access to the hardware.
+Cold wallets solve this by keeping the signing process physically separate from the internet. Devices like the Ledger Nano X and Trezor Model T store your private key on dedicated hardware. When a transaction needs to be signed, the device does it internally and sends only the signed result back to your computer. An attacker who controls your computer cannot copy the key, but can still show you a false transaction and wait for you to approve it. The 2025 Bybit theft worked this way: the website showed a normal transaction, but the hardware wallets were asked to sign a different one. Read the details on the device screen every time, and reject the request if the device cannot show them clearly.
 
 For most people, the right setup is a hybrid one. Keep small amounts in a hot wallet for daily use. Keep larger holdings on a hardware wallet. Connect the hardware wallet to dApps only when you actually need to sign something important.
 
@@ -30,7 +30,7 @@ One of the most infamous wallet breaches was the 2022 Slope Wallet incident. Slo
 
 **Approval drains** are the sneakier threat. When you interact with a DeFi protocol, you often need to give it permission to move specific tokens on your behalf. That permission is called an approval, and by default it stays active until you manually revoke it. If the protocol you approved gets compromised later, or if you approved a malicious contract without realizing it, the attacker can drain every token you ever approved, even months after the original interaction.
 
-Tools like Revoke.cash let you see every active approval on your wallet and cancel the ones you no longer need. Running a revoke check every few months is one of the simplest things you can do to stay safe. Most users never do it.
+On Ethereum and other EVM networks, Revoke.cash lets you see every active approval on your wallet and cancel the ones you no longer need. It does not cover Solana. On Solana, an approval gives one delegate access to one token account, and the `spl-token revoke` command removes it. Running a revoke check every few months is one of the simplest things you can do to stay safe. Most users never do it.
 
 **Clipboard hijacking** is another attack that catches people off guard. Malware on your device watches your clipboard for anything that looks like a wallet address, then silently replaces it with the attacker's address when you paste. You think you are sending funds to yourself or a friend. You check the first and last few characters and they look right. But the middle was swapped. The transaction goes through, the funds are gone, and there is nothing to recover. Always verify the full address, not just the start and end.
 
@@ -38,7 +38,7 @@ Tools like Revoke.cash let you see every active approval on your wallet and canc
 
 Security is not just about which wallet you use. It is about how you use it.
 
-**Transaction simulators** are one of the most underrated tools in crypto. Extensions like Fire and Blowfish preview what a transaction will actually do before you sign it. If a "free mint" is secretly trying to drain your tokens, these tools will show you in plain language. Install one and use it every time you sign something you are not fully sure about.
+**Transaction simulators** are one of the most underrated tools in crypto. They preview what a transaction will do before you sign it, and wallets like Phantom have one built in. If a "free mint" is secretly trying to drain your tokens, the preview can show it in plain language. Read it every time you sign, and reject anything you do not understand.
 
 **Burner wallets** are another habit worth building. Instead of connecting your main wallet to every dApp that catches your interest, create a separate wallet with minimal funds just for experimenting. If something goes wrong, the damage is limited to the burner. Your main holdings stay untouched. Most experienced users rotate through several burner wallets depending on what they are doing.
 
@@ -51,12 +51,12 @@ Security is not just about which wallet you use. It is about how you use it.
 A short list of habits that separate safe users from vulnerable ones:
 
 - **Use cold wallets for long-term storage.** Anything you are not actively trading belongs on a hardware wallet, not in a browser extension.
-- **Revoke unused token approvals regularly.** Check Revoke.cash every few months and cancel any approvals you no longer need.
+- **Revoke unused token approvals regularly.** Every few months, cancel any approvals you no longer need. Revoke.cash covers EVM networks only, not Solana.
 - **Never store your seed phrase digitally.** No screenshots, no cloud notes, no password managers for the seed phrase itself. Write it on paper and store it somewhere physically secure.
 - **Bookmark official wallet and dApp URLs.** Never reach a wallet or protocol through a search engine link or a random message.
 - **Assume every unsolicited DM is a scam.** Legitimate support never contacts you first. If someone messages you offering help, it is a scam.
 - **Use separate wallets for different purposes.** One for DeFi, one for NFTs, one for experimentation. If one gets compromised, the others stay safe.
-- **Simulate every signature you do not fully understand.** Install Blowfish or Fire and use them consistently.
+- **Simulate every signature you do not fully understand.** Read your wallet's transaction preview every time.
 
 Good wallet hygiene is not about paranoia. It is about consistency. The people who lose funds are rarely careless by nature. They just did not build the habits before the test came.
 
@@ -64,6 +64,6 @@ Good wallet hygiene is not about paranoia. It is about consistency. The people w
 
 - Most wallet losses come from social engineering (phishing, fake support) and standing token approvals, not from brute-force attacks on cryptography.
 - The Slope Wallet incident proved that even non-custodial wallets can have fatal implementation flaws. Choose wallets with strong security track records.
-- Token approvals do not expire. Regularly audit and revoke old approvals using tools like Revoke.cash.
+- Token approvals do not expire. Regularly audit and revoke old approvals. Revoke.cash does this for EVM networks, not for Solana.
 - Clipboard hijacking can silently swap wallet addresses. Always verify the full address before confirming a transaction.
 - A layered security setup (transaction simulator, burner wallets, hardware wallet for holdings) is dramatically more effective than any single tool.

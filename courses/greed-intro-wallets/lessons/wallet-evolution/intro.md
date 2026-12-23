@@ -22,7 +22,7 @@ That shift — from something you hold to something that holds for you — is th
 
 The first generation of digital wallets were really just interfaces for the existing financial system. PayPal, Alipay, Venmo, Apple Pay — all of them let you move money without handling cash. You tap your phone, scan a QR code, or click a button, and the transaction happens.
 
-But here is the part most people do not think about: none of these services actually hold your money. Every transaction routes through a bank or payment processor behind the scenes. When you send someone money on Venmo, Venmo talks to your bank, your bank talks to their bank, and the money moves through rails that were built decades ago. The app is just a nicer front door to the same system.
+But here is the part most people do not think about: you still depend on a company and a bank. Apps like PayPal and Venmo can hold a balance for you, but that balance is a promise from the company, not money you control. When you send someone money on Venmo, the company updates its own records. When money comes in from your bank or goes out to theirs, it moves through rails that were built decades ago. The app is just a nicer front door to the same system.
 
 This matters because it means digital wallets inherited all the limitations of the institutions behind them. Processing delays, transaction fees, geographic restrictions, minimum balances, account freezes — all still there, just hidden behind a smoother interface.
 

@@ -30,11 +30,11 @@ The trade-off is that CLMMs require **active management**:
 
 ## DLMMs: Dynamic Liquidity Market Makers
 
-Dynamic Liquidity Market Makers take the CLMM concept further by adding **automated range management**. The most prominent implementation is **Meteora** on Solana.
+Dynamic Liquidity Market Makers take the CLMM concept further by adding **price bins and dynamic fees**. The most prominent implementation is **Meteora** on Solana.
 
-Where CLMMs require LPs to manually monitor and rebalance positions, DLMMs dynamically adjust liquidity based on real-time market demand. As the trading price moves, the protocol repositions your liquidity to stay active, reducing idle capital and minimizing the need for manual intervention.
+A DLMM splits the price range into small steps called bins. You choose which bins to fill and how to spread your tokens across them. Trades inside one bin happen at a fixed price, so they have no slippage. The dynamic part is the fee: it rises when the market gets volatile, which pays LPs more for the extra risk.
 
-This makes DLMMs a more **passive approach** to concentrated liquidity. You still benefit from the capital efficiency of range-based liquidity, but the protocol handles the rebalancing that would otherwise require your constant attention. Meteora provides automated rebalancing mechanisms that aim to keep your liquidity earning fees across a wider range of market conditions.
+A DLMM does not move your liquidity for you. If the price leaves the bins you chose, you stop earning fees until the price returns or you rebalance, the same as in a CLMM. Some vaults and tools can rebalance for you, but that is a separate service with its own risks.
 
 ## Comparing the Three Models
 
@@ -42,7 +42,7 @@ Understanding the progression from AMMs to CLMMs to DLMMs helps you choose the r
 
 - **AMM (Standard)** -- Simple, fully passive, no management required. Capital inefficient because liquidity is spread across all prices. Best for LPs who want a set-and-forget approach.
 - **CLMM (Concentrated)** -- Capital efficient, range-based positioning, significantly higher fees per dollar. Requires active monitoring and rebalancing. Best for LPs who can manage their positions.
-- **DLMM (Dynamic)** -- Automated range management, reduced manual intervention, improved capital efficiency. Best for LPs who want concentrated liquidity benefits without constant attention.
+- **DLMM (Dynamic)** -- Capital efficient, with liquidity placed in price bins and fees that rise with volatility. Still needs monitoring and rebalancing. Best for LPs who want fine control over where their liquidity sits.
 
 ## DeFi vs Traditional Banking
 
@@ -57,5 +57,5 @@ Beyond yield, DeFi offers transparency -- you can verify every transaction on-ch
 - **Liquidity pools** replace order books: LPs deposit token pairs into smart contracts and earn trading fees.
 - **Standard AMMs** are simple and passive but capital inefficient, spreading liquidity from zero to infinity.
 - **CLMMs** (Raydium, Orca) let LPs concentrate capital in specific price ranges for higher fee earnings, at the cost of active management.
-- **DLMMs** (Meteora on Solana) automate range management, keeping concentrated liquidity active without constant manual rebalancing.
+- **DLMMs** (Meteora on Solana) place liquidity in price bins and raise fees when the market is volatile. You still have to rebalance when the price leaves your bins.
 - DeFi can offer significantly higher yields than traditional banking by eliminating intermediary overhead, but these higher returns carry risks that bank deposits do not.

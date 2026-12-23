@@ -22,7 +22,7 @@ blocks:
           - id: c
             label: "It dynamically shifts liquidity to follow the current trading price in real time."
             correct: false
-            feedback: "Dynamic repositioning describes DLMMs like Meteora, not standard AMMs. Standard AMMs are entirely passive in how they allocate liquidity."
+            feedback: "Standard AMMs are entirely passive in how they allocate liquidity. Nothing moves to follow the price."
           - id: d
             label: "It uses an order book where liquidity providers manually set their bid and ask prices."
             correct: false
@@ -43,7 +43,7 @@ blocks:
           - id: c
             label: "CLMMs require minimal oversight because they dynamically adjust positions as the market moves."
             correct: false
-            feedback: "CLMMs require active management. If the price moves outside the chosen range, the position stops earning fees and must be manually rebalanced. Automation is a DLMM feature."
+            feedback: "CLMMs require active management. If the price moves outside the chosen range, the position stops earning fees until the price returns or the LP rebalances."
           - id: b
             label: "CLMMs let liquidity providers focus capital on a specific price range, earning higher fees per dollar."
             correct: true
@@ -60,20 +60,20 @@ blocks:
           - id: b
             label: "DLMMs work with stablecoin pairs exclusively and lack support for volatile token combinations."
             correct: false
-            feedback: "DLMMs are designed to handle both stable and volatile pairs. Their dynamic adjustment is especially valuable for volatile assets where manual rebalancing would be burdensome."
+            feedback: "DLMMs are designed to handle both stable and volatile pairs. Their fee rises with volatility, which helps to pay LPs for the extra risk of volatile pairs."
           - id: a
             label: "DLMMs spread liquidity across the full price range like a standard AMM but charge dynamic variable fees."
             correct: false
-            feedback: "DLMMs do not revert to full-range distribution. They still concentrate liquidity but add an automation layer that CLMMs lack."
+            feedback: "DLMMs do not revert to full-range distribution. The fee is dynamic, but the liquidity stays concentrated in the price bins that the LP chooses."
           - id: c
-            label: "DLMMs automatically reposition liquidity to track the market price, reducing manual management."
+            label: "DLMMs place liquidity in separate price bins and raise the trading fee when the market is volatile."
             correct: true
-            feedback: "Correct. DLMMs like Meteora on Solana dynamically reposition liquidity to track the active trading range, keeping capital efficient without requiring LPs to constantly monitor and adjust."
+            feedback: "Correct. The bins and the dynamic fee are what set DLMMs like Meteora apart. The liquidity itself does not follow the price, so LPs still have to rebalance."
           - id: d
             label: "DLMMs use an off-chain matching engine instead of on-chain smart contracts for faster execution."
             correct: false
-            feedback: "DLMMs operate fully on-chain through smart contracts, just like AMMs and CLMMs. Their innovation is algorithmic repositioning, not off-chain execution."
-        explanation: "DLMMs, with Meteora on Solana being a prominent implementation, build on the CLMM concept by adding automated range management. Instead of requiring LPs to manually monitor and rebalance their positions, DLMMs dynamically adjust liquidity to follow the market price, keeping capital active and earning fees with minimal intervention."
+            feedback: "DLMMs operate fully on-chain through smart contracts, just like AMMs and CLMMs. Their innovation is price bins and dynamic fees, not off-chain execution."
+        explanation: "DLMMs, with Meteora on Solana being a prominent implementation, build on the CLMM concept with price bins and a fee that rises with volatility. They do not move your liquidity. When the price leaves the bins you chose, you stop earning fees until it returns or you rebalance."
       - id: q4
         prompt: "Why can DeFi protocols typically offer higher yields on deposited assets compared to traditional bank savings accounts?"
         multiSelect: false

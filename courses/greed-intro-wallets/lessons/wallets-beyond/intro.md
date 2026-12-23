@@ -14,7 +14,7 @@ At the technical level, a wallet does one thing: it manages cryptographic keys. 
 
 This simple mechanism unlocks a surprising amount of capability. Because your wallet can cryptographically prove ownership of an address, that address can represent you across any application that recognizes it. Your wallet becomes your account on every dApp you use, without ever creating an account in the traditional sense.
 
-Hold a governance token? You can use your wallet to vote on protocol changes at Realms on Solana or Tally on Ethereum. Own an NFT from a specific collection? Your wallet is the proof of membership that unlocks private channels, events, or content. Want to log into a Web3 social network? You do not sign up. You connect your wallet, sign a message, and you are in.
+Hold a governance token? You can use your wallet to vote on protocol changes at Realms on Solana or Snapshot on Ethereum. Own an NFT from a specific collection? Your wallet is the proof of membership that unlocks private channels, events, or content. Want to log into a Web3 social network? You do not sign up. You connect your wallet, sign a message, and you are in.
 
 This is what people mean by "Sign In with Ethereum" or "Sign In with Solana." Your wallet is not just financial. It is your portable on-chain identity.
 
@@ -54,7 +54,7 @@ This future is not speculative. Most of it is already in production, just not ye
 
 More capability means more attack surface. As wallets have grown beyond simple storage, the ways they can be exploited have grown too.
 
-**Phishing** is still the most common threat. Fake wallet websites, malicious browser extensions, and cloned dApps trick users into signing transactions they do not understand. Once signed, the transaction is final. Tools like Blowfish and Fire simulate transactions before you sign them, showing you exactly what will happen so you can catch malicious approvals before they execute.
+**Phishing** is still the most common threat. Fake wallet websites, malicious browser extensions, and cloned dApps trick users into signing transactions they do not understand. Once signed, the transaction is final. Wallets like Phantom simulate transactions and show you a preview before you sign, so you can catch malicious approvals before they execute.
 
 **Smart contract wallet risks** arise because they run on code, and bugs in that code can become exploits. Even well-audited contracts have shipped with subtle flaws. This is why serious projects pay firms like OtterSec to audit their contracts before launch.
 

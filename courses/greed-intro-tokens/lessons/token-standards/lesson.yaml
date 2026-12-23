@@ -94,4 +94,4 @@ blocks:
             label: "cNFTs store metadata off-chain in a Merkle tree and anchor a compressed hash on-chain, reducing cost"
             correct: true
             feedback: "Correct. This approach allows millions of NFTs to be minted for fractions of a cent each."
-        explanation: "Compressed NFTs store their metadata off-chain in a Merkle tree structure and commit a compressed hash to the Solana blockchain. This drastically reduces the on-chain storage needed per NFT, allowing millions of NFTs to be minted at extremely low cost. Because updates require rebuilding the Merkle tree, cNFTs are also effectively immutable in practice."
+        explanation: "Compressed NFTs store their metadata off-chain in a Merkle tree structure and commit a compressed hash to the Solana blockchain. This drastically reduces the on-chain storage needed per NFT, allowing millions of NFTs to be minted at extremely low cost. The tree or collection authority can still update a cNFT through the Bubblegum program, unless it is marked immutable."

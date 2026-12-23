@@ -169,14 +169,14 @@
     color: var(--stbr-green);
     white-space: nowrap;
   }
-  /* DLMM: bar that follows the price indicator */
+  /* DLMM: bar split into price bins */
   .dlmm-bar {
     position: absolute;
     bottom: 0;
     left: 35%;
     width: 36%;
     height: 170px;
-    background: var(--stbr-dark);
+    background: repeating-linear-gradient(90deg, var(--stbr-dark) 0 14px, transparent 14px 18px);
     opacity: 0.75;
     border-radius: 4px 4px 0 0;
   }
@@ -286,18 +286,16 @@
         <div class="axis-label-y">Liquidity</div>
         <div class="axis-label-x">Price</div>
         <div class="dlmm-bar"></div>
-        <div class="dlmm-label">Dynamically adjusts with price</div>
-        <div class="dlmm-arrow-left">&#10094;</div>
-        <div class="dlmm-arrow-right">&#10095;</div>
+        <div class="dlmm-label">Your chosen price bins</div>
         <div class="price-line" style="left:53%;">
           <div class="price-dot"></div>
-          <div class="price-tag">Price moves</div>
+          <div class="price-tag">Current price</div>
         </div>
       </div>
       <div class="traits">
-        <span class="trait">Automated</span>
+        <span class="trait">Price bins</span>
         <span class="trait">High efficiency</span>
-        <span class="trait">Adaptive</span>
+        <span class="trait">Dynamic fees</span>
       </div>
     </div>
   </div>

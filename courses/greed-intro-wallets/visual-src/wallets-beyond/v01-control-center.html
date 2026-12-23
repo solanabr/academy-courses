@@ -19,7 +19,7 @@
   .hub-layout { display: flex; align-items: center; justify-content: center; gap: 0; margin-top: 16px; position: relative; min-height: 520px; }
   .hub-center { width: 200px; height: 200px; border-radius: 50%; background: var(--surface-inverse);
                 display: flex; align-items: center; justify-content: center; flex-direction: column;
-                position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 2; }
+                position: absolute; left: 50%; top: 310px; transform: translate(-50%, -50%); z-index: 2; }
   .hub-label { font-family: var(--font-display); font-weight: 900; font-size: 26px;
                color: var(--stbr-cream); letter-spacing: 0.04em; }
   .hub-sub { font-family: var(--font-body); font-weight: 600; font-size: 12px;
@@ -36,11 +36,11 @@
   .spoke-desc { font-family: var(--font-body); font-weight: 500; font-size: 12px;
                 color: var(--text-secondary); margin-top: 4px; line-height: 1.4; }
   .s-top { left: 50%; top: 0; transform: translateX(-50%); }
-  .s-top-right { right: 0; top: 72px; }
-  .s-bot-right { right: 0; bottom: 72px; }
+  .s-top-right { right: 0; top: 130px; }
+  .s-bot-right { right: 0; top: 350px; }
   .s-bottom { left: 50%; bottom: 0; transform: translateX(-50%); }
-  .s-top-left { left: 0; top: 72px; }
-  .s-bot-left { left: 0; bottom: 72px; }
+  .s-top-left { left: 0; top: 130px; }
+  .s-bot-left { left: 0; top: 350px; }
   .conn-lines { position: absolute; inset: 0; z-index: 1; }
 </style>
   <div class="stbr-eyebrow">the modern wallet</div>
@@ -48,11 +48,11 @@
   <div class="hub-layout">
     <div class="spoke-ring">
       <svg class="conn-lines" viewBox="0 0 700 520" fill="none">
-        <line x1="350" y1="260" x2="350" y2="100" stroke="var(--stbr-emerald)" stroke-width="2.5" stroke-dasharray="8 6" />
-        <line x1="350" y1="260" x2="610" y2="145" stroke="var(--stbr-emerald)" stroke-width="2.5" stroke-dasharray="8 6" />
-        <line x1="350" y1="260" x2="610" y2="375" stroke="var(--stbr-emerald)" stroke-width="2.5" stroke-dasharray="8 6" />
-        <line x1="350" y1="260" x2="350" y2="420" stroke="var(--stbr-emerald)" stroke-width="2.5" stroke-dasharray="8 6" />
-        <line x1="350" y1="260" x2="90" y2="145" stroke="var(--stbr-emerald)" stroke-width="2.5" stroke-dasharray="8 6" />
+        <line x1="350" y1="310" x2="350" y2="75" stroke="var(--stbr-emerald)" stroke-width="2.5" stroke-dasharray="8 6" />
+        <line x1="350" y1="310" x2="620" y2="205" stroke="var(--stbr-emerald)" stroke-width="2.5" stroke-dasharray="8 6" />
+        <line x1="350" y1="310" x2="620" y2="425" stroke="var(--stbr-emerald)" stroke-width="2.5" stroke-dasharray="8 6" />
+        <line x1="350" y1="310" x2="80" y2="425" stroke="var(--stbr-emerald)" stroke-width="2.5" stroke-dasharray="8 6" />
+        <line x1="350" y1="310" x2="80" y2="205" stroke="var(--stbr-emerald)" stroke-width="2.5" stroke-dasharray="8 6" />
       </svg>
       <div class="hub-center">
         <div class="hub-label">WALLET</div>
@@ -79,7 +79,7 @@
           <div class="spoke-desc">Hold, send, swap, and stake assets</div>
         </div>
       </div>
-      <div class="spoke s-bottom">
+      <div class="spoke s-bot-left">
         <div class="spoke-node">
           <div class="spoke-icon">dApp</div>
           <div class="spoke-title">Applications</div>

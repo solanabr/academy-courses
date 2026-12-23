@@ -17,13 +17,13 @@ Solana has two main types of nodes:
 - **Consensus Validators** verify transactions, propose new blocks, and vote in the consensus process. The more SOL delegated to a validator, the more weight their vote carries. These nodes are what keep the network decentralized and secure.
 - **RPC Nodes** respond to queries from developers and users but do not participate in consensus. They are the bridge between applications and the blockchain.
 
-Validators earn revenue in three ways: commission on inflation rewards distributed each epoch, commission on MEV (Maximum Extractable Value) captured by specialized clients like Jito, and block rewards from transaction base fees and priority fees. Currently about 1,500 validators run on Solana, with a "superminority" of roughly 21 controlling over one-third of total stake.
+Validators earn revenue in three ways: commission on inflation rewards distributed each epoch, commission on MEV (Maximum Extractable Value) captured by specialized clients like Jito, and block rewards from transaction base fees and priority fees. As of December 2026, about 640 validators run on Solana, with a "superminority" of 18 controlling over one-third of total stake.
 
 ## Native Staking vs Liquid Staking
 
 There are two main ways to stake on Solana:
 
-**Native Staking** is the straightforward approach. You create a stake account, delegate it to a validator, and earn rewards that auto-compound at the end of each epoch (roughly every two days). Your wallet owns the stake account directly, and you can split, merge, or redelegate it at any time. Native staking carries minimal risk -- the worst that happens is lower rewards if your validator underperforms.
+**Native Staking** is the straightforward approach. You create a stake account, delegate it to a validator, and earn rewards that auto-compound at the end of each epoch (about 26 hours in December 2026). Your wallet owns the stake account directly, and you can split, merge, or redelegate it at any time. Native staking carries minimal risk -- the worst that happens is lower rewards if your validator underperforms.
 
 ![Native staking vs liquid staking comparison](assets/v02-staking-types.webp)
 
@@ -44,7 +44,7 @@ Avoid staking through centralized exchanges when possible. They concentrate stak
 
 Most Solana wallets (Phantom, Solflare, Backpack) have built-in staking interfaces. The process is simple: navigate to the staking section, search for your chosen validator, enter the amount, and confirm the transaction. Your stake activates at the next epoch boundary.
 
-To unstake, select your stake account, click "Unstake," and confirm. Your SOL becomes withdrawable after the current epoch ends -- typically within about two days. There is no slashing penalty for unstaking.
+To unstake, select your stake account, click "Unstake," and confirm. Your SOL becomes withdrawable after the current epoch ends -- typically within about a day. There is no slashing penalty for unstaking.
 
 You can also check your stake account details on explorers like Solscan or SolanaFM, where you can see activation epoch, current rewards, and the authorities attached to your account.
 
@@ -54,4 +54,4 @@ You can also check your stake account details on explorers like Solscan or Solan
 - **Consensus validators** produce blocks and vote; **RPC nodes** serve data to applications.
 - **Native staking** is the simplest and safest option; **liquid staking** adds DeFi flexibility at the cost of small additional risk.
 - Choose validators based on **performance, commission, decentralization impact, and values**.
-- Unstaking takes effect at the **next epoch boundary**, roughly two days, with no penalty.
+- Unstaking takes effect at the **next epoch boundary**, within about a day, with no penalty.

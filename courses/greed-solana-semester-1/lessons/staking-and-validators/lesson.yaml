@@ -83,15 +83,15 @@ blocks:
             correct: false
             feedback: "Solana does not burn staked SOL for unstaking. The cost is limited to the brief wait period until the next epoch change."
           - id: c
-            label: "It becomes available for withdrawal after the current epoch ends, which on Solana takes about two days from the unstake request"
+            label: "It becomes available for withdrawal after the current epoch ends, which on Solana is usually within about a day of the unstake request"
             correct: true
             feedback: "Correct. Deactivation takes effect at the epoch boundary. Once the epoch changes, the SOL can be withdrawn."
           - id: b
             label: "It remains locked for a fixed 30-day unbonding window before the protocol allows you to withdraw it back to your wallet"
             correct: false
-            feedback: "Solana does not use a fixed 30-day unbonding period. The wait is until the next epoch change, roughly two days."
+            feedback: "Solana does not use a fixed 30-day unbonding period. The wait is until the next epoch change, usually within about a day."
           - id: a
             label: "It is returned to your wallet balance right away as soon as you confirm and submit the unstake transaction on-chain"
             correct: false
             feedback: "Unstaking on Solana is not instant. There is a cooldown period tied to the epoch boundary."
-        explanation: "When you unstake SOL on Solana, the deactivation happens at the next epoch boundary (roughly every two days). After the epoch changes, the SOL becomes available for withdrawal with no slashing penalty."
+        explanation: "When you unstake SOL on Solana, the deactivation happens at the next epoch boundary (about every 26 hours in December 2026). After the epoch changes, the SOL becomes available for withdrawal with no slashing penalty."

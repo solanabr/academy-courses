@@ -36,10 +36,10 @@ The **SVM** (Solana Virtual Machine) processes transactions in parallel, dramati
 Several major protocols power cross-chain connectivity:
 
 - **Wormhole** — Uses a network of "guardians" (trusted validators) who watch one chain and sign messages for another. When ETH is locked on Ethereum, guardians verify the event and a wrapped version is minted on Solana.
-- **LayerZero** — Uses an Ultra Light Node model with separate Relayers and Oracles for modular, flexible message passing between chains.
+- **LayerZero** — Uses independent verifier networks (DVNs) to check each message and executors to deliver it. Each app can choose its own verifiers.
 - **deBridge** — Combines data transfer with liquidity provisioning for capital-efficient cross-chain swaps and interactions.
 
-Each protocol uses a different security model — validators, oracles, or relayers — and each comes with different tradeoffs between speed, decentralization, and risk.
+Each protocol uses a different security model — guardians, verifier networks, or validators — and each comes with different tradeoffs between speed, decentralization, and risk.
 
 ## Benefits of Bridging
 
